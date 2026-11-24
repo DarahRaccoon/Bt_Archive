@@ -119,9 +119,9 @@ Donde $k_{L}$ el coeficiente de transferencia de materia de la fase líquida.
 La transferencia de materia líquido-líquido (L-L) entre disolventes inmiscibles es un proceso muy común en el bioprocesado, especialmente en aquellas etapas de recuperación de producto. Los disolventes orgánicos se utilizan para aislar antibióticos, esteroides, alcaloides de los caldos de fermentación, mientras que los sistemas de dos fases se utilizan en la purificación de proteínas. La velocidad de transferencia de materia ($N_{A}$) en cada líquido puede expresarse como:
 
 \begin{gather}
-    N_{A1} = K_{L1} \cdot a \cdot (C_{A1}  - C_{A1i})
+    N_{A1} = k_{L1} \cdot a \cdot (C_{A1}  - C_{A1i})
     \\
-    N_{A2} = K_{L2} \cdot a \cdot (C_{A2i} - C_{A2})
+    N_{A2} = k_{L2} \cdot a \cdot (C_{A2i} - C_{A2})
 \end{gather}
 
 Donde los subíndices 1 y 2 se refieren a cada una de las fases líquidas. Con esto en mente, $C_{A1}$ y $C_{A2}$ son la concentración del componente $A$ ($[A]$) en las fases de los líquidos 1 y 2, respectivamente. Asimismo, $C_{A1i}$ representa $[A]$ en la interfase del líquido 1, mientras que $C_{A2i}$ es $[A]$ en el seno del líquido 2.
@@ -145,12 +145,12 @@ Entonces, si $C_{A1i}$ y $C_{A2i}$ son concentraciones de equilibrio, pueden rel
 Para obtener la $N_{A}$ en los sistemas L-L empleando las resistencias naturales a dichas transferencias se tienen las siguientes ecuaciones:
 
 \begin{gather}
-    N_{A} = K_{L1} \cdot a \cdot (C_{A1} - m \cdot C_{A2})
+    N_{A} = k_{L1} \cdot a \cdot (C_{A1} - m \cdot C_{A2})
     \\
-    N_{A} = K_{L1} \cdot a \cdot \left(\frac{C_{A1}}{m} - C_{A2}\right)
+    N_{A} = k_{L1} \cdot a \cdot \left(\frac{C_{A1}}{m} - C_{A2}\right)
 \end{gather}
 
-Donde $K_{L1}$ y $K_{L2}$ son los coeficientes globales de transferencia de materia basándose en la concentración de los líquidos 1 y 2, respectivamente.
+Donde $k_{L1}$ y $k_{L2}$ son los coeficientes globales de transferencia de materia basándose en la concentración de los líquidos 1 y 2, respectivamente.
 
 \subsubsection{Transferencia de materia gas-líquido}
 
@@ -161,17 +161,17 @@ La velocidad de transferencia de materia a través de la capa límite de gas es\
 \footnotetext{En sistemas G-L, el subíndice $i$ utilizado para especificar que se habla de la interfase se cambia por el superíndice $\ast$ para diferenciarlo del sistema L-L.}
 
 \begin{gather}
-    N_{AG} = K_{G} \cdot a \cdot (C_{AG} - C_{AG}^{\ast})
+    N_{AG} = k_{G} \cdot a \cdot (C_{AG} - C_{AG}^{\ast})
     \\
     N_{AL} = k_{L} \cdot a \cdot (C_{AL}^{\ast} - C_{AL})
 \end{gather}
 
-Donde $K_{G}$ y $k_{L}$ son los coeficientes de transferencia de materia en las fases gaseosa y líquida, respectivamente, mientras que $C_{AG}^{\ast}$ y $C_{AL}^{\ast}$ son $[A]$ en las interfases gaseosa y líquida.
+Donde $k_{G}$ y $k_{L}$ son los coeficientes de transferencia de materia en las fases gaseosa y líquida, respectivamente, mientras que $C_{AG}^{\ast}$ y $C_{AL}^{\ast}$ son $[A]$ en las interfases gaseosa y líquida.
 
 Empleando coeficientes globales de transferencia de masa y los factores de distribución, se tiene que:
 
 \begin{gather}
-    N_{A} = K_{G} \cdot a \cdot (C_{AG} - m \cdot C_{AL})
+    N_{A} = k_{G} \cdot a \cdot (C_{AG} - m \cdot C_{AL})
     \\
     N_{A} = k_{L} \cdot a \cdot \left(\frac{C_{AG}}{m} - C_{AL}\right)
 \end{gather}
@@ -307,7 +307,7 @@ De acuerdo a la International Critical Tables, la fracción molar de \ce{O2} en 
 La solubilidad disminuye al aumentar la temperatura. La solubilidad del \ce{O2} en agua pura de entre \qtyrange{0}{36}{\degreeCelsius} ha sido correlacionada mediante la siguiente ecuación.
 
 \begin{equation}
-    C_{AL}^{\ast} = 14.161 - 0.3943T - \num{7.714d-3}T^{2} - \num{6.46d-5}T^{3}
+    C_{AL}^{\ast} = 14.161 - 0.3943T + \num{7.714d-3}T^{2} - \num{6.46d-5}T^{3}
 \end{equation}
 
 \subsection{Efecto de los solutos}
@@ -443,11 +443,11 @@ La ecuación para estimar $k_{L} \cdot a$ es:
     \begin{enumerate}
         \item Calcular la presión en el difusor. (La presión estática $P_{s}$ debida a la altura del líquido viene dada por la ecuación: $P_{s}=\rho\cdot g \cdot h$, donde $\rho$ es la densidad del líquido, $g$ la aceleración de la gravedad y $h$ la altura del líquido.)
         \item Calcular la solubilidad del oxígeno en el caldo de fermentación a \qty{35}{\degreeCelsius} y \qty{1}{\atm} de presión de aire.
-        \item Calcular la solubilidad del oxígeno en el fondo del tanque
-        \item Calcular la concentración media logarítmica $\left(C_{AL}^{\ast} - C_{AL}\right)_{L}$ que actúa como fuerza impulsora.
-        \item ¿Cuál es la velocidad de transferencia de oxígeno?
-        \item Calcular el valor de $k_{L}\cdot a$
-        \item ¿Cuál es la máxima concentración de células que puede soportar el fermentador si la demanda del organismo es \qty{7.4}{\milli\mole\per\g\per\hour}?
+%        \item Calcular la solubilidad del oxígeno en el fondo del tanque
+%        \item Calcular la concentración media logarítmica $\left(C_{AL}^{\ast} - C_{AL}\right)_{L}$ que actúa como fuerza impulsora.
+%        \item ¿Cuál es la velocidad de transferencia de oxígeno?
+%        \item Calcular el valor de $k_{L}\cdot a$
+%        \item ¿Cuál es la máxima concentración de células que puede soportar el fermentador si la demanda del organismo es \qty{7.4}{\milli\mole\per\g\per\hour}?
     \end{enumerate}
 }
 
