@@ -1,8 +1,9 @@
 // ============================================================
-// CONFIGURACIÓN
+// CONFIGURACIÓN Y DETECCIÓN DE RUTA BASE
 // ============================================================
 
-// Mapeo de íconos para cada sección (se pueden personalizar)
+const BASE_PATH = window.location.pathname.startsWith('/Bt_Archive') ? '/Bt_Archive' : '';
+
 const SECCIONES_CONFIG = {
     resumen: {
         icono: 'fa-file-pdf',
@@ -19,12 +20,23 @@ const SECCIONES_CONFIG = {
 };
 
 // ============================================================
-// FUNCIONES PRINCIPALES
+// FUNCIONES AUXILIARES
 // ============================================================
 
 /**
+ * Normaliza cualquier ruta interna para que funcione tanto en GitHub Pages como en local
+ */
+function resolverRuta(ruta) {
+    if (!ruta) return '';
+    if (ruta.startsWith('http://') || ruta.startsWith('https://')) return ruta;
+    
+    // Limpiar prefijo /Bt_Archive si ya viene incluido en el JSON
+    const rutaLimpia = ruta.replace(/^\/?Bt_Archive\/?/, '').replace(/^\//, '');
+    return `${BASE_PATH}/${rutaLimpia}`;
+}
+
+/**
  * Obtiene el ID de la asignatura desde la URL
- * Prioriza el parámetro ?id=, luego busca en la ruta
  */
 function obtenerIdAsignatura() {
     // Opción 1: Desde parámetro URL (?id=...)
@@ -32,7 +44,7 @@ function obtenerIdAsignatura() {
     const idParam = urlParams.get('id');
     if (idParam) return idParam;
     
-    // Opción 2: Desde la URL (pathname) - busca la carpeta actual
+    // Opción 2: Desde la ruta (pathname)
     const pathParts = window.location.pathname.split('/');
     for (let i = pathParts.length - 1; i >= 0; i--) {
         const part = pathParts[i];
@@ -41,7 +53,7 @@ function obtenerIdAsignatura() {
         }
     }
     
-    // Opción 3: Desde el atributo data de un elemento (para pruebas)
+    // Opción 3: Desde el atributo data del contenedor
     const container = document.getElementById('asignatura-container');
     if (container && container.dataset.asignaturaId) {
         return container.dataset.asignaturaId;
@@ -55,7 +67,7 @@ function obtenerIdAsignatura() {
  */
 async function cargarAsignaturas() {
     try {
-        const response = await fetch('/Bt_Archive/0_js/asignaturas.json');
+        const response = await fetch(`${BASE_PATH}/0_js/asignaturas.json`);
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         return data.asignaturas;
@@ -66,14 +78,12 @@ async function cargarAsignaturas() {
 }
 
 /**
- * Encuentra una asignatura por su ID o nombre de carpeta
+ * Encuentra una asignatura por su ID o nombre normalizado
  */
 function buscarAsignatura(asignaturas, identificador) {
-    // Primero buscar por ID exacto
     let encontrada = asignaturas.find(a => a.id === identificador);
     if (encontrada) return encontrada;
     
-    // Si no, buscar por nombre normalizado (para carpetas con acentos)
     const nombreNormalizado = identificador
         .toLowerCase()
         .normalize('NFD')
@@ -95,25 +105,22 @@ function buscarAsignatura(asignaturas, identificador) {
  * Escapa HTML para prevenir XSS
  */
 function escapeHtml(text) {
+    if (!text) return '';
     const div = document.createElement('div');
     div.textContent = text;
     return div.innerHTML;
 }
 
+// ============================================================
+// GENERADORES DE SECCIONES
+// ============================================================
+
 /**
  * Genera el HTML para la sección de "Resumen y Diapositivas"
  */
 function generarSeccionResumenDiapos(asignatura) {
-    const resumenPath = asignatura.rutaResumen || `Resumen/0_Main.pdf`;
-    const diaposPath = asignatura.rutaDiapositivas || `Diapositivas/0_Main.pdf`;
-    
-    // Usar paths absolutos siempre
-    const resumenUrl = resumenPath.startsWith('/Bt_Archive/') 
-        ? resumenPath 
-        : `/Bt_Archive/${resumenPath}`;
-    const diaposUrl = diaposPath.startsWith('/Bt_Archive/') 
-        ? diaposPath 
-        : `/Bt_Archive/${diaposPath}`;
+    const resumenUrl = resolverRuta(asignatura.rutaResumen || `asignaturas/${asignatura.id}/Resumen/0_Main.pdf`);
+    const diaposUrl = resolverRuta(asignatura.rutaDiapositivas || `asignaturas/${asignatura.id}/Diapositivas/0_Main.pdf`);
     
     return `
         <div class="grid grid--auto-fit">
@@ -150,26 +157,19 @@ function generarSeccionResumenDiapos(asignatura) {
  * Genera el HTML para el manual de asignatura
  */
 function generarSeccionManual(asignatura) {
-    const manualPath = asignatura.rutaManual || `/Bt_Archive/manuales/${asignatura.nombre}.pdf`;
-    
-    // Asegurar ruta absoluta
-    const manualUrl = manualPath.startsWith('/Bt_Archive/') 
-        ? manualPath 
-        : `/Bt_Archive/${manualPath}`;
+    const manualUrl = resolverRuta(asignatura.rutaManual || `manuales/${asignatura.nombre}.pdf`);
     
     return `
-        <div style="max-width: 1000px; margin: 0 auto;">
-            <div style="text-align: center;">
-                <a href="${manualUrl}" class="btn btn--primary" target="_blank">
-                    <i class="fas fa-download"></i> Descargar manual
-                </a>
-            </div>
+        <div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+            <a href="${manualUrl}" class="btn btn--primary" target="_blank">
+                <i class="fas fa-download"></i> Descargar manual
+            </a>
         </div>
     `;
 }
 
 /**
- * Genera el HTML para los videos
+ * Genera el HTML para los videos en formato lista de reproducción (sidebar + reproductor)
  */
 function generarSeccionVideos(videos) {
     if (!videos || videos.length === 0) {
@@ -179,28 +179,107 @@ function generarSeccionVideos(videos) {
             </div>
         `;
     }
-    
-    const videosHTML = videos.map(video => `
-        <div class="card">
-            <div style="position: relative; padding-bottom: 50%; height: 0; overflow: hidden; margin-bottom: 1rem">
-                <iframe src="${video.embedUrl}" 
-                        title="${escapeHtml(video.titulo)}" 
-                        frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" 
-                        allowfullscreen>
-                </iframe>
+
+    const primerVideo = videos[0];
+
+    const listaItemsHTML = videos.map((video, index) => `
+        <div class="video-playlist__item ${index === 0 ? 'video-playlist__item--active' : ''}" 
+             data-index="${index}"
+             role="button"
+             tabindex="0">
+            <span class="video-playlist__index">${index + 1}.</span>
+            <div class="video-playlist__info">
+                <span class="video-playlist__item-title">${escapeHtml(video.titulo)}</span>
+                ${video.autor ? `<span class="video-playlist__item-author"><i class="fas fa-user-circle"></i> ${escapeHtml(video.autor)}</span>` : ''}
             </div>
-            <h3 class="card__title">${escapeHtml(video.titulo)}</h3>
-            <p class="card__subtitle">Por: ${escapeHtml(video.autor || '')}</p>
-            <p class="card__text">${escapeHtml(video.descripcion || '')}</p>
-            <a href="${video.url}" class="btn btn--primary" target="_blank">
-                <i class="fa-brands fa-youtube"></i> Ver en YouTube
-            </a>
         </div>
     `).join('');
-    
-    return `<div class="grid grid--auto-fit">${videosHTML}</div>`;
+
+    return `
+        <div class="video-playlist-layout" id="video-playlist">
+            <!-- Lista vertical izquierda -->
+            <aside class="video-playlist__sidebar" aria-label="Lista de videos">
+                <div class="sidebar__title" style="display: block;">
+                    <i class="fas fa-list-ol"></i> Lista de videos (${videos.length})
+                </div>
+                ${listaItemsHTML}
+            </aside>
+
+            <!-- Reproductor derecha -->
+            <div class="video-playlist__player">
+                <div class="video-playlist__embed">
+                    <iframe id="playlist-iframe"
+                            src="${primerVideo.embedUrl}" 
+                            title="${escapeHtml(primerVideo.titulo)}" 
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-playlist__details">
+                    <div class="video-playlist__details-header">
+                        <div>
+                            <h3 id="playlist-title" class="card__title" style="text-align: left; margin-bottom: 0.25rem;">
+                                ${escapeHtml(primerVideo.titulo)}
+                            </h3>
+                            <p id="playlist-author" class="card__subtitle" style="text-align: left;">
+                                ${primerVideo.autor ? `Por: ${escapeHtml(primerVideo.autor)}` : ''}
+                            </p>
+                        </div>
+                        <a id="playlist-yt-link" href="${primerVideo.url}" class="btn btn--primary btn--small" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-youtube"></i> Ver en YouTube
+                        </a>
+                    </div>
+                    <p id="playlist-desc" class="card__text" style="margin-bottom: 0;">
+                        ${escapeHtml(primerVideo.descripcion || '')}
+                    </p>
+                </div>
+            </div>
+        </div>
+    `;
+}
+
+/**
+ * Inicializa la interactividad de la lista de reproducción de videos
+ */
+function inicializarPlaylistVideos(videos) {
+    if (!videos || videos.length === 0) return;
+
+    const items = document.querySelectorAll('.video-playlist__item');
+    const iframe = document.getElementById('playlist-iframe');
+    const titleEl = document.getElementById('playlist-title');
+    const authorEl = document.getElementById('playlist-author');
+    const descEl = document.getElementById('playlist-desc');
+    const linkEl = document.getElementById('playlist-yt-link');
+
+    items.forEach(item => {
+        const seleccionarVideo = () => {
+            const idx = parseInt(item.dataset.index, 10);
+            const video = videos[idx];
+            if (!video) return;
+
+            // Actualizar estado activo en la lista
+            items.forEach(el => el.classList.remove('video-playlist__item--active'));
+            item.classList.add('video-playlist__item--active');
+
+            // Actualizar iframe y textos
+            iframe.src = video.embedUrl;
+            iframe.title = video.titulo;
+            titleEl.textContent = video.titulo;
+            authorEl.textContent = video.autor ? `Por: ${video.autor}` : '';
+            descEl.textContent = video.descripcion || '';
+            linkEl.href = video.url;
+        };
+
+        item.addEventListener('click', seleccionarVideo);
+        item.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                seleccionarVideo();
+            }
+        });
+    });
 }
 
 /**
@@ -217,7 +296,6 @@ function generarSeccionRecursosExtra(recursos) {
     
     let html = '<div class="grid grid--auto-fit">';
     
-    // Ejercicios/Prácticas
     if (recursos.ejercicios && recursos.ejercicios.length > 0) {
         html += `
             <article class="card">
@@ -238,7 +316,6 @@ function generarSeccionRecursosExtra(recursos) {
         `;
     }
     
-    // Artículos/Papers
     if (recursos.articulos && recursos.articulos.length > 0) {
         html += `
             <article class="card">
@@ -268,19 +345,14 @@ function generarSeccionRecursosExtra(recursos) {
  */
 function renderizarPagina(asignatura) {
     const container = document.getElementById('asignatura-container');
-    if (!container) {
-        console.error('No se encontró el contenedor #asignatura-container');
-        return;
-    }
+    if (!container) return;
     
-    // Datos de la asignatura
     const nombre = asignatura.nombre;
     const descripcion = asignatura.descripcion || '';
-    const portada = asignatura.portada || './portada.jpg';
+    const portada = resolverRuta(asignatura.portada || `asignaturas/${asignatura.id}/portada.jpg`);
     const videos = asignatura.videos || [];
     const recursosExtra = asignatura.recursosExtra || null;
     
-    // Construir el HTML
     container.innerHTML = `
         <!-- Sección de inicio con presentación -->
         <section id="inicio" class="hero" style="background-image: url(${portada});">
@@ -292,12 +364,12 @@ function renderizarPagina(asignatura) {
             </div>
         </section>
 
-        <!-- BARRA DE NAVEGACIÓN ENTRE SECCIONES -->
-        <div class="section section-gray" style="padding: 1rem 0;">
+        <!-- BARRA DE NAVEGACIÓN ENTRE SECCIONES (Sticky) -->
+        <div class="section-gray section-nav-sticky">
             <div class="container">
-                <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
-                    <a href="#resumen_y_diapos" class="btn btn--smaller btn--outline"><i class="fas fa-book"></i> Resúmen y diapositivas</a>
-                    <a href="#manual" class="btn btn--smaller btn--outline"><i class="fas fa-book"></i> Manual</a>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="#resumen_y_diapos" class="btn btn--smaller btn--outline"><i class="fas fa-book"></i> Resumen y diapositivas</a>
+                    <a href="#manual" class="btn btn--smaller btn--outline"><i class="fas fa-book-open"></i> Manual</a>
                     <a href="#videos" class="btn btn--smaller btn--outline"><i class="fab fa-youtube"></i> Videos de apoyo</a>
                     <a href="#recursos-extra" class="btn btn--smaller btn--outline"><i class="fas fa-link"></i> Recursos extra</a>
                 </div>
@@ -310,7 +382,7 @@ function renderizarPagina(asignatura) {
                 <div class="section-header">
                     <h2 class="section-header__title">
                         <i class="fa-solid fa-person-chalkboard" style="color: var(--color-primary);"></i> 
-                        Resúmen y diapositivas
+                        Resumen y diapositivas
                     </h2>
                     <p class="section-header__subtitle">Estos documentos recopilan los temas vistos durante la asignatura, así como recursos de apoyo extra.</p>
                 </div>
@@ -360,6 +432,9 @@ function renderizarPagina(asignatura) {
             </div>
         </section>
     `;
+
+    // Activar eventos de la lista de videos
+    inicializarPlaylistVideos(videos);
 }
 
 // ============================================================
@@ -368,10 +443,8 @@ function renderizarPagina(asignatura) {
 
 (async function init() {
     try {
-        // 1. Obtener ID de la asignatura
         const asignaturaId = obtenerIdAsignatura();
         if (!asignaturaId) {
-            console.error('No se pudo determinar la asignatura. Verifica la URL.');
             document.getElementById('asignatura-container').innerHTML = `
                 <div style="text-align: center; padding: 4rem; color: var(--color-error);">
                     <i class="fas fa-exclamation-triangle" style="font-size: 3rem;"></i>
@@ -385,7 +458,6 @@ function renderizarPagina(asignatura) {
             return;
         }
         
-        // 2. Cargar datos
         const asignaturas = await cargarAsignaturas();
         if (!asignaturas) {
             document.getElementById('asignatura-container').innerHTML = `
@@ -398,7 +470,6 @@ function renderizarPagina(asignatura) {
             return;
         }
         
-        // 3. Buscar la asignatura
         const asignatura = buscarAsignatura(asignaturas, asignaturaId);
         if (!asignatura) {
             document.getElementById('asignatura-container').innerHTML = `
@@ -406,7 +477,7 @@ function renderizarPagina(asignatura) {
                     <i class="fas fa-exclamation-triangle" style="font-size: 3rem;"></i>
                     <h2>Asignatura no encontrada</h2>
                     <p>La asignatura "${escapeHtml(asignaturaId)}" no existe en el repositorio.</p>
-                    <a href="/Bt_Archive/0_html/asignaturas.html" class="btn btn--primary" style="margin-top: 1rem;">
+                    <a href="${BASE_PATH}/0_html/asignaturas.html" class="btn btn--primary" style="margin-top: 1rem;">
                         <i class="fas fa-arrow-left"></i> Volver al listado
                     </a>
                 </div>
@@ -414,13 +485,8 @@ function renderizarPagina(asignatura) {
             return;
         }
         
-        // 4. Renderizar la página
         renderizarPagina(asignatura);
-        
-        // 5. Actualizar título de la página
         document.title = `${asignatura.nombre} - BT_Archive`;
-        
-        console.log(`✅ Asignatura "${asignatura.nombre}" cargada correctamente`);
         
     } catch (error) {
         console.error('Error en la inicialización:', error);

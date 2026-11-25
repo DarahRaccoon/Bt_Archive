@@ -53,7 +53,7 @@ body {
 a {
     color: var(--color-primary);
     text-decoration: none;
-    transition: color 0.3s ease;
+    transition: color 0.25s ease;
 }
 
 /* ============================================================
@@ -98,6 +98,14 @@ a {
 .section-primary {
     background-color: var(--color-primary);
     color: var(--color-white);
+}
+
+.section-nav-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    padding: 0.85rem 0;
+    box-shadow: var(--shadow-sm);
 }
 
 /* ============================================================
@@ -187,7 +195,7 @@ a {
     border-radius: var(--border-radius);
     padding: 2rem 1.5rem;
     box-shadow: var(--shadow-sm);
-    transition: all 0.3s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
     border: 1px solid transparent;
     height: 100%;
     display: flex;
@@ -283,6 +291,7 @@ a {
 .card__text {
     color: var(--color-text-light);
     font-size: 0.95rem;
+    line-height: 1.6;
     flex-grow: 1;
     margin-bottom: 1.5rem;
 }
@@ -317,12 +326,12 @@ a {
 
 .btn {
     display: inline-block;
-    padding: 0.75rem 0.75rem;
+    padding: 0.75rem 0.9rem;
     border-radius: 25px;
     font-weight: 600;
     text-align: center;
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
     border: 2px solid transparent;
     font-size: 0.85rem;
 }
@@ -356,13 +365,14 @@ a {
 
 .btn--secondary {
     background-color: transparent;
-    color: var(--color-primary-light);
+    color: var(--color-primary);
     border-color: var(--color-primary-light);
 }
 
 .btn--secondary:hover {
-    background-color: var(--color-white);
-    color: var(--color-primary);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border-color: var(--color-primary);
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
 }
@@ -447,6 +457,7 @@ a {
     display: flex;
     list-style: none;
     gap: 2rem;
+    align-items: center;
 }
 
 .nav__link {
@@ -463,7 +474,7 @@ a {
     width: 0;
     height: 2px;
     background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
-    transition: width 0.3s ease;
+    transition: width 0.25s ease;
 }
 
 .nav__link:hover::after {
@@ -575,7 +586,7 @@ a {
     color: var(--color-primary);
     border: 2px solid var(--color-primary);
     border-radius: 50px;
-    transition: all 0.3s ease;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
 
 .contact-list__item:hover {
@@ -653,7 +664,7 @@ a {
 
 .footer__license img {
     opacity: 0.9;
-    transition: opacity 0.3s ease;
+    transition: opacity 0.25s ease;
 }
 
 .footer__license img:hover {
@@ -661,7 +672,7 @@ a {
 }
 
 /* ============================================================
-   13. LAYOUT CON SIDEBAR (Recursos y Extras)
+   13. LAYOUT CON SIDEBAR (Recursos, Extras y Playlist YT)
    ============================================================ */
 
 .sidebar-layout {
@@ -699,7 +710,7 @@ a {
 .sidebar__item {
     padding: 0.75rem 1.5rem;
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -752,6 +763,128 @@ a {
     margin-top: 0.5rem;
 }
 
+/* --- Reproductor tipo Playlist (Videos de asignatura) --- */
+.video-playlist-layout {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.video-playlist__sidebar {
+    flex: 0 0 280px;
+    background-color: var(--color-white);
+    border-radius: var(--border-radius);
+    padding: 1.25rem 0 0.5rem;
+    box-shadow: var(--shadow-sm);
+    max-height: 540px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.video-playlist__sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.video-playlist__sidebar::-webkit-scrollbar-track {
+    background: var(--color-gray);
+}
+
+.video-playlist__sidebar::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 3px;
+}
+
+.video-playlist__item {
+    padding: 0.85rem 1.25rem;
+    cursor: pointer;
+    border-left: 3px solid transparent;
+    border-bottom: 1px solid var(--color-gray);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    display: flex;
+    gap: 0.65rem;
+    align-items: flex-start;
+}
+
+.video-playlist__item:last-child {
+    border-bottom: none;
+}
+
+.video-playlist__item:hover {
+    background-color: var(--color-gray);
+}
+
+.video-playlist__item--active {
+    background-color: var(--color-gray);
+    border-left-color: var(--color-primary);
+}
+
+.video-playlist__index {
+    font-weight: 700;
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    min-width: 1.35rem;
+    padding-top: 0.1rem;
+}
+
+.video-playlist__info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.video-playlist__item-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--color-text);
+    line-height: 1.35;
+}
+
+.video-playlist__item--active .video-playlist__item-title {
+    color: var(--color-primary);
+}
+
+.video-playlist__item-author {
+    font-size: 0.78rem;
+    color: var(--color-text-light);
+}
+
+.video-playlist__player {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--color-white);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.video-playlist__embed {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: var(--border-radius);
+    background-color: #000000;
+    margin-bottom: 1.25rem;
+}
+
+.video-playlist__embed iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-playlist__details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.75rem;
+}
+
 /* ============================================================
    14. CATEGORY CARDS (Para Recursos y Extras)
    ============================================================ */
@@ -767,7 +900,7 @@ a {
     border-radius: var(--border-radius);
     padding: 1.5rem;
     box-shadow: var(--shadow-sm);
-    transition: all 0.3s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     border: 1px solid transparent;
     display: flex;
     flex-direction: column;
@@ -882,7 +1015,7 @@ a {
     border-radius: var(--border-radius);
     padding: 1.5rem;
     box-shadow: var(--shadow-sm);
-    transition: all 0.3s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     border: 1px solid var(--color-gray);
     display: grid;
     grid-template-columns: 200px 1fr;
@@ -1019,8 +1152,9 @@ a {
         grid-template-columns: repeat(2, 1fr);
     }
     
-    .sidebar {
-        flex: 0 0 220px;
+    .sidebar,
+    .video-playlist__sidebar {
+        flex: 0 0 230px;
     }
 }
 
@@ -1107,6 +1241,22 @@ a {
         border-bottom-color: var(--color-primary);
         border-left-color: transparent;
     }
+
+    /* Playlist de videos en móvil (reproductor arriba, lista abajo) */
+    .video-playlist-layout {
+        flex-direction: column-reverse;
+        gap: 1.25rem;
+    }
+
+    .video-playlist__sidebar,
+    .video-playlist__player {
+        width: 100%;
+        flex: none;
+    }
+
+    .video-playlist__sidebar {
+        max-height: 300px;
+    }
     
     .category-grid {
         grid-template-columns: 1fr;
@@ -1167,13 +1317,13 @@ a {
 [data-theme="dark"] {
     --color-background: #1a1e2a;
     --color-text: #e8edf5;
-    --color-text-light: #e8edf5;
+    --color-text-light: #cbd4e3;
     --color-white: #2a3040;
-    --color-gray: #2a3040;
+    --color-gray: #222736;
     --color-gray-dark: #4a5268;
     --color-primary: #6bbd6c;
     --color-primary-light: #6bbd6c;
-    --color-secondary: #4a7ab5;
+    --color-secondary: #5c8cc7;
     
     --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.3);
     --shadow-md: 0 6px 12px rgba(0, 0, 0, 0.4);
@@ -1221,16 +1371,21 @@ a {
     box-shadow: var(--shadow-sm);
 }
 
-[data-theme="dark"] .sidebar {
+[data-theme="dark"] .sidebar,
+[data-theme="dark"] .video-playlist__sidebar,
+[data-theme="dark"] .video-playlist__player {
     background-color: var(--color-white);
 }
 
-[data-theme="dark"] .sidebar__item:hover {
+[data-theme="dark"] .sidebar__item:hover,
+[data-theme="dark"] .sidebar__item--active,
+[data-theme="dark"] .video-playlist__item:hover,
+[data-theme="dark"] .video-playlist__item--active {
     background-color: var(--color-gray);
 }
 
-[data-theme="dark"] .sidebar__item--active {
-    background-color: var(--color-gray);
+[data-theme="dark"] .video-playlist__item {
+    border-bottom-color: var(--color-gray);
 }
 
 [data-theme="dark"] .category-card {
@@ -1251,7 +1406,7 @@ a {
 }
 
 [data-theme="dark"] .featured-box {
-    background-color: var(--color-secondary);
+    background-color: #1e3c72;
 }
 
 [data-theme="dark"] .btn--outline {
@@ -1261,7 +1416,7 @@ a {
 
 [data-theme="dark"] .btn--outline:hover {
     background-color: var(--color-primary);
-    color: var(--color-white);
+    color: #1a1e2a;
 }
 
 [data-theme="dark"] .btn--secondary {
@@ -1271,7 +1426,17 @@ a {
 
 [data-theme="dark"] .btn--secondary:hover {
     background-color: var(--color-primary);
-    color: var(--color-white);
+    color: #1a1e2a;
+    border-color: var(--color-primary);
+}
+
+[data-theme="dark"] .btn--primary {
+    color: #1a1e2a;
+}
+
+[data-theme="dark"] .btn--primary:hover {
+    background-color: transparent;
+    color: var(--color-primary);
     border-color: var(--color-primary);
 }
 
@@ -1299,7 +1464,7 @@ a {
 
 [data-theme="dark"] #searchInput:focus {
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(74, 158, 75, 0.3);
+    box-shadow: 0 0 0 3px rgba(107, 189, 108, 0.3);
 }
 
 [data-theme="dark"] #searchResults {
@@ -1316,7 +1481,9 @@ a {
     background: none;
     border: none;
     cursor: pointer;
-    transition: all 0.3s ease;
+    padding: 0.4rem;
+    border-radius: 50%;
+    transition: background-color 0.25s ease, transform 0.3s ease;
     color: var(--color-text);
 }
 
@@ -1325,11 +1492,11 @@ a {
     transform: rotate(30deg);
 }
 
-[data-theme="dark"] .theme-toggle:hover {
-    background-color: var(--color-gray);
-}
-
-/* --- Transición suave al cambiar tema --- */
-* {
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+/* --- Transición selectiva solo en contenedores base al cambiar tema --- */
+body,
+.header,
+.footer,
+.section-light,
+.section-gray {
+    transition: background-color 0.25s ease, color 0.25s ease;
 }

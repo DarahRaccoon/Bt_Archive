@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  23 NOV 2026 22:10
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  25 NOV 2026 11:31
 **/home/darah/Documentos/Bt_Archive/asignaturas/7-Fenómenos_de_transporte/Resu
 men/0_Main.tex
 
@@ -2150,14 +2150,14 @@ LaTeX Info: Redefining \% on input line 21.
 
 ]
 Capítulo 2.
-(./02.tex (./images/fig:ejercicio_1_cubo.tex) [7
+(./02.tex (../images/fig:ejercicio_1_cubo.tex) [7
 
 
 ]
 Underfull \vbox (badness 1281) has occurred while \output is active []
 
  [8]
-(./images/fig:grafica_de_tipos_de_fluidos.tex))
+(../images/fig:grafica_de_tipos_de_fluidos.tex))
 LaTeX Info: Redefining \. on input line 24.
 LaTeX Info: Redefining \% on input line 24.
  [9]
@@ -2291,7 +2291,7 @@ LaTeX Info: Redefining \% on input line 34.
 
 ]
 Capítulo 5.
-(./07.tex (./tables/tab:fuerzas_por_tipo_de_fluido.tex
+(./07.tex (../tables/tab:fuerzas_por_tipo_de_fluido.tex
 Underfull \hbox (badness 10000) in paragraph at lines 10--11
 []|\TU/IBMPlexSerif(0)/m/n/9 Di-fu-sión y
  []
@@ -2308,23 +2308,23 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 ]
-(./images/fig:representacion_transporte_de_materia.tex)
-(./images/fig:teoria_de_la_pelicula.tex) [24]
-(./images/fig:interfase_liquido_solido.tex)
+(../images/fig:representacion_transporte_de_materia.tex)
+(../images/fig:teoria_de_la_pelicula.tex) [24]
+(../images/fig:interfase_liquido_solido.tex)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 LaTeX Info: Redefining \. on input line 120.
 LaTeX Info: Redefining \% on input line 120.
  [25]
-(./images/fig:equilibrio_de_solutos.tex)
-Underfull \vbox (badness 3250) has occurred while \output is active []
+(../images/fig:equilibrio_de_solutos.tex)
+Underfull \vbox (badness 1314) has occurred while \output is active []
 
  [26]
 LaTeX Info: Redefining \. on input line 200.
 LaTeX Info: Redefining \% on input line 200.
 
-[27] (./images/fig:relacion_concentracion_de_o2_y_q0.tex)
-(./images/fig:resistencias_en_el_transporte_de_oxigeno.tex)
+[27] (../images/fig:relacion_concentracion_de_o2_y_q0.tex)
+(../images/fig:resistencias_en_el_transporte_de_oxigeno.tex)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [28]
@@ -2386,8 +2386,8 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\mhchem@cee' on input line 343.
 
-(./images/fig:medicion_de_kla_metodo_dimanico.tex)
-(./images/fig:pendiente_de_kla.tex) [32]
+(../images/fig:medicion_de_kla_metodo_dimanico.tex)
+(../images/fig:pendiente_de_kla.tex) [32]
 Overfull \hbox (1.34325pt too wide) in paragraph at lines 418--418
 [][] 
  []
@@ -2449,72 +2449,49 @@ LaTeX Info: Redefining \% on input line 40.
 
 
 ] (./0_respuestas.tex
+Underfull \vbox (badness 1371) has occurred while \output is active []
 
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-LaTeX Info: Redefining \. on input line 78.
-LaTeX Info: Redefining \% on input line 78.
-[37
+LaTeX Info: Redefining \. on input line 93.
+LaTeX Info: Redefining \% on input line 93.
+ [37
 
 ]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+ [38]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-[38]
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
+LaTeX Info: Redefining \. on input line 191.
+LaTeX Info: Redefining \% on input line 191.
+ [39]
+[40]
 
 Package hyperref Warning: Suppressing empty link on input line 282.
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+Underfull \vbox (badness 4072) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 288.
-LaTeX Info: Redefining \% on input line 288.
-[39] [40]
-LaTeX Info: Redefining \. on input line 288.
-LaTeX Info: Redefining \% on input line 288.
- [41] [42]
-LaTeX Info: Redefining \. on input line 288.
-LaTeX Info: Redefining \% on input line 288.
- [43] [44]
+LaTeX Info: Redefining \. on input line 282.
+LaTeX Info: Redefining \% on input line 282.
+ [41]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+ [42]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-)
-LaTeX Info: Redefining \. on input line 46.
-LaTeX Info: Redefining \% on input line 46.
- [45
-
-] [46]
-LaTeX Info: Redefining \. on input line 46.
-LaTeX Info: Redefining \% on input line 46.
- [47] (./0_Main.bbl
+LaTeX Info: Redefining \. on input line 342.
+LaTeX Info: Redefining \% on input line 342.
+ [43])
+[44] (./0_Main.bbl
 
 Package natbib Warning: Empty `thebibliography' environment on input line 8.
 
-) [48
+) [45
 
-] (./0_Main.acr)
+] (./0_Main.acr) [46] (./0_Main.gls)
 LaTeX Info: Redefining \. on input line 48.
 LaTeX Info: Redefining \% on input line 48.
- [49] (./0_Main.gls) [50
+ [47
 
 ] (./0_Main.aux
 LaTeX Info: Redefining \. on input line 20.
@@ -2529,22 +2506,22 @@ L3 programming layer <2026-01-19>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `0_Main.out' has not changed.
-(rerunfilecheck)             Checksum: 8C6D30666D3DF9C733EF4ECBCD498EA1;9498.
+(rerunfilecheck)             Checksum: A3E5F1594AC44391E4ACDCB46B809F11;9498.
 )
 
 Here is how much of LuaTeX's memory you used:
- 69017 strings out of 476076
- 195705,3417909 words of node,token memory allocated
+ 69028 strings out of 476076
+ 195699,3417909 words of node,token memory allocated
  37835 words of node memory still in use:
    420 hlist, 58 vlist, 88 rule, 142 disc, 39 local_par, 64 math, 824 glue, 160 
 kern, 104 penalty, 5 margin_kern, 841 glyph, 4323 attribute, 130 glue_spec, 2162
  attribute_list, 16 write, 1146 pdf_literal, 7 pdf_dest, 9 pdf_action, 94 pdf_co
 lorstack, 5 pdf_setmatrix, 5 pdf_save, 5 pdf_restore nodes
-   avail lists: 1:1,2:8433,3:1362,4:308,5:1026,6:97,7:8951,8:116,9:3845,10:33,11
+   avail lists: 1:8,2:4810,3:1441,4:305,5:1026,6:93,7:9112,8:116,9:2624,10:33,11
 :958,12:1
- 89545 multiletter control sequences out of 65536+600000
+ 89574 multiletter control sequences out of 65536+600000
  127 fonts using 14101415 bytes
- 103i,25n,113p,2609b,2592s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 103i,25n,113p,2658b,2592s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSans-Italic.otf></usr/shar
 e/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSerif-Italic.otf></usr/share/texmf-d
 ist/fonts/opentype/ibm/plex/IBMPlexSans-Bold.otf></usr/share/texmf-dist/fonts/op
@@ -2569,10 +2546,10 @@ s/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><
 1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmsy8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><
 /usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on 0_Main.pdf (52 pages, 4759885 bytes).
+Output written on 0_Main.pdf (49 pages, 4759203 bytes).
 
-PDF statistics: 958 PDF objects out of 1000 (max. 8388607)
- 827 compressed objects within 9 object streams
- 296 named destinations out of 1000 (max. 1048576)
+PDF statistics: 925 PDF objects out of 1000 (max. 8388607)
+ 798 compressed objects within 8 object streams
+ 278 named destinations out of 1000 (max. 1048576)
  624 words of extra memory for PDF output out of 10000 (max. 100000000)
 

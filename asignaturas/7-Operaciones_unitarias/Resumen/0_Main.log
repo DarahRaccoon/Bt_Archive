@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  19 NOV 2026 13:07
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  25 NOV 2026 11:28
 **/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Resumen
 /0_Main.tex
 
@@ -1955,12 +1955,12 @@ Package hyperref Info: Link coloring ON on input line 7.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-<../portada.jpg, id=163, 4166.56625pt x 5890.005pt>
+<../portada.jpg, id=174, 4166.56625pt x 5890.005pt>
 File: ../portada.jpg Graphic file (type jpg)
 <use ../portada.jpg>
 Package luatex.def Info: ../portada.jpg  used on input line 11.
 (luatex.def)             Requested size: 597.50787pt x 844.63702pt.
-<../../0-tex_resources/logo_upsin.png, id=164, 1927.4409pt x 903.6159pt>
+<../../0-tex_resources/logo_upsin.png, id=175, 1927.4409pt x 903.6159pt>
 File: ../../0-tex_resources/logo_upsin.png Graphic file (type png)
 <use ../../0-tex_resources/logo_upsin.png>
 Package luatex.def Info: ../../0-tex_resources/logo_upsin.png  used on input li
@@ -2091,7 +2091,7 @@ Capítulo 1.
 (./03.tex [2
 
 
-] (./images/fig:fuerzas_de_aceleracion_en_campo_centrifugo.tex)
+] (../images/fig:fuerzas_de_aceleracion_en_campo_centrifugo.tex)
 LaTeX Info: Redefining \. on input line 66.
 LaTeX Info: Redefining \% on input line 66.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
@@ -2104,11 +2104,11 @@ LaTeX Info: Redefining \% on input line 146.
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [6]
-(./images/fig:centrífuga_tubular.tex) (./images/fig:centrifuga_de_discos.tex)
+(../images/fig:centrífuga_tubular.tex) (../images/fig:centrifuga_de_discos.tex
+)
 LaTeX Info: Redefining \. on input line 230.
 LaTeX Info: Redefining \% on input line 230.
-
-[7]
+ [7]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [8]
@@ -2146,21 +2146,55 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 
 ]
 Capítulo 2.
-(./04.tex (./images/fig:esquema_de_equipo_de_filtracion.tex) [19
+(./04.tex (../images/fig:esquema_de_equipo_de_filtracion.tex) [19
 
 ] [20]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 113.
-LaTeX Info: Redefining \% on input line 113.
+LaTeX Info: Redefining \. on input line 112.
+LaTeX Info: Redefining \% on input line 112.
  [21]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [22])
-LaTeX Info: Redefining \. on input line 40.
-LaTeX Info: Redefining \% on input line 40.
+LaTeX Info: Redefining \. on input line 29.
+LaTeX Info: Redefining \% on input line 29.
 
 [23] [24]
+Capítulo 3.
+(./05.tex) [25
+
+]
+Capítulo 4.
+(./06.tex (../images/fig:variacion_de_temperaturas_en_esterilizacion.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [26
+
+]
+(../images/fig:variacion_de_k_en_esterilizacion.tex)
+(../images/fig:variacion_de_temperaturas_en_esterilizacion_experimental.tex
+PGFPlots: reading {data/esterilizacion.dat}
+)
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+[][]
+ []
+
+(../images/fig:variacion_de_k_en_esterilizacion_experimental.tex
+PGFPlots: reading {data/esterilizacion.dat}
+)
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+[][]
+ []
+
+)
+LaTeX Info: Redefining \. on input line 31.
+LaTeX Info: Redefining \% on input line 31.
+ [27]
+Capítulo 5.
+(./07.tex) [28
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: luatex
 * paper: <default>
@@ -2197,30 +2231,33 @@ LaTeX Info: Redefining \% on input line 40.
 \tf@ej=\write9
 
 \openout9 = 0_Main.ej
- [25
+ [29
 
 
-] (./0_respuestas.tex [26
-
-]
-LaTeX Info: Redefining \. on input line 209.
-LaTeX Info: Redefining \% on input line 209.
- [27] [28]
-LaTeX Info: Redefining \. on input line 209.
-LaTeX Info: Redefining \% on input line 209.
- [29] [30]
-LaTeX Info: Redefining \. on input line 209.
-LaTeX Info: Redefining \% on input line 209.
-
-[31]) [32] (./0_Main.bbl) [33
-
-] (./0_Main.acr) [34] (./0_Main.gls)
-LaTeX Info: Redefining \. on input line 49.
-LaTeX Info: Redefining \% on input line 49.
- [35
+] (./0_respuestas.tex [30
 
 ]
-(./0_Main.aux
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [31]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [32]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 244.
+LaTeX Info: Redefining \% on input line 244.
+ [33])
+[34] (./0_Main.bbl) [35
+
+] (./0_Main.acr) [36] (./0_Main.gls)
+LaTeX Info: Redefining \. on input line 48.
+LaTeX Info: Redefining \% on input line 48.
+ [37
+
+] (./0_Main.aux
 LaTeX Info: Redefining \. on input line 20.
 LaTeX Info: Redefining \% on input line 20.
 )
@@ -2229,26 +2266,25 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 
-
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `0_Main.out' has not changed.
-(rerunfilecheck)             Checksum: 48A84A5E72F7E6765EEB2CF0EEF6846B;6508.
+(rerunfilecheck)             Checksum: 94B3C74D9355A8EF2F931EB03D2A127B;7383.
 )
 
 Here is how much of LuaTeX's memory you used:
- 68330 strings out of 476076
- 195710,2848258 words of node,token memory allocated
- 17142 words of node memory still in use:
-   185 hlist, 24 vlist, 28 rule, 76 disc, 17 local_par, 5 math, 373 glue, 89 ker
-n, 38 penalty, 3 margin_kern, 443 glyph, 1797 attribute, 130 glue_spec, 899 attr
-ibute_list, 8 write, 371 pdf_literal, 2 pdf_dest, 12 pdf_action, 100 pdf_colorst
-ack, 2 pdf_setmatrix, 2 pdf_save, 2 pdf_restore nodes
-   avail lists: 2:8133,3:1693,4:315,5:1586,6:135,7:12062,8:160,9:3785,10:34,11:1
-187,12:1
- 89030 multiletter control sequences out of 65536+600000
- 109 fonts using 11774191 bytes
- 103i,17n,113p,2606b,1294s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 68886 strings out of 476076
+ 195700,2848258 words of node,token memory allocated
+ 52680 words of node memory still in use:
+   514 hlist, 34 vlist, 42 rule, 115 disc, 28 local_par, 85 math, 1212 glue, 126
+ kern, 65 penalty, 5 margin_kern, 746 glyph, 7383 attribute, 130 glue_spec, 3692
+ attribute_list, 14 write, 2408 pdf_literal, 3 pdf_dest, 14 pdf_action, 128 pdf_
+colorstack, 4 pdf_setmatrix, 4 pdf_save, 4 pdf_restore nodes
+   avail lists: 1:4,2:4303,3:4442,4:193,5:1234,6:87,7:8189,8:160,9:2141,10:34,11
+:1148,12:1
+ 89529 multiletter control sequences out of 65536+600000
+ 111 fonts using 12098527 bytes
+ 103i,19n,113p,2655b,2844s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSerif-Italic.otf></usr/sha
 re/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSans-Regular.otf></usr/share/texmf-
 dist/fonts/opentype/ibm/plex/IBMPlexSans-Bold.otf></usr/share/texmf-dist/fonts/o
@@ -2265,13 +2301,14 @@ nts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/texmf-dist/fonts/type1/public/
 amsfonts/cm/cmr6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.
 pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/t
 exmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts
-/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf-dist/fonts/type1/public/am
-sfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.
-pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on 0_Main.pdf (37 pages, 2389489 bytes).
+/type1/public/amsfonts/cm/cmsy5.pfb></usr/share/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmsy6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.
+pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/
+texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
+Output written on 0_Main.pdf (39 pages, 2421324 bytes).
 
-PDF statistics: 716 PDF objects out of 1000 (max. 8388607)
- 601 compressed objects within 7 object streams
- 181 named destinations out of 1000 (max. 1048576)
- 571 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 745 PDF objects out of 1000 (max. 8388607)
+ 627 compressed objects within 7 object streams
+ 187 named destinations out of 1000 (max. 1048576)
+ 595 words of extra memory for PDF output out of 10000 (max. 100000000)
 

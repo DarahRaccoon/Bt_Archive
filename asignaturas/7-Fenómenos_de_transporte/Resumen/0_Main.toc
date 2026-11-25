@@ -46,5 +46,5 @@
 \contentsline {section}{\numberline {2}Presión en fluidos}{37}{section.Alph0.2}%
 \contentsline {section}{\numberline {3}Transferencia de momento lineal}{38}{section.Alph0.3}%
 \contentsline {section}{\numberline {4}Transporte de calor}{39}{section.Alph0.4}%
-\contentsline {section}{\numberline {5}Transporte de masa}{45}{section.Alph0.5}%
-\contentsline {chapter}{Bibliografía}{48}{appendix*.52}%
+\contentsline {section}{\numberline {5}Transporte de masa}{43}{section.Alph0.5}%
+\contentsline {chapter}{Bibliografía}{45}{appendix*.37}%
