@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  25 NOV 2026 11:28
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  25 NOV 2026 17:40
 **/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Resumen
 /0_Main.tex
 
@@ -1955,12 +1955,12 @@ Package hyperref Info: Link coloring ON on input line 7.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-<../portada.jpg, id=174, 4166.56625pt x 5890.005pt>
+<../portada.jpg, id=170, 4166.56625pt x 5890.005pt>
 File: ../portada.jpg Graphic file (type jpg)
 <use ../portada.jpg>
 Package luatex.def Info: ../portada.jpg  used on input line 11.
 (luatex.def)             Requested size: 597.50787pt x 844.63702pt.
-<../../0-tex_resources/logo_upsin.png, id=175, 1927.4409pt x 903.6159pt>
+<../../0-tex_resources/logo_upsin.png, id=171, 1927.4409pt x 903.6159pt>
 File: ../../0-tex_resources/logo_upsin.png Graphic file (type png)
 <use ../../0-tex_resources/logo_upsin.png>
 Package luatex.def Info: ../../0-tex_resources/logo_upsin.png  used on input li
@@ -2157,19 +2157,15 @@ LaTeX Info: Redefining \% on input line 112.
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [22])
-LaTeX Info: Redefining \. on input line 29.
-LaTeX Info: Redefining \% on input line 29.
+LaTeX Info: Redefining \. on input line 30.
+LaTeX Info: Redefining \% on input line 30.
 
 [23] [24]
 Capítulo 3.
-(./05.tex) [25
-
-]
-Capítulo 4.
 (./06.tex (../images/fig:variacion_de_temperaturas_en_esterilizacion.tex)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [26
+ [25
 
 ]
 (../images/fig:variacion_de_k_en_esterilizacion.tex)
@@ -2187,12 +2183,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 61--61
 [][]
  []
 
-)
-LaTeX Info: Redefining \. on input line 31.
-LaTeX Info: Redefining \% on input line 31.
- [27]
-Capítulo 5.
-(./07.tex) [28
+) [26]
+Capítulo 4.
+(./07.tex) [27
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2231,31 +2224,35 @@ Capítulo 5.
 \tf@ej=\write9
 
 \openout9 = 0_Main.ej
+ [28
+
+
+] (./0_respuestas.tex
+LaTeX Info: Redefining \. on input line 80.
+LaTeX Info: Redefining \% on input line 80.
  [29
-
-
-] (./0_respuestas.tex [30
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 114.
-LaTeX Info: Redefining \% on input line 114.
+ [30]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 203.
+LaTeX Info: Redefining \% on input line 203.
  [31]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [32]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [32])
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
 
-LaTeX Info: Redefining \. on input line 244.
-LaTeX Info: Redefining \% on input line 244.
- [33])
-[34] (./0_Main.bbl) [35
+[33] (./0_Main.bbl) [34
 
-] (./0_Main.acr) [36] (./0_Main.gls)
+] (./0_Main.acr)
 LaTeX Info: Redefining \. on input line 48.
 LaTeX Info: Redefining \% on input line 48.
- [37
+ [35] (./0_Main.gls) [36
 
 ] (./0_Main.aux
 LaTeX Info: Redefining \. on input line 20.
@@ -2269,20 +2266,20 @@ L3 programming layer <2026-01-19>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `0_Main.out' has not changed.
-(rerunfilecheck)             Checksum: 94B3C74D9355A8EF2F931EB03D2A127B;7383.
+(rerunfilecheck)             Checksum: F2511C0469B90564CC982778C60B8A9D;7085.
 )
 
 Here is how much of LuaTeX's memory you used:
- 68886 strings out of 476076
+ 68873 strings out of 476076
  195700,2848258 words of node,token memory allocated
  52680 words of node memory still in use:
    514 hlist, 34 vlist, 42 rule, 115 disc, 28 local_par, 85 math, 1212 glue, 126
  kern, 65 penalty, 5 margin_kern, 746 glyph, 7383 attribute, 130 glue_spec, 3692
  attribute_list, 14 write, 2408 pdf_literal, 3 pdf_dest, 14 pdf_action, 128 pdf_
 colorstack, 4 pdf_setmatrix, 4 pdf_save, 4 pdf_restore nodes
-   avail lists: 1:4,2:4303,3:4442,4:193,5:1234,6:87,7:8189,8:160,9:2141,10:34,11
+   avail lists: 1:4,2:4309,3:4442,4:193,5:1234,6:87,7:8189,8:160,9:2141,10:34,11
 :1148,12:1
- 89529 multiletter control sequences out of 65536+600000
+ 89523 multiletter control sequences out of 65536+600000
  111 fonts using 12098527 bytes
  103i,19n,113p,2655b,2844s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSerif-Italic.otf></usr/sha
@@ -2305,10 +2302,10 @@ exmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts
 sfonts/cm/cmsy6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.
 pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/
 texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on 0_Main.pdf (39 pages, 2421324 bytes).
+Output written on 0_Main.pdf (38 pages, 2420434 bytes).
 
-PDF statistics: 745 PDF objects out of 1000 (max. 8388607)
- 627 compressed objects within 7 object streams
- 187 named destinations out of 1000 (max. 1048576)
- 595 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 736 PDF objects out of 1000 (max. 8388607)
+ 619 compressed objects within 7 object streams
+ 185 named destinations out of 1000 (max. 1048576)
+ 587 words of extra memory for PDF output out of 10000 (max. 100000000)
 

@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex 0_Main"] 1795545893.69215 "0_Main.aux" "0_Main.bbl" "0_Main" 1795631339.45319 0
+["bibtex 0_Main"] 1795653610.7796 "0_Main.aux" "0_Main.bbl" "0_Main" 1795653622.75432 0
   "./Main.bib" 1795539883.88617 2984 db5ce97b209e902293d1195a18d04d24 ""
   "/usr/share/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1775415801 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "0_Main.aux" 1795631338.54844 14531 d28ff3fdb8022512dad5cdef848280d4 "lualatex"
+  "0_Main.aux" 1795653621.85432 14311 3c4d3733ec3f65febc1e2300ff6537dd "lualatex"
   (generated)
   "0_Main.bbl"
   "0_Main.blg"
   (rewritten before read)
-["lualatex"] 1795631328.4936 "/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Resumen/0_Main.tex" "0_Main.pdf" "0_Main" 1795631339.45339 0
+["lualatex"] 1795653610.96824 "/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Resumen/0_Main.tex" "0_Main.pdf" "0_Main" 1795653622.75464 0
   "../../0-tex_resources/glosario_general.tex" 1793766598.61943 2384 e885c218314e3b7c546cfd91e022aa3e ""
   "../../0-tex_resources/logo_upsin.png" 1778867970.62697 386081 192a5d399e668da3c073c3f974ed4d33 ""
   "../images/fig:centrifuga_de_discos.tex" 1794861962.89119 3101 70764e254b161e27f0a13364604cc7a1 ""
@@ -30,9 +30,9 @@
   "/home/darah/.texlive/texmf-var/luatex-cache/generic/fonts/otl/ibmplexserif-regular.luc" 1790467290.56035 503268 da35e5e892ba406b79bb915cc1428897 ""
   "/home/darah/.texlive/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-bold.luc" 1790465304.39642 128397 dc8cded2bbafe8195c86cdaea92e40b2 ""
   "/home/darah/.texlive/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc" 1790465304.03941 127314 7c5efae986e60281c7ad546cf8ed9a14 ""
-  "/home/darah/.texlive/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc" 1795628280.81075 35622 d71ce7a8e41ee1643ab0afd03dafa467 ""
+  "/home/darah/.texlive/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc" 1795634829.50504 37969 1f82f2e583592c94fa4e3a2fe99ace37 ""
   "/home/darah/.texlive/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz" 1790638341.74601 443539 61843b3a453ad8767a5dd73dd397d25f ""
-  "/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Resumen/0_Main.tex" 1795631327.94343 1101 b8f2d54e833539535369ce5d3586072e ""
+  "/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Resumen/0_Main.tex" 1795653597.89178 1093 7104266d2a910c5807824b31164d9ec5 ""
   "/home/darah/texmf/tex/latex/Classes/AsignaturaResumen.cls" 1795545875.45526 10738 3d868422977dfe455fffbf943e0c1842 ""
   "/home/darah/texmf/tex/latex/Packages/mychemfig.sty" 1789440855.52094 893 fcb2222ca4ef806c2e6612bb5b0708ee ""
   "/home/darah/texmf/tex/latex/Packages/myunits.sty" 1795206224.67108 798 6234b053c9153b5d077b5d81fb1eaf1e ""
@@ -446,17 +446,16 @@
   "/var/lib/texmf/web2c/luahbtex/lualatex.fmt" 1792542914 5659012 01c878cc1fea811ee86e25c36f777519 ""
   "03.tex" 1795631308.06551 40773 6eab527bf89aecf7081ebeab47d907da ""
   "04.tex" 1795631315.08477 12789 93d9c79f9cd5d555cf6d44c51e7c0cff ""
-  "05.tex" 1793842176.20129 0 d41d8cd98f00b204e9800998ecf8427e ""
   "06.tex" 1795631323.85346 2522 0e914542435be94234c4063c6171cdf3 ""
   "07.tex" 1793842176.20129 0 d41d8cd98f00b204e9800998ecf8427e ""
   "0_Main.acr" 1795065901.81743 6 9f404503043ec80c08484be9f659189e ""
-  "0_Main.aux" 1795631338.54844 14531 d28ff3fdb8022512dad5cdef848280d4 "lualatex"
-  "0_Main.bbl" 1795545893.85271 639 6d59ae9c2c518199ca0e39f2431dbae1 "bibtex 0_Main"
-  "0_Main.ej" 1795631338.55187 546 4ce16c8e23378025d853ab37daee82e1 "lualatex"
+  "0_Main.aux" 1795653621.85432 14311 3c4d3733ec3f65febc1e2300ff6537dd "lualatex"
+  "0_Main.bbl" 1795653610.95635 639 6d59ae9c2c518199ca0e39f2431dbae1 "bibtex 0_Main"
+  "0_Main.ej" 1795653621.85832 546 4ce16c8e23378025d853ab37daee82e1 "lualatex"
   "0_Main.gls" 1795065901.81754 6 9f404503043ec80c08484be9f659189e ""
-  "0_Main.out" 1795631338.55087 7383 94b3c74d9355a8ef2f931eb03d2a127b "lualatex"
-  "0_Main.tex" 1795631327.94343 1101 b8f2d54e833539535369ce5d3586072e ""
-  "0_Main.toc" 1795631338.55187 3130 c1ca990d0e5aaf0c3221e12f908db672 "lualatex"
+  "0_Main.out" 1795653621.85732 7085 f2511c0469b90564cc982778c60b8a9d "lualatex"
+  "0_Main.tex" 1795653597.89178 1093 7104266d2a910c5807824b31164d9ec5 ""
+  "0_Main.toc" 1795653621.85832 3027 46fc8e5a655a1c6c03bb32c0c26a982f "lualatex"
   "0_respuestas.tex" 1795544187.70713 17370 c663f19953a45ff913a2b0be68ef31e6 ""
   "data/esterilizacion.dat" 1794677625.07543 2861 7a26631b87b6317fa6ecabc265848970 ""
   (generated)
