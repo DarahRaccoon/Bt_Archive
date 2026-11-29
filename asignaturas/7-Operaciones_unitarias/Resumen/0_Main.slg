@@ -1,7 +1,7 @@
 This is makeindex, version 2.18 [TeX Live 2026] (kpathsea + Thai support).
 Scanning style file ./0_Main.ist...........................done (27 attributes redefined, 0 ignored).
-Scanning input file 0_Main.slo....done (3 entries accepted, 0 rejected).
-Sorting entries....done (4 comparisons).
-Generating output file 0_Main.sls....done (7 lines written, 0 warnings).
+Scanning input file 0_Main.slo....done (671 entries accepted, 0 rejected).
+Sorting entries........done (7425 comparisons).
+Generating output file 0_Main.sls....done (171 lines written, 0 warnings).
 Output written in 0_Main.sls.
 Transcript written in 0_Main.slg.

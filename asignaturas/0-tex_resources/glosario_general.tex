@@ -70,6 +70,281 @@
     % ---- Símbolos ----
 
 
-\glsxtrnewsymbol[description={Eficiencia de esterilización},symbol={\unit{\rpm}}]{eta_est}{\ensuremath{\eta_{\text{est}}}}
-\glsxtrnewsymbol[description={Coeficiente global de transferencia de calor}]{U}{\ensuremath{U}}
-\glsxtrnewsymbol[description={Velocidad angular de centrifugación}]{omega}{\ensuremath{\omega}}
+% ---- Generales y Centrifugación ----
+
+\glsxtrnewsymbol[
+    description={Aceleración centrífuga},
+    symbol={\unit{\m\per\s\squared}}
+]{ac}{\ensuremath{a_{c}}}
+
+\glsxtrnewsymbol[
+    description={Aceleración de la gravedad},
+    symbol={\unit{\m\per\s\squared}}
+]{g}{\ensuremath{g}}
+
+\glsxtrnewsymbol[
+    description={Velocidad angular de rotación},
+    symbol={\unit{\radian\per\s}}
+]{omega}{\ensuremath{\omega}}
+
+\glsxtrnewsymbol[
+    description={Velocidad de giro del rotor},
+    symbol={\unit{\rpm}}
+]{N_rpm}{\ensuremath{N}}
+
+\glsxtrnewsymbol[
+    description={Diámetro de partícula},
+    symbol={\unit{\m}}
+]{dp}{\ensuremath{d_{p}}}
+
+\glsxtrnewsymbol[
+    description={Diámetro crítico de corte},
+    symbol={\unit{\m}}
+]{dc}{\ensuremath{d_{c}}}
+
+\glsxtrnewsymbol[
+    description={Densidad de la partícula},
+    symbol={\unit{\kg\per\m\cubed}}
+]{rhop}{\ensuremath{\rho_{p}}}
+
+\glsxtrnewsymbol[
+    description={Densidad del fluido o medio líquido},
+    symbol={\unit{\kg\per\m\cubed}}
+]{rhol}{\ensuremath{\rho_{L}}}
+
+\glsxtrnewsymbol[
+    description={Diferencia de densidades ($\rho_{p} - \rho_{L}$)},
+    symbol={\unit{\kg\per\m\cubed}}
+]{deltarho}{\ensuremath{\Delta\rho}}
+
+\glsxtrnewsymbol[
+    description={Viscosidad dinámica del fluido},
+    symbol={\unit{\pascal\s}}
+]{mu}{\ensuremath{\mu}}
+
+\glsxtrnewsymbol[
+    description={Fuerza de aceleración centrífuga},
+    symbol={\unit{\newton}}
+]{Fac}{\ensuremath{F_{ac}}}
+
+\glsxtrnewsymbol[
+    description={Fuerza de flotación},
+    symbol={\unit{\newton}}
+]{Ff}{\ensuremath{F_{f}}}
+
+\glsxtrnewsymbol[
+    description={Fuerza de arrastre},
+    symbol={\unit{\newton}}
+]{Fa}{\ensuremath{F_{a}}}
+
+\glsxtrnewsymbol[
+    description={Velocidad terminal de sedimentación},
+    symbol={\unit{\m\per\s}}
+]{vinf}{\ensuremath{v_{\infty}}}
+
+\glsxtrnewsymbol[
+    description={Velocidad de sedimentación gravitacional},
+    symbol={\unit{\m\per\s}}
+]{vg}{\ensuremath{v_{g}}}
+
+\glsxtrnewsymbol[
+    description={Caudal volumétrico de alimentación},
+    symbol={\unit{\m\cubed\per\s}}
+]{Q}{\ensuremath{Q}}
+
+\glsxtrnewsymbol[
+    description={Factor Sigma (área equivalente de sedimentación)},
+    symbol={\unit{\m\squared}}
+]{Sigma}{\ensuremath{\Sigma}}
+
+\glsxtrnewsymbol[
+    description={Radio interno de la pared del tazón o radio exterior del disco},
+    symbol={\unit{\m}}
+]{R0}{\ensuremath{R_{0}}}
+
+\glsxtrnewsymbol[
+    description={Radio de la interfase líquida o radio interior del disco},
+    symbol={\unit{\m}}
+]{R1}{\ensuremath{R_{1}}}
+
+\glsxtrnewsymbol[
+    description={Número de discos en la pila},
+    symbol={-}
+]{Nd}{\ensuremath{N_{d}}}
+
+\glsxtrnewsymbol[
+    description={Ángulo de inclinación de los discos},
+    symbol={\unit{\degree}}
+]{theta}{\ensuremath{\theta}}
+
+\glsxtrnewsymbol[
+    description={Eficiencia hidrodinámica de separación},
+    symbol={-}
+]{ef_hid}{\ensuremath{e}}
+
+
+% ---- Filtración ----
+
+
+\glsxtrnewsymbol[
+    description={Caída o gradiente de presión},
+    symbol={\unit{\pascal}}
+]{deltaP}{\ensuremath{\Delta P}}
+
+\glsxtrnewsymbol[
+    description={Permeabilidad del medio filtrante},
+    symbol={\unit{\m\squared}}
+]{k_perm}{\ensuremath{k}}
+
+\glsxtrnewsymbol[
+    description={Resistencia total a la filtración},
+    symbol={\unit{\per\m}}
+]{R_filt}{\ensuremath{R}}
+
+\glsxtrnewsymbol[
+    description={Resistencia de la torta},
+    symbol={\unit{\per\m}}
+]{Rc}{\ensuremath{R_{c}}}
+
+\glsxtrnewsymbol[
+    description={Resistencia del medio filtrante},
+    symbol={\unit{\per\m}}
+]{Rm}{\ensuremath{R_{m}}}
+
+\glsxtrnewsymbol[
+    description={Resistencia específica de la torta},
+    symbol={\unit{\m\per\kg}}
+]{alpha_torta}{\ensuremath{\alpha}}
+
+\glsxtrnewsymbol[
+    description={Concentración de sólidos secos por volumen de filtrado},
+    symbol={\unit{\kg\per\m\cubed}}
+]{rhoc}{\ensuremath{\rho_{c}}}
+
+\glsxtrnewsymbol[
+    description={Índice de compresibilidad de la torta},
+    symbol={-}
+]{s_comp}{\ensuremath{s}}
+
+
+% ---- Esterilización ----
+
+
+\glsxtrnewsymbol[
+    description={Constante cinética de muerte térmica},
+    symbol={\unit{\per\min}}
+]{k_est}{\ensuremath{k}}
+
+\glsxtrnewsymbol[
+    description={Energía de activación},
+    symbol={\unit{\kilo\J\per\mole}}
+]{Ea}{\ensuremath{E_{a}}}
+
+\glsxtrnewsymbol[
+    description={Constante universal de los gases ideales},
+    symbol={\unit{\J\per\mole\per\kelvin}}
+]{R_gas}{\ensuremath{R}}
+
+\glsxtrnewsymbol[
+    description={Número inicial de microorganismos o esporas},
+    symbol={-}
+]{N0}{\ensuremath{N_{0}}}
+
+\glsxtrnewsymbol[
+    description={Número final de microorganismos sobrevivientes},
+    symbol={-}
+]{N_est}{\ensuremath{N}}
+
+\glsxtrnewsymbol[
+    description={Criterio Nabla (factor de delogaritmización)},
+    symbol={-}
+]{nabla}{\ensuremath{\nabla}}
+
+\glsxtrnewsymbol[
+    description={Tiempo de reducción decimal},
+    symbol={\unit{\min}}
+]{D_est}{\ensuremath{D}}
+
+\glsxtrnewsymbol[
+    description={Eficiencia de esterilización},
+    symbol={\unit{\percent}}
+]{eta_est}{\ensuremath{\eta_{\text{est}}}}
+
+
+% ---- Evaporación ----
+
+
+\glsxtrnewsymbol[
+    description={Flujo másico de alimentación},
+    symbol={\unit{\kg\per\hour}}
+]{F_evap}{\ensuremath{F}}
+
+\glsxtrnewsymbol[
+    description={Flujo másico de producto concentrado},
+    symbol={\unit{\kg\per\hour}}
+]{L_evap}{\ensuremath{L}}
+
+\glsxtrnewsymbol[
+    description={Flujo másico de vapor generado},
+    symbol={\unit{\kg\per\hour}}
+]{V_evap}{\ensuremath{V}}
+
+\glsxtrnewsymbol[
+    description={Flujo másico de vapor de calefacción},
+    symbol={\unit{\kg\per\hour}}
+]{S_evap}{\ensuremath{S}}
+
+\glsxtrnewsymbol[
+    description={Fracción másica de sólidos en la alimentación},
+    symbol={-}
+]{xF}{\ensuremath{x_{F}}}
+
+\glsxtrnewsymbol[
+    description={Fracción másica de sólidos en el concentrado},
+    symbol={-}
+]{xL}{\ensuremath{x_{L}}}
+
+\glsxtrnewsymbol[
+    description={Flujo de calor transferido},
+    symbol={\unit{\kilo\J\per\hour}}
+]{q_calor}{\ensuremath{q}}
+
+\glsxtrnewsymbol[
+    description={Calor específico de la alimentación},
+    symbol={\unit{\kilo\J\per\kg\per\kelvin}}
+]{CpF}{\ensuremath{C_{p,F}}}
+
+\glsxtrnewsymbol[
+    description={Calor latente de vaporización del solvente},
+    symbol={\unit{\kilo\J\per\kg}}
+]{lambdaV}{\ensuremath{\lambda_{V}}}
+
+\glsxtrnewsymbol[
+    description={Calor latente de condensación del vapor de calefacción},
+    symbol={\unit{\kilo\J\per\kg}}
+]{lambdaS}{\ensuremath{\lambda_{S}}}
+
+\glsxtrnewsymbol[
+    description={Entalpía específica en fase líquida},
+    symbol={\unit{\kilo\J\per\kg}}
+]{h_liq}{\ensuremath{h}}
+
+\glsxtrnewsymbol[
+    description={Entalpía específica en fase vapor},
+    symbol={\unit{\kilo\J\per\kg}}
+]{H_vap}{\ensuremath{H}}
+
+\glsxtrnewsymbol[
+    description={Coeficiente global de transferencia de calor},
+    symbol={\unit{\watt\per\m\squared\per\kelvin}}
+]{U}{\ensuremath{U}}
+
+\glsxtrnewsymbol[
+    description={Área de transferencia de calor},
+    symbol={\unit{\m\squared}}
+]{A_trans}{\ensuremath{A}}
+
+\glsxtrnewsymbol[
+    description={Economía del vapor},
+    symbol={-}
+]{E_econ}{\ensuremath{E}}

@@ -1,75 +1,133 @@
+La evaporación es una operación unitaria muy frecuente en la industria, y es empleada principalmente para concentrar soluciones eliminando un solvente volátil (generalmente agua) de un soluto no volátil, siempre que los componentes de interés no sufran degradación térmica al elevar la temperatura. En muchos bioprocesos se utiliza acoplada a otras etapas de separación, por ejemplo, a continuación de operaciones con membranas como la ultrafiltración o la ósmosis inversa.\citep{diazfernandezIngenieriaBioprocesos2021}
 
-La evaporación es una operación unitaria muy frecuente en la industria de base biológica, empleada principalmente para concentrar soluciones eliminando un solvente volátil (generalmente agua) de un soluto no volátil, siempre que los componentes de interés no sufran degradación térmica al elevar la temperatura. En muchos bioprocesos se utiliza acoplada a otras etapas de separación, por ejemplo, a continuación de operaciones con membranas como la ultrafiltración o la ósmosis inversa.\citep{diazfernandezIngenieriaBioprocesos2021}
-
-En un evaporador típico, el líquido en ebullición se encuentra dentro de un recipiente provisto de una superficie de calentamiento —generalmente haces de tubos o placas verticales u horizontales— que suministra la energía térmica necesaria. Este intercambio puede realizarse mediante resistencias eléctricas, un fluido térmico o, lo más habitual en la industria, vapor saturado que condensa en el lado opuesto de la superficie.\citep{geankoplisProcesosTransporteOperaciones1998}
+En un evaporador típico, el líquido en ebullición se encuentra dentro de un recipiente provisto de una superficie de calentamiento que suministran la energía térmica necesaria. Este intercambio puede realizarse mediante resistencias eléctricas, un fluido térmico o, lo más común en la industria, vapor saturado que condensa en el lado opuesto de la superficie.\citep{geankoplisProcesosTransporteOperaciones1998}
 
 Durante la operación, el líquido se mantiene en su punto de ebullición correspondiente a la presión interna del equipo, mientras que la superficie de calentamiento opera a una temperatura superior. Sobre dicha superficie se generan burbujas de vapor que ascienden a través de la masa líquida hasta acumularse en el espacio superior (cámara de vapor), desde donde el vapor generado se extrae continuamente.\citep{geankoplisProcesosTransporteOperaciones1998}
 
-Para productos biológicos termolábiles (proteínas, enzimas, vitaminas o caldos de fermentación) que se desnaturalizan por encima de $\qtyrange{50}{60}{\degreeCelsius}$, se recurre a la \emph{evaporación al vacío}. Al reducir la presión en la cámara de ebullición mediante un condensador continuo y una bomba de vacío que extraiga los gases no condensables, disminuye el punto de ebullición del solvente, permitiendo concentrar el medio a temperaturas suaves sin comprometer su actividad biológica.
+Para productos biológicos termolábiles (proteínas, enzimas, vitaminas o caldos de fermentación) que se desnaturalizan por encima de $\qtyrange{50}{60}{\degreeCelsius}$, se recurre a la evaporación al vacío. Al reducir la presión en la cámara de ebullición mediante un condensador continuo y una bomba de vacío que extraiga los gases no condensables, disminuye el punto de ebullición del solvente, permitiendo concentrar el medio a temperaturas suaves sin comprometer su actividad biológica.
+
+\marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:diagrama_de_evaporador}}
+    \rule{\linewidth}{0.5pt}
+    \caption[Diagrama de un evaporador]{Diagrama de un evaporador. La alimentación ($\gls{F_evap}$), al ser sometida al calor aportado por el flujo másico de vapor ($\gls{S_evap}$), se convierte parcialmente en vapor ($\gls{V_evap}$) que es extraído constantemente del tanque. El líquido de salida ($\gls{L_evap}$) termina más concentrado y el vapor, al ceder calor, se condensa ($C$).}
+    \label{fig:diagrama_de_evaporador}
+\end{figure}\end{minipage}}
+
 
 
 \section{Ecuaciones de operación}
 
-Para dimensionar un evaporador de efecto simple se plantean los balances de materia y energía en estado estacionario entre las corrientes de alimentación ($F$), producto concentrado ($L$) y vapor generado ($V$), siendo $x$ la fracción másica de soluto en cada corriente.
-
-El balance global de materia es:
+La principal forma de analizar una operación de evaporación es mediante balances de materia y energía, esto contemplando la alimentación ($\gls{F_evap}$), el producto concentrado ($\gls{L_evap}$) y el vapor generado por la evaporación ($\gls{V_evap}$), siendo $x$ la fracción de sólidos. 
 
 \begin{equation}
-    F = L + V
+    \gls{F_evap} = \gls{L_evap} + \gls{V_evap}
 \end{equation}
 
-Suponiendo que el vapor generado está libre de soluto ($x_{V} = 0$), el balance de materia para los sólidos o solutos no volátiles queda:
+\subsection{Balance de materia}
+
+Para el balance de materia para sólidos podemos tener en cuenta que $\gls{V_evap}$ no suele llevarse consigo solutos, por lo que podemos contemplar únicamente los flujos de $\gls{F_evap}$ y $\gls{L_evap}$ y sus fracciones de sólidos.
 
 \begin{equation}
-    F \cdot x_{F} = L \cdot x_{L}
+    \gls{F_evap} \cdot \gls{xF} = \gls{L_evap} \cdot \gls{xL}
 \end{equation}
 
-Por su parte, el balance general de energía —incluyendo el caudal de vapor vivo de calefacción ($S$) que entra saturado y sale condensado a la misma temperatura ($T_{S}$) cediendo su calor latente ($\lambda_{S} = H_{S} - h_{C}$)— se expresa mediante entalpías específicas ($h$ para líquido y $H$ para vapor) como:
+\subsection{Balance de energía}
+
+Por su parte, el balance general de energía se basa en determinar la cantidad de energía ($\gls{q_calor}$) que el vapor de calentamiento debe ceder a $\gls{F_evap}$ para que una fracción determinada se convierta en vapor ($\gls{V_evap}$) y así obtener una salida con la concentración de sólidos deseada ($\gls{L_evap}$). Este cálculo puede abordarse mediante dos enfoques dependiendo de los datos disponibles y del efecto que puedan estar generando la concentración de los solutos en las características del líquido (\autoref{sec:efecto_de_los_solutos}).
+
+\subsubsection{Balance con calor específico}
+
+El calor que el vapor de calentamiento aporta a $\gls{F_evap}$ se puede dividir en dos: calor latente y calor sensible. 
+
+El \emph{calor sensible} (${\gls{q_calor}}_{\text{sensible}}$) es aquel que genera un cambio de temperatura en $\gls{F_evap}$ sin llegar a un cambio de fase. Es pues aquel calor que nos ayudará a llevar $\gls{F_evap}$ desde su temperatura de entrada ($T_{F}$) a su temperatura de ebullición ($T_{1}$). Para esto necesitamos el calor específico de $\gls{F_evap}$ ($\gls{CpF}$, \unit{\kilo\J\per\kg\per\kelvin})
+
+\resumebox{definicion}{Calor específico}{Cantidad de energía calorífica necesaria para elevar la temperatura de una unidad de masa de una sustancia en un grado Celsius o Kelvin}
 
 \begin{equation}
-    q = S \cdot \lambda_{S} = V \cdot H_{V} + L \cdot h_{L} - F \cdot h_{F}
+    {\gls{q_calor}}_{\text{sensible}} = \gls{F_evap} \cdot \gls{CpF} \cdot (T_{1} - T_{F})
 \end{equation}
 
-Cuando las entalpías pueden aproximarse mediante calores específicos constantes ($C_{p,F}$) sin calores de disolución significativos, la carga térmica total ($q$) se desglosa en el calor sensible necesario para llevar la alimentación desde $T_{F}$ hasta la temperatura de ebullición $T_{1}$, más el calor latente de vaporización ($\lambda_{V}$) del solvente eliminado:
+Una vez que la alimentación $\gls{F_evap}$ alcanza su temperatura de ebullición ($T_{1}$), es necesario suministrar energía adicional para promover el cambio de fase de líquido a vapor. Esta energía se denomina \emph{calor latente} (${\gls{q_calor}}_{\text{latente}}$), y su magnitud depende directamente de la cantidad de solvente evaporado ($\gls{V_evap}$) y de la energía requerida para vaporizar cada unidad de masa del solvente, conocida como calor latente de vaporización ($\gls{lambdaV}$, \unit{\kilo\J\per\kg}):
 
 \begin{equation}
-    q = q_{\text{sensible}} + q_{\text{latente}} = F \cdot C_{p,F} \cdot (T_{1} - T_{F}) + V \cdot \lambda_{V}
+    {\gls{q_calor}}_{\text{latente}} = \gls{V_evap} \cdot \gls{lambdaV}
 \end{equation}
 
-A partir de la carga térmica $q$, el área de transferencia de calor ($A$) se determina mediante la ecuación de diseño:
+El calor que debemos aportar entonces para llevar a cabo una operación de evaporación ($\gls{q_calor}$) se compone del ${\gls{q_calor}}_{\text{sensible}}$ necesario para llevar a $\gls{F_evap}$ a su temperatura de ebullición y al ${\gls{q_calor}}_{\text{latente}}$ necesario para convertir a vapor el volumen deseado de líquido.
 
 \begin{equation}
-    q = U \cdot A \cdot \Delta T
+    \gls{q_calor} = {\gls{q_calor}}_{\text{sensible}} + {\gls{q_calor}}_{\text{latente}}
 \end{equation}
 
-En unidades del \gls{si}, el coeficiente global de transferencia de calor ($U$) suele situarse en el rango de $\qtyrange{1}{3}{\kilo\watt\per\meter\squared\per\kelvin}$ para evaporadores de convección natural y de $\qtyrange{2}{11}{\kilo\watt\per\meter\squared\per\kelvin}$ para equipos de convección forzada. No obstante, conforme avanza la concentración aumenta la viscosidad del fluido y pueden formarse depósitos sobre los tubos (incrustaciones o \textit{fouling}, frecuentes en caldos proteicos o ricos en sales de calcio), añadiendo una resistencia térmica ($R_{f}$) que reduce el valor efectivo de $U$ y exige ciclos periódicos de limpieza en línea (\textit{CIP}).
+\subsubsection{Balance con entalpías}
 
-Para fijar las condiciones de diseño deben especificarse la presión ($P_{S}$) y la temperatura ($T_{S}$) del vapor vivo, que habitualmente entra en condiciones de saturación. Al establecer la presión de operación en la cámara de ebullición ($P_{1}$) queda determinada la temperatura de saturación del solvente puro ($T_{\text{sat}}$). Sin embargo, en soluciones concentradas de azúcares o sales, la presencia del soluto reduce la presión de vapor del líquido y provoca una \gls{epe}, fenómeno linealizable mediante la regla de Dühring:
+Cuando se trabaja con soluciones altamente concentradas o simplemente no tenemos los datos de calor específico, el balance se plantea directamente en función de las entalpías específicas ($\gls{h_liq}$ para corrientes líquidas y $\gls{H_vap}$ para corrientes en fase vapor, \unit{\kilo\J\per\kilo\gram}) medidas respecto a una temperatura de referencia (habitualmente $\qty{0}{\degreeCelsius}$).
+
+\resumebox{definicion}{Entalpía}{Cantidad total de energía térmica que posee una unidad de masa de un fluido a una temperatura y presión determinadas, respecto a un estado de referencia.}
+
+Bajo este enfoque, la energía que debe recibir el evaporador ($\gls{q_calor}$) equivale simplemente a restar la energía térmica con la que entra la alimentación ($\gls{F_evap}$) de la energía con la que salen el vapor generado ($\gls{V_evap}$) y el producto concentrado ($\gls{L_evap}$):
+
+\begin{equation}
+    \gls{q_calor} = (\gls{V_evap} \cdot {\gls{H_vap}}_{V}) + (\gls{L_evap} \cdot {\gls{h_liq}}_{L}) - (\gls{F_evap} \cdot {\gls{h_liq}}_{F})
+\end{equation}
+
+Por otro lado, esa misma cantidad de calor ($\gls{q_calor}$) es suministrada por el vapor de calentamiento ($\gls{S_evap}$), el cual entra saturado y sale totalmente condensado a la misma temperatura ($T_{S}$), cediendo únicamente su calor latente de condensación ($\gls{lambdaS} = {\gls{H_vap}}_{S} - {\gls{h_liq}}_{C}$):
+
+\begin{equation}
+    \gls{q_calor} = \gls{S_evap} \cdot \gls{lambdaS}
+\end{equation}
+
+Ambas expresiones se igualan para obtener el balance global de energía del evaporador. Esta igualdad permite calcular directamente el caudal de vapor de calentamiento ($\gls{S_evap}$) requerido para mantener la operación:
+
+\begin{equation}
+    \gls{S_evap} \cdot \gls{lambdaS} = \gls{V_evap} \cdot {\gls{H_vap}}_{V} + \gls{L_evap} \cdot {\gls{h_liq}}_{L} - \gls{F_evap} \cdot {\gls{h_liq}}_{F}
+\end{equation}
+
+
+
+\section{Efecto de solutos}\label{sec:efecto_de_los_solutos}
+
+En condiciones ideales de operación, la presión en la cámara ($P_{1}$) fija la temperatura de saturación del solvente puro ($T_{\text{sat}}$). Sin embargo, al concentrar una disolución con solutos no volátiles, disminuye la presión de vapor del solvente según la \emph{Ley de Raoult}:
+
+\begin{equation}
+    P_{\text{sol}} = x_{\text{solvente}} \cdot P^{\circ}
+\end{equation}
+
+Como consecuencia, el líquido requiere calentarse unos grados adicionales por encima de $T_{\text{sat}}$ para alcanzar la presión $P_{1}$ y hervir. Este incremento se denomina \gls{epe} (estimable en soluciones concentradas mediante la regla de Dühring):
 
 \begin{equation}
     T_{1} = T_{\text{sat}} + \text{EPE}
 \end{equation}
 
-De este modo, el vapor generado ($V$) abandona la cámara ligeramente sobrecalentado respecto a la presión $P_{1}$, y el gradiente térmico disponible se reduce a $\Delta T_{\text{real}} = T_{S} - T_{1} = T_{S} - (T_{\text{sat}} + \text{EPE})$, por lo que ignorar el $\text{EPE}$ conduce a subestimar el área de transferencia de calor ($A$) necesaria. En consecuencia, es posible reducir el tamaño del intercambiador aumentando la presión del vapor vivo ($P_{S}$) o disminuyendo la presión en la cámara de ebullición mediante sistemas de vacío parcial, estrategia especialmente útil para productos termosensibles.
+Al aumentar la temperatura de ebullición real ($T_{1}$), la fuerza impulsora disponible para la transferencia de calor disminuye (\autoref{eq:efecto_de_solutos_en_temp}), lo que obliga a disponer de una mayor área de intercambio ($\gls{A_trans}$) o a reducir la presión de operación mediante vacío parcial.
+
+\begin{equation}\label{eq:efecto_de_solutos_en_temp}
+    \Delta T_{\text{real}} = T_{S} - T_{1}
+\end{equation}
+
+
+
+\section{Diseño de intercambiadores de calor}
+
+Si se conoce la cantidad de calor que se necesita aportar al líquido ($\gls{q_calor}$), el área de transferencia de calor ($\gls{A_trans}$) que necesita tener nuestro calentador se puede determinar mediante la siguiente ecuación general de diseño:
+
+\begin{gather}
+    \gls{q_calor} = \gls{U} \cdot \gls{A_trans} \cdot \Delta T \label{eq:diseño_de_intercambiadores}
+    \\
+    \gls{A_trans} = \frac{\gls{q_calor}}{\gls{U} \cdot \Delta T}
+\end{gather}
+
 
 
 \section{Economía de la evaporación}
 
-Desde el punto de vista económico, el parámetro fundamental para evaluar el desempeño térmico es la \emph{economía del evaporador} ($E$), definida como la relación entre la masa de solvente evaporado y la masa de vapor vivo consumido:
+Un valor importante en las operaciones de evaporación es la \emph{economía del vapor}, pues ayuda a evaluar el desempeño del proceso. Esta se define como la relación entre la cantidad de solvente evaporado y la cantidad de vapor usado para calentarlo.
 
 \begin{equation}
-    E = \frac{V}{S}
+    \gls{E_econ} = \frac{\gls{V_evap}}{\gls{S_evap}}
 \end{equation}
 
-En un evaporador de efecto simple, la economía es inferior a la unidad ($E < 1$, típicamente entre $\num{0.80}$ y $\num{0.95}$), ya que el vapor generado suele desecharse en el condensador. Para maximizar el aprovechamiento energético, el diseño debe favorecer el contacto térmico con la disolución (seleccionando equipos como evaporadores de película descendente o de película agitada para fluidos muy viscosos o termosensibles), garantizar una separación eficiente entre el líquido y el vapor, y aplicar estrategias de integración térmica como el precalentamiento de la alimentación, la evaporación multiefecto o la recompresión de vapor, que permite elevar la temperatura del vapor exhausto para reutilizarlo como medio calefactor.\citep{diazfernandezIngenieriaBioprocesos2021}
-
-La \textbf{evaporación multiefecto} constituye la base de los sistemas industriales de alta eficiencia. Consiste en acoplar varios evaporadores en serie de modo que el vapor generado en un primer efecto sirva como agente calefactor en el siguiente, el cual opera a una presión y temperatura inferiores (alcanzando economías $E > 1$). Estos sistemas suelen configurarse en tres o más etapas, permitiendo concentrar el producto progresivamente hasta alcanzar contenidos de sólidos muy elevados (incluso cercanos al $\qty{90}{\percent}$), empleando además diseños compactos que minimizan las pérdidas de calor hacia el entorno.\citep{diazfernandezIngenieriaBioprocesos2021}
-
-En la industria alimentaria y biotecnológica, esta operación se aplica ampliamente para concentrar zumos a temperaturas moderadas —aportando estabilidad microbiológica por alta concentración de azúcares y reduciendo costes de transporte—, en el refinado de azúcares y concentración de sales, así como en el sector lácteo, donde permite concentrar el suero desde un $\qty{15}{\percent}$ hasta un $\qty{50}{\percent}$ de materia seca antes de su secado por atomización.\citep{diazfernandezIngenieriaBioprocesos2021}
-
-Dado que los costes energéticos suelen representar una fracción determinante de los gastos operativos, el análisis termodinámico mediante el concepto de energía mínima de separación (proceso reversible) permite identificar dónde existe mayor margen de mejora: este margen es reducido en operaciones como la extracción líquido-líquido, pero considerable en procesos con membranas (ósmosis inversa) o transferencia de calor. En las instalaciones térmicas reales, las pérdidas acumuladas en la generación de vapor (gases de combustión, purgas, convección), en las tuberías de distribución y en los propios equipos provocan que apenas alrededor de dos tercios ($\frac{2}{3}$) de la energía térmica inicial se aprovechen de forma útil.\citep{diazfernandezIngenieriaBioprocesos2021}
-
-La optimización energética aborda distintos niveles jerárquicos: desde la selección del método de separación más eficiente y la tecnología adecuada (como múltiples efectos, termocompresión mediante eyectores de vapor en plantas pequeñas o recompresión mecánica de vapor —\textit{MVR}— en grandes instalaciones para recomprimir y reutilizar directamente el vapor generado), hasta el ajuste fino de los equipos y el control de proceso. Diversos estudios industriales destacan siete áreas principales para lograr ahorros energéticos significativos:\citep{diazfernandezIngenieriaBioprocesos2021}
+La optimización energética aborda distintos niveles jerárquicos: desde la selección del método de separación más eficiente y la tecnología adecuada, hasta el ajuste fino de los equipos y el control de proceso. Diversos estudios industriales destacan siete áreas principales para lograr ahorros energéticos significativos:\citep{diazfernandezIngenieriaBioprocesos2021}
 
 \begin{enumerate}
     \item \emph{Impulsión de fluidos:} selección adecuada de diámetros y velocidades de flujo, uso de variadores de frecuencia y reducción de pérdidas de carga en redes.
@@ -80,3 +138,60 @@ La optimización energética aborda distintos niveles jerárquicos: desde la sel
     \item \emph{Mejora de la operación:} sintonización de lazos de control de temperatura y limpieza periódica o en línea (\textit{CIP}) de intercambiadores de calor para evitar incrustaciones.
     \item \emph{Medidas generales:} sustitución de fuentes energéticas, gestión eléctrica y corrección del factor de potencia, aislamiento de edificios, iluminación eficiente y capacitación del personal.
 \end{enumerate}
+
+
+
+\resumebox{ejercicio}{Concentración al vacío de un caldo enzimático termolábil}[ej:evaporacion_calores]{
+    Trabajas como Ingeniero de Bioprocesos en la planta de BioProteínas del Bajío en Celaya, Guanajuato. La empresa produce una pectinasa recombinante mediante fermentación fúngica con \textit{Aspergillus niger}, utilizada para la clarificación de jugos en la industria frutícola.\\
+    El caldo cosechado del fermentador y filtrado contiene un $\qty{4}{\percent}$ en peso de sólidos totales (enzima y sales solubles). Para su comercialización y formulación líquida concentrada, se requiere concentrar la solución hasta un $\qty{25}{\percent}$ en peso de sólidos. Sin embargo, los ensayos de estabilidad demuestran que la pectinasa pierde irreversiblemente su actividad enzimática si se expone a temperaturas superiores a $\qty{65}{\degreeCelsius}$.\\
+    Para resolver esto, se propone instalar un evaporador de simple efecto operando al vacío a una presión de $P_{1} = \qty{19.92}{\kilo\pascal}$ ($\qty{0.1966}{\atm}$), temperatura a la cual el agua pura hierve a $T_{1} = \qty{60}{\degreeCelsius}$. El sistema se calienta con vapor saturado disponible en la planta a $P_{S} = \qty{143.3}{\kilo\pascal}$ ($T_{S} = \qty{110}{\degreeCelsius}$). Debes realizar los balances de materia y energía para dimensionar el equipo y evaluar la economía de vapor.\\
+    Datos del bioproceso y de laboratorio:
+    \begin{itemize}
+      \item Flujo de alimentación de caldo ($\gls{F_evap}$): $\qty{5000}{\kg\per\hour}$
+      \item Concentración inicial de sólidos ($\gls{xF}$): $0.040$ ($\qty{4}{\percent}$ en peso)
+      \item Temperatura de alimentación ($T_{F}$): $\qty{30}{\degreeCelsius}$
+      \item Concentración concentrada final ($\gls{xL}$): $0.250$ ($\qty{25}{\percent}$ en peso)
+      \item Presión de ebullición en la cámara ($P_{1}$): $\qty{19.92}{\kilo\pascal}$ (Temperatura de ebullición $T_{1} = \qty{60}{\degreeCelsius}$; $\text{EPE}$ despreciable $\approx \qty{0}{\degreeCelsius}$)
+      \item Calor latente de evaporación del agua a $\qty{60}{\degreeCelsius}$ (${\gls{lambdaV}}$): $\qty{2357}{\kilo\J\per\kg}$
+      \item Calor específico medio del caldo de alimentación ($\gls{CpF}$): $\qty{4.00}{\kilo\J\per\kg\per\degreeCelsius}$
+      \item Presión del vapor saturado de calefacción ($P_{S}$): $\qty{143.3}{\kilo\pascal}$ (Temperatura de saturación $T_{S} = \qty{110}{\degreeCelsius}$)
+      \item Calor latente del vapor de calefacción a $\qty{110}{\degreeCelsius}$ (${\gls{lambdaS}}$): $\qty{2230}{\kilo\J\per\kg}$
+      \item Coeficiente global de transferencia de calor estimado ($\gls{U}$): $\qty{1800}{\watt\per\m\squared\per\kelvin} = \qty{6480}{\kilo\J\per\hour\per\m\squared\per\kelvin}$
+    \end{itemize}
+    Responde lo siguiente:
+    \begin{enumerate}
+      \item Calcular los flujos másicos de producto concentrado ($\gls{L_evap}$) y de agua evaporada ($\gls{V_evap}$) en $\unit{\kg\per\hour}$.
+      \item Determinar la carga térmica total requerida ($\gls{q_calor}$) en $\unit{\kilo\J\per\hour}$ y $\unit{\kilo\watt}$.
+      \item Calcular el flujo de vapor de calefacción saturado ($\gls{S_evap}$) necesario en $\unit{\kg\per\hour}$ y la economía del evaporador ($\gls{E_econ} = \gls{V_evap}/\gls{S_evap}$).
+      \item Calcular el área de transferencia de calor requerida ($\gls{A_trans}$) en $\unit{\m\squared}$ y validar si la temperatura garantiza la estabilidad enzimática.
+    \end{enumerate}
+}
+
+
+
+\resumebox{ejercicio}{Efecto de la \gls{epe} en la concentración de jarabe de fructosa}[ej:evaporacion_epe]{
+    En la planta de AgroBio Sinaloa (Los Mochis) se procesa almidón de maíz para producir jarabe rico en fructosa mediante conversión enzimática. La corriente resultante debe concentrarse desde un $\qty{15}{\percent}$ en peso de azúcares solubles ($\gls{xF} = 0.15$) hasta una viscosidad comercial final con $\qty{60}{\percent}$ en peso de sólidos ($\gls{xL} = 0.60$).\\
+    Como la solución final contiene una alta concentración de sólidos solubles (azúcares de bajo peso molecular), la presión de vapor del líquido disminuye significativamente, provocando una \gls{epe} sustancial. El Gerente de Planta planea usar el área teórica calculada con las tablas del agua pura ($T_{\text{eb}} = \qty{100}{\degreeCelsius}$ a $\qty{1}{\atm}$). Sin embargo, como Ingeniero de Bioprocesos, debes demostrar matemáticamente cómo el \gls{epe} reduce la fuerza impulsora de temperatura ($\Delta T$) y exige una mayor área de intercambio de calor para evitar cuellos de botella en la producción.\\
+    Datos del bioproceso:
+    \begin{itemize}
+      \item Flujo de alimentación de jarabe ($\gls{F_evap}$): $\qty{3000}{\kg\per\hour}$
+      \item Concentración inicial de azúcares ($\gls{xF}$): $0.150$ ($\qty{15}{\percent}$ en peso)
+      \item Temperatura de alimentación ($T_{F}$): $\qty{50}{\degreeCelsius}$
+      \item Concentración final del jarabe ($\gls{xL}$): $0.600$ ($\qty{60}{\percent}$ en peso)
+      \item Presión en la cámara de evaporación ($P_{1}$): $\qty{101.325}{\kilo\pascal}$ ($\qty{1}{\atm}$)
+      \item Temperatura de ebullición del agua pura a $\qty{1}{\atm}$ ($T_{\text{sat}}$): $\qty{100}{\degreeCelsius}$
+      \item Elevación del punto de ebullición medida para la solución al $\qty{60}{\percent}$ ($\text{EPE}$): $\qty{4.5}{\degreeCelsius}$ (por lo tanto, la solución hierve a $T_{1} = \qty{104.5}{\degreeCelsius}$)
+      \item Vapor de calefacción saturado ($P_{S}$): $\qty{205.5}{\kilo\pascal}$ (Temperatura de saturación $T_{S} = \qty{121.1}{\degreeCelsius}$, calor latente ${\gls{lambdaS}} = \qty{2200}{\kilo\J\per\kg}$)
+      \item Entalpía específica del caldo de alimentación a $\qty{50}{\degreeCelsius}$ (${\gls{h_liq}}_{F}$): $\qty{182.5}{\kilo\J\per\kg}$ (con $\gls{CpF} = \qty{3.65}{\kilo\J\per\kg\per\degreeCelsius}$)
+      \item Entalpía específica del jarabe concentrado a $\qty{104.5}{\degreeCelsius}$ (${\gls{h_liq}}_{L}$): $\qty{282.15}{\kilo\J\per\kg}$ (con $C_{p,L} = \qty{2.70}{\kilo\J\per\kg\per\degreeCelsius}$)
+      \item Entalpía del vapor sobrecalentado de salida a $\qty{104.5}{\degreeCelsius}$ (${\gls{H_vap}}_{v}$): $\qty{2684.5}{\kilo\J\per\kg}$
+      \item Coeficiente global de transferencia de calor ($\gls{U}$): $\qty{1200}{\watt\per\m\squared\per\kelvin} = \qty{4320}{\kilo\J\per\hour\per\m\squared\per\kelvin}$
+    \end{itemize}
+    Responde lo siguiente:
+    \begin{enumerate}
+      \item Calcular los flujos másicos de jarabe concentrado ($\gls{L_evap}$) y vapor eliminado ($\gls{V_evap}$) en $\unit{\kg\per\hour}$.
+      \item Calcular la carga térmica real del evaporador ($\gls{q_calor}$) en $\unit{\kilo\J\per\hour}$ mediante balance de entalpías.
+      \item Determinar el consumo de vapor de calefacción ($\gls{S_evap}$) en $\unit{\kg\per\hour}$ y la economía ($\gls{E_econ}$).
+      \item Calcular la fuerza impulsora real ($\Delta T_{\text{real}}$) frente a la teórica sin \gls{epe} ($\Delta T_{\text{ideal}}$), y determinar el área real necesaria (${\gls{A_trans}}_{\text{real}}$) comparada con el área ideal (${\gls{A_trans}}_{\text{ideal}}$).
+    \end{enumerate}
+}

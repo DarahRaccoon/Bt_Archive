@@ -167,8 +167,8 @@
         \item Velocidad de la centrífuga $N$ = \qty{5500}{\rpm}
         \item Parámetros de cada disco:
         \begin{itemize}
-	        \item $r_{1}$ = \qty{0.2}{\m}
-	        \item $r_{2}$ = \qty{0.09}{\m}
+	        \item $R_{0}$ = \qty{0.2}{\m}
+	        \item $R_{1}$ = \qty{0.09}{\m}
 	        \item $\theta$ = 50°
         \end{itemize}
         \item Eficiencia hidrodinámica: e = 0.5
@@ -253,9 +253,9 @@
 \resumebox{respuesta}{}[ej:esterilizacion]{
     Datos del bioproceso:
     \begin{itemize}
-      \item Volumen del medio en el biorreactor ($V$): $\qty{10000}{\liter} = \qty{1.0e7}{\milli\liter}$
+      \item Volumen del medio en el biorreactor ($V$): $\qty{10000}{\liter} = \qty{1e7}{\milli\liter}$
       \item Concentración inicial de esporas ($N_{0}^{\prime}$): $\qty{2.5e6}{\esporas\per\milli\liter}$
-      \item Población total inicial de esporas en el recipiente ($N_{0}$): \begin{equation} N_{0} = N_{0}^{\prime} \cdot V = \left(\qty{2.5e6}{\esporas\per\milli\liter}\right) \cdot \left(\qty{1.0e7}{\milli\liter}\right) = \qty{2.5e13}{\esporas} \end{equation}
+      \item Población total inicial de esporas en el recipiente ($N_{0}$): \begin{equation} N_{0} = N_{0}^{\prime} \cdot V = \left(\qty{2.5e6}{\esporas\per\milli\liter}\right) \cdot \left(\qty{1e7}{\milli\liter}\right) = \qty{2.5e13}{\esporas} \end{equation}
       \item Nivel final de sobrevivientes / Probabilidad de falla ($N$): $N = \qty{1e-3}{\esporas}$ ($P_{N} = 0.001$)
       \item Temperatura de la etapa de sostenimiento ($T_{s}$): $\qty{121.1}{\degreeCelsius}$ (250°F)
       \item Constante cinética de muerte de \sci{G. stearothermophilus} a $\qty{121.1}{\degreeCelsius}$ ($k_{121}$): $\qty{2.54}{\per\min}$ ($D_{121} = \dfrac{2.303}{k_{121}} = \qty{0.907}{\min}$)
@@ -265,7 +265,7 @@
     Procedimiento:
     \begin{enumerate}
         \item Sustituimos la población total inicial ($N_{0}$) y el número final aceptable ($N$) \begin{gather*}
-            \frac{N_{0}}{N} = \frac{\num{2.5e13}}{\num{1.0e-3}} = \num{2.5e16}
+            \frac{N_{0}}{N} = \frac{\num{2.5e13}}{\num{1e-3}} = \num{2.5e16}
             \\
             \nabla_{T} = \ln(\num{2.5e16}) = 37.7577 \approx 37.76
             \end{gather*}
@@ -278,14 +278,13 @@
             t_{s} = \frac{17.2577}{\qty{2.54}{\per\min}} = \qty{6.7944}{\min}
             \\
             \qty{0.7944}{\min} \cdot \qty{60}{\s\per\min} \approx \qty{47.7}{\s} \therefore t_{s} = \qty{6}{\min}\ \qty{48}{\s}
-            \end{gather*}\textit{(Nota: Si se ignorara la contribución del calentamiento y enfriamiento, el tiempo calculado a $\qty{121.1}{\degreeCelsius}$ sería $t_{\text{teórico}} = \dfrac{37.7577}{\qty{2.54}{\per\min}} = \qty{14.86}{\min}$, sobreesterilizando el medio en más del $\qty{118}{\percent}$).}
+            \end{gather*}
         \item \gls{eta_est} mide el porcentaje de inactivación alcanzado respecto a la carga original \begin{gather*}
-            \gls{eta_est} = \left(\frac{N_{0} - N}{N_{0}}\right) \cdot \qty{100}{\percent} = \left(\frac{\num{2.5e13} - \num{1.0e-3}}{\num{2.5e13}}\right) \cdot \qty{100}{\percent} \approx \qty{100.0}{\percent}
+            \gls{eta_est} = \left(\frac{N_{0} - N}{N_{0}}\right) \cdot \qty{100}{\percent} = \left(\frac{\num{2.5e13} - \num{1e-3}}{\num{2.5e13}}\right) \cdot \qty{100}{\percent} \approx \qty{100}{\percent}
             \end{gather*}
             \gls{lrv} expresa el número de órdenes de magnitud destruidos \begin{equation*}
             \text{\gls{lrv}} = \log_{10}\left(\frac{N_{0}}{N}\right) = \log_{10}(\num{2.5e16}) = \qty{16.40}{\ciclog}
             \end{equation*}
-        \item \emph{Dictamen de Ingeniería}: Al incorporar los perfiles cinéticos de calentamiento ($\nabla_{c} = 12.50$) y enfriamiento ($\nabla_{e} = 8.00$), se determina que el tiempo de sostenimiento isotérmico a $\qty{121.1}{\degreeCelsius}$ debe programarse exactamente en $\qty{6}{\min}\ \qty{48}{\s}$. Esto garantiza una probabilidad de contaminación ultra-baja ($P_{N} = 0.001$), evita la caramelización de la glucosa y ahorra vapor industrial en la caldera.
     \end{enumerate}
 }
 
@@ -296,3 +295,123 @@
     \section{Evaporación}
 
 
+\resumebox{respuesta}{}[ej:evaporacion_calores]{
+    Datos del bioproceso y de laboratorio:
+    \begin{itemize}
+      \item Flujo de alimentación de caldo ($F$): $\qty{5000}{\kg\per\hour}$
+      \item Concentración inicial de sólidos ($x_{F}$): $0.040$ ($\qty{4}{\percent}$ en peso)
+      \item Temperatura de alimentación ($T_{F}$): $\qty{30}{\degreeCelsius}$
+      \item Concentración concentrada final ($x_{L}$): $0.250$ ($\qty{25}{\percent}$ en peso)
+      \item Presión de ebullición en la cámara ($P_{1}$): $\qty{19.92}{\kilo\pascal}$ (Temperatura de ebullición $T_{1} = \qty{60}{\degreeCelsius}$; $\text{EPE}$ despreciable $\approx \qty{0}{\degreeCelsius}$)
+      \item Calor latente de evaporación del agua a $\qty{60}{\degreeCelsius}$ ($\lambda_{v}$): $\qty{2357}{\kilo\J\per\kg}$
+      \item Calor específico medio del caldo de alimentación ($C_{p,F}$): $\qty{4.00}{\kilo\J\per\kg\per\degreeCelsius}$
+      \item Presión del vapor saturado de calefacción ($P_{S}$): $\qty{143.3}{\kilo\pascal}$ (Temperatura de saturación $T_{S} = \qty{110}{\degreeCelsius}$)
+      \item Calor latente del vapor de calefacción a $\qty{110}{\degreeCelsius}$ ($\lambda_{s}$): $\qty{2230}{\kilo\J\per\kg}$
+      \item Coeficiente global de transferencia de calor estimado ($U$): $\qty{1800}{\watt\per\m\squared\per\kelvin} = \qty{6480}{\kilo\J\per\hour\per\m\squared\per\kelvin}$
+    \end{itemize}
+    Procedimiento:
+    \begin{enumerate}
+    \item Se realiza un balance global de materia y algunos despejes \begin{gather*}
+        F = L + V
+        \\
+        F \cdot x_{F} = L \cdot x_{L}
+        \\
+        L = F \cdot \frac{x_{F}}{x_{L}} = \left(\qty{5000}{\kg\per\hour}\right) \cdot \frac{0.040}{0.250} = \qty{800}{\kg\per\hour}
+        \\
+        V = F - L = \qty{5000}{\kg\per\hour} - \qty{800}{\kg\per\hour} = \qty{4200}{\kg\per\hour}
+        \end{gather*}
+    \item El calor transferido desde el vapor de calefacción ($q$) se utiliza para dos fines:
+        \begin{enumerate}
+        \item Calentar la alimentación sensiblemente desde $T_{F} = \qty{30}{\degreeCelsius}$ hasta la temperatura de ebullición $T_{1} = \qty{60}{\degreeCelsius}$ ($q_{\text{sensible}}$).
+        \item Vaporizar $V = \qty{4200}{\kg\per\hour}$ de agua a $T_{1} = \qty{60}{\degreeCelsius}$ ($q_{\text{latente}}$) \begin{gather*}
+        q = q_{\text{sensible}} + q_{\text{latente}} 
+        \\
+        q = F \cdot C_{p,F} \cdot (T_{1} - T_{F}) + V \cdot \lambda_{v} 
+        \\
+        q_{\text{sensible}} = \left(\qty{5000}{\kg\per\hour}\right) \cdot \left(\qty{4.00}{\kilo\J\per\kg\per\degreeCelsius}\right) \cdot \left(\qty{60}{\degreeCelsius} - \qty{30}{\degreeCelsius}\right) = \qty{600000}{\kilo\J\per\hour} 
+        \\
+        q_{\text{latente}} = \left(\qty{4200}{\kg\per\hour}\right) \cdot \left(\qty{2357}{\kilo\J\per\kg}\right) = \qty{9899400}{\kilo\J\per\hour} 
+        \\
+        q = \qty{600000}{\kilo\J\per\hour} + \qty{9899400}{\kilo\J\per\hour} = \qty{10499400}{\kilo\J\per\hour}
+        \\
+        q = \frac{\qty{10499400}{\kilo\J\per\hour}}{\qty{3600}{\second\per\hour}} = \qty{2916.5}{\kilo\watt}
+        \end{gather*}
+        \end{enumerate}
+    \item El vapor de calefacción entra saturado y sale condensado a la misma temperatura $T_{S} = \qty{110}{\degreeCelsius}$, cediendo únicamente su calor latente $\lambda_{s} = \qty{2230}{\kilo\J\per\kg}$: \begin{gather*}
+        q = S \cdot \lambda_{s} \implies S = \frac{q}{\lambda_{s}}
+        \\
+        S = \frac{\qty{10499400}{\kilo\J\per\hour}}{\qty{2230}{\kilo\J\per\kg}} = \qty{4708.25}{\kg\of{vapor}\per\hour}
+        \\
+        E = \frac{V}{S} = \frac{\qty{4200}{\kg\per\hour}}{\qty{4708.25}{\kg\per\hour}} = \qty{0.892}{\kg_{agua\ evaporada}\per\kg_{vapor\ consumido}}
+        \end{gather*}
+    \item Despejamos la \autoref{eq:diseño_de_intercambiadores} \begin{gather*}
+        q = U \cdot A \cdot \Delta T
+        \\
+        \Delta T = T_{S} - T_{1} = \qty{110}{\degreeCelsius} - \qty{60}{\degreeCelsius} = \qty{50}{\degreeCelsius} = \qty{50}{\kelvin}
+        \\
+        U = \qty{6480}{\kilo\J\per\hour\per\m\squared\per\kelvin}
+        \\
+        A = \frac{q}{U \cdot \Delta T} = \frac{\qty{10499400}{\kilo\J\per\hour}}{\left(\qty{6480}{\kilo\J\per\hour\per\m\squared\per\kelvin}\right) \cdot \left(\qty{50}{\kelvin}\right)} = \frac{10499400}{324000} = \qty{32.41}{\m\squared}
+        \end{gather*}
+    \end{enumerate}
+}
+
+
+
+\resumebox{respuesta}{}[ej:evaporacion_epe]{
+    Datos del bioproceso:
+    \begin{itemize}
+      \item Flujo de alimentación de jarabe ($F$): $\qty{3000}{\kg\per\hour}$
+      \item Concentración inicial de azúcares ($x_{F}$): $0.150$ ($\qty{15}{\percent}$ en peso)
+      \item Temperatura de alimentación ($T_{F}$): $\qty{50}{\degreeCelsius}$
+      \item Concentración final del jarabe ($x_{L}$): $0.600$ ($\qty{60}{\percent}$ en peso)
+      \item Presión en la cámara de evaporación ($P_{1}$): $\qty{101.325}{\kilo\pascal}$ ($\qty{1}{\atm}$)
+      \item Temperatura de ebullición del agua pura a $\qty{1}{\atm}$ ($T_{\text{sat}}$): $\qty{100}{\degreeCelsius}$
+      \item Elevación del punto de ebullición medida para la solución al $\qty{60}{\percent}$ ($\text{EPE}$): $\qty{4.5}{\degreeCelsius}$ (por lo tanto, la solución hierve a $T_{1} = \qty{104.5}{\degreeCelsius}$)
+      \item Vapor de calefacción saturado ($P_{S}$): $\qty{205.5}{\kilo\pascal}$ (Temperatura de saturación $T_{S} = \qty{121.1}{\degreeCelsius}$, calor latente $\lambda_{s} = \qty{2200}{\kilo\J\per\kg}$)
+      \item Entalpía específica del caldo de alimentación a $\qty{50}{\degreeCelsius}$ ($h_{F}$): $\qty{182.5}{\kilo\J\per\kg}$ (con $C_{p,F} = \qty{3.65}{\kilo\J\per\kg\per\degreeCelsius}$)
+      \item Entalpía específica del jarabe concentrado a $\qty{104.5}{\degreeCelsius}$ ($h_{L}$): $\qty{282.15}{\kilo\J\per\kg}$ (con $C_{p,L} = \qty{2.70}{\kilo\J\per\kg\per\degreeCelsius}$)
+      \item Entalpía del vapor sobrecalentado de salida a $\qty{104.5}{\degreeCelsius}$ ($H_{v}$): $\qty{2684.5}{\kilo\J\per\kg}$
+      \item Coeficiente global de transferencia de calor ($U$): $\qty{1200}{\watt\per\m\squared\per\kelvin} = \qty{4320}{\kilo\J\per\hour\per\m\squared\per\kelvin}$
+    \end{itemize}
+    Procedimiento:
+    \begin{enumerate}
+    \item Balances de materia global y de azúcares \begin{align*}
+        \text{Balance de sólidos}: \quad & F \cdot x_{F} = L \cdot x_{L} \implies L = \left(\qty{3000}{\kg\per\hour}\right) \cdot \frac{0.150}{0.600} = \qty{750}{\kg\per\hour} 
+        \\
+        \text{Balance de agua}: \quad & V = F - L = \qty{3000}{\kg\per\hour} - \qty{750}{\kg\per\hour} = \qty{2250}{\kg\per\hour}
+        \end{align*}
+    \item Debido a la presencia del soluto concentrado al $\qty{60}{\percent}$, la temperatura de ebullición del líquido en la cámara es: \begin{gather*}
+        T_{1} = T_{\text{sat}} + \text{EPE} = \qty{100}{\degreeCelsius} + \qty{4.5}{\degreeCelsius} = \qty{104.5}{\degreeCelsius}
+        \\
+        F \cdot h_{F} + S \cdot \lambda_{s} = L \cdot h_{L} + V \cdot H_{v}
+        \\
+        q = S \cdot \lambda_{s} = V \cdot H_{v} + L \cdot h_{L} - F \cdot h_{F}
+        \end{gather*}
+        \begin{align*}
+        V \cdot H_{v} &= \left(\qty{2250}{\kg\per\hour}\right) \cdot \left(\qty{2684.5}{\kilo\J\per\kg}\right) = \qty{6040125}{\kilo\J\per\hour} \\
+        L \cdot h_{L} &= \left(\qty{750}{\kg\per\hour}\right) \cdot \left(\qty{282.15}{\kilo\J\per\kg}\right) = \qty{211612.5}{\kilo\J\per\hour} \\
+        F \cdot h_{F} &= \left(\qty{3000}{\kg\per\hour}\right) \cdot \left(\qty{182.5}{\kilo\J\per\kg}\right) = \qty{547500}{\kilo\J\per\hour}
+        \end{align*}
+        \begin{gather*}
+        q = \qty{6040125}{\kilo\J\per\hour} + \qty{211612.5}{\kilo\J\per\hour} - \qty{547500}{\kilo\J\per\hour} = \qty{5704237.5}{\kilo\J\per\hour}
+        \\
+        q = \frac{\qty{5704237.5}{\kilo\J\per\hour}}{\qty{3600}{\second\per\hour}} = \qty{1584.51}{\kilo\watt}
+        \end{gather*}
+    \item Consumo de vapor ($S$) y economía de evaporación ($E$) \begin{gather*}
+        S = \frac{q}{\lambda_{s}} = \frac{\qty{5704237.5}{\kilo\J\per\hour}}{\qty{2200}{\kilo\J\per\kg}} = \qty{2592.84}{\kg\of{vapor}\per\hour}
+        \\
+        \text{Economía } E = \frac{V}{S} = \frac{\qty{2250}{\kg\per\hour}}{\qty{2592.84}{\kg\per\hour}} = \qty{0.868}{\kg_{agua}\per\kg_{vapor}}
+        \end{gather*}
+    \item Análisis comparativo del área por efecto del EPE\begin{enumerate}[label=\alph*)]
+        \item \emph{Evaluación ideal} (sin considerar EPE, $T_{1} = \qty{100}{\degreeCelsius}$):\begin{gather*}
+        \Delta T_{\text{ideal}} = T_{S} - T_{\text{sat}} = \qty{121.1}{\degreeCelsius} - \qty{100}{\degreeCelsius} = \qty{21.1}{\degreeCelsius} = \qty{21.1}{\kelvin}
+        \\
+        A_{\text{ideal}} = \frac{q}{U \cdot \Delta T_{\text{ideal}}} = \frac{\qty{5704237.5}{\kilo\J\per\hour}}{\left(\qty{4320}{\kilo\J\per\hour\per\m\squared\per\kelvin}\right) \cdot \left(\qty{21.1}{\kelvin}\right)} = \qty{62.58}{\m\squared} \end{gather*}
+        \item \emph{Evaluación real} (considerando EPE, $T_{1} = \qty{104.5}{\degreeCelsius}$): \begin{gather*}
+        \Delta T_{\text{real}} = T_{S} - T_{1} = \qty{121.1}{\degreeCelsius} - \qty{104.5}{\degreeCelsius} = \qty{16.6}{\degreeCelsius} = \qty{16.6}{\kelvin}
+        \\
+        A_{\text{real}} = \frac{q}{U \cdot \Delta T_{\text{real}}} = \frac{\qty{5704237.5}{\kilo\J\per\hour}}{\left(\qty{4320}{\kilo\J\per\hour\per\m\squared\per\kelvin}\right) \cdot \left(\qty{16.6}{\kelvin}\right)} = \qty{79.54}{\m\squared}\end{gather*}
+        \end{enumerate}
+    \end{enumerate}
+}

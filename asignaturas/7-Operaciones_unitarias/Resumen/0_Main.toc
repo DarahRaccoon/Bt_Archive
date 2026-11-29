@@ -35,12 +35,18 @@
 \contentsline {section}{\numberline {4}Pares de valores para ajustes en el proceso}{31}{section.4.4}%
 \contentsline {chapter}{\numberline {5}Operación de transporte de calor: Evaporación}{34}{chapter.5}%
 \contentsline {section}{\numberline {1}Ecuaciones de operación}{35}{section.5.1}%
-\contentsline {section}{\numberline {2}Economía de la evaporación}{36}{section.5.2}%
-\contentsline {chapter}{Respuestas de ejercicios}{38}{Item.40}%
-\contentsline {section}{\numberline {1}Centrifugación}{39}{section.Alph0.1}%
-\contentsline {section}{\numberline {2}Filtración}{43}{section.Alph0.2}%
-\contentsline {section}{\numberline {3}Esterilización}{43}{section.Alph0.3}%
-\contentsline {section}{\numberline {4}Evaporación}{44}{section.Alph0.4}%
-\contentsline {chapter}{Bibliografía}{45}{appendix*.17}%
-\contentsline {chapter}{Acrónimos}{46}{section*.18}%
-\contentsline {chapter}{Simbología}{47}{section*.20}%
+\contentsline {subsection}{\numberline {1.1}Balance de materia}{35}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {1.2}Balance de energía}{35}{subsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {1.2.1}Balance con calor específico}{35}{subsubsection.5.1.2.1}%
+\contentsline {subsubsection}{\numberline {1.2.2}Balance con entalpías}{36}{subsubsection.5.1.2.2}%
+\contentsline {section}{\numberline {2}Efecto de solutos}{37}{section.5.2}%
+\contentsline {section}{\numberline {3}Diseño de intercambiadores de calor}{37}{section.5.3}%
+\contentsline {section}{\numberline {4}Economía de la evaporación}{37}{section.5.4}%
+\contentsline {chapter}{Respuestas de ejercicios}{41}{tcbfloat.caption.21}%
+\contentsline {section}{\numberline {1}Centrifugación}{42}{section.Alph0.1}%
+\contentsline {section}{\numberline {2}Filtración}{46}{section.Alph0.2}%
+\contentsline {section}{\numberline {3}Esterilización}{46}{section.Alph0.3}%
+\contentsline {section}{\numberline {4}Evaporación}{47}{section.Alph0.4}%
+\contentsline {chapter}{Bibliografía}{51}{appendix*.22}%
+\contentsline {chapter}{Acrónimos}{52}{section*.23}%
+\contentsline {chapter}{Simbología}{53}{section*.25}%

@@ -368,6 +368,10 @@ INPUT /usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-super.sty
 INPUT /usr/share/texmf-dist/tex/latex/supertabular/supertabular.sty
 INPUT /usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-tree.sty
 INPUT /usr/share/texmf-dist/tex/latex/glossaries-extra/glossaries-extra-abbrstyles.def
+INPUT /usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-longbooktabs.sty
+INPUT /usr/share/texmf-dist/tex/latex/booktabs/booktabs.sty
+INPUT /usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-longragged.sty
+INPUT /usr/share/texmf-dist/tex/latex/glossaries-extra/glossaries-extra-stylemods.sty
 INPUT /usr/share/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
 INPUT /usr/share/texmf-dist/tex/latex/tools/verbatim.sty
 INPUT /usr/share/texmf-dist/tex/latex/environ/environ.sty
@@ -515,6 +519,7 @@ INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmr9.tfm
 INPUT ./07.tex
+INPUT ../images/fig:diagrama_de_evaporador.tex
 INPUT ./0_Main.ej
 OUTPUT 0_Main.ej
 INPUT ./0_respuestas.tex

@@ -1,4 +1,3 @@
-
 La filtración se define como la separación de un sólido de un fluido por acción de un medio filtrante y un gradiente de presión. Esta operación se utiliza tanto para recuperar un sólido de interés o para eliminar sólidos indeseados.
 
 El elemento general que hace posible una filtración es la caída de presión a través de un medio filtrante. La caída de presión produce el movimiento del líquido a través del medio filtrante, mientras que este segundo cuenta con poros de un tamaño determinado que retienen las partículas presentes en el líquido cuyo tamaño sea menor al del poro.
@@ -31,7 +30,7 @@ Como se mencionaba antes, las llamadas tortas en una filtración son aquella acu
     \item \emph{Compresibles}: En estas los sólidos si se comprimen conforme la torta se va formando durante la filtración. Casi todas las tortas formadas por materiales biológicos son ejemplo de tortas compresibles.
 \end{itemize}
 
-La compresión de los sólidos puede hacer que los poros del medio filtrante por los cuales pasa el líquido se tapen, lo que reduce el área efectiva por la que puede fluir tal líquido. Tal reducción del área genera un aumento en la resistencia de la filtración ($R$), lo cual a su vez reduce la velocidad del proceso. Una compresión demasiado alta puede incluso provocar el taponamiento completo del medio filtrante, deteniendo la operación.
+La compresión de los sólidos puede hacer que los poros del medio filtrante por los cuales pasa el líquido se tapen, lo que reduce el área efectiva por la que puede fluir tal líquido. Tal reducción del área genera un aumento en la resistencia de la filtración ($\gls{R_filt}$), lo cual a su vez reduce la velocidad del proceso. Una compresión demasiado alta puede incluso provocar el taponamiento completo del medio filtrante, deteniendo la operación.
 
 
 
@@ -39,85 +38,85 @@ La compresión de los sólidos puede hacer que los poros del medio filtrante por
 
 \resumebox[b]{definicion}{Permeabilidad}{Facilidad que presenta el medio filtrante a permitir el paso de un líquido a través de él.}
 
-Una filtración convencional parte de la Ley de D'Arcy (\autoref{eq:velocidad_de_filtracion_darcy}), la cual explica como la velocidad con la que el líquido fluye ($v$) es proporcional al gradiente o caída de presión que genera el movimiento del líquido ($\Delta P$) y se ve afectada por aspectos como la viscosidad del líquido filtrado ($\mu$), así como la longitud ($l$) y permeabilidad ($k$) del medio filtrante.
+Una filtración convencional parte de la Ley de D'Arcy (\autoref{eq:velocidad_de_filtracion_darcy}), la cual explica como la velocidad con la que el líquido fluye ($v$) es proporcional al gradiente o caída de presión que genera el movimiento del líquido ($\gls{deltaP}$) y se ve afectada por aspectos como la viscosidad del líquido filtrado ($\gls{mu}$), así como la longitud ($l$) y permeabilidad ($\gls{k_perm}$) del medio filtrante.
 
 \begin{equation}\label{eq:velocidad_de_filtracion_darcy}
-    v = \frac{k \cdot \Delta P}{\mu \cdot l}
+    v = \frac{\gls{k_perm} \cdot \gls{deltaP}}{\gls{mu} \cdot l}
 \end{equation}
 
 Esta velocidad de filtración se puede expresar también como una derivada compuesta por el cambio del volumen de líquido filtrado ($\dif{V}$) respecto al cambio en el tiempo ($\dif{t}$), la cual a su vez está en función el área por la cual fluye este volumen de líquido
 
 \begin{equation}\label{eq:velocidad_de_filtracion_diferencial}
-    v = \frac{1}{A} \cdot \diff{V}{t}
+    v = \frac{1}{\gls{A_trans}} \cdot \diff{V}{t}
 \end{equation}
 
 Dado que ambas ecuaciones (\ref{eq:velocidad_de_filtracion_darcy} y \ref{eq:velocidad_de_filtracion_diferencial}) representan la velocidad, estas pueden igualarse de la siguiente manera:
 
 \begin{equation}\label{eq:ley_de_darcy_kl}
-    \frac{1}{A} \cdot \diff{V}{t} = \frac{k \cdot \Delta P}{\mu \cdot l} 
+    \frac{1}{\gls{A_trans}} \cdot \diff{V}{t} = \frac{\gls{k_perm} \cdot \gls{deltaP}}{\gls{mu} \cdot l} 
 \end{equation} 
 
-Como se mencionó antes, $k$ y $l$ son características del medio filtrante que oponen una resistencia a la filtración. Así como estos, existen otras variables que representan una resistencia a la filtración. La suma de todas estas resistencias las consideramos como la variable $R$
+Como se mencionó antes, $\gls{k_perm}$ y $l$ son características del medio filtrante que oponen una resistencia a la filtración. Así como estos, existen otras variables que representan una resistencia a la filtración. La suma de todas estas resistencias las consideramos como la variable $\gls{R_filt}$
 
 \begin{equation}\label{eq:ley_de_darcy_R}
-    \frac{1}{A} \cdot \diff{V}{t} = \frac{\Delta P}{\mu \cdot R} 
+    \frac{1}{\gls{A_trans}} \cdot \diff{V}{t} = \frac{\gls{deltaP}}{\gls{mu} \cdot \gls{R_filt}} 
 \end{equation}
 
-Las variables que representa una resistencia a la filtración se pueden englobar en dos tipos: la resistencia de la torta ($R_{c}$) y la resistencia del medio filtrante ($R_{m}$).
+Las variables que representa una resistencia a la filtración se pueden englobar en dos tipos: la resistencia de la torta ($\gls{Rc}$) y la resistencia del medio filtrante ($\gls{Rm}$).
 
-En el caso de $R_{c}$ esta se compone de la resistencia específica de la torta ($\alpha$) y del peso que representan los sólidos respecto al volumen de líquido filtrado ($\rho_{c}\cdot\frac{V}{A}$, \autoref{eq:resistencia_de_la_torta}). Por su parte, $R_{m}$ necesita calcularse en base a datos experimentales.
+En el caso de $\gls{Rc}$ esta se compone de la resistencia específica de la torta ($\gls{alpha_torta}$) y del peso que representan los sólidos respecto al volumen de líquido filtrado ($\gls{rhoc}\cdot\frac{V}{\gls{A_trans}}$, \autoref{eq:resistencia_de_la_torta}). Por su parte, $\gls{Rm}$ necesita calcularse en base a datos experimentales.
 
 \begin{equation}\label{eq:resistencia_de_la_torta}
-    R_{c} = \alpha \cdot \rho_{c} \left(\frac{V}{A}\right)
+    \gls{Rc} = \gls{alpha_torta} \cdot \gls{rhoc} \left(\frac{V}{\gls{A_trans}}\right)
 \end{equation}
 
-La resistencia general ($R$) del proceso se define entonces como la suma de $R_{c}$ y $R_{m}$.
+La resistencia general ($\gls{R_filt}$) del proceso se define entonces como la suma de $\gls{Rc}$ y $\gls{Rm}$.
 
 \begin{equation}\label{eq:resistencias}
-    R = R_{c} + R_{m}
+    \gls{R_filt} = \gls{Rc} + \gls{Rm}
 \end{equation}
 
 Ingresando estos términos en la \autoref{eq:ley_de_darcy_R} tenemos:
 
 \begin{equation*}
-    \frac{1}{A} \cdot \diff{V}{t} = \frac{\Delta P}{\mu \cdot \left[\left(\alpha\cdot\rho_{c}\cdot\frac{V}{A}\right) + R_{m}\right]}
+    \frac{1}{\gls{A_trans}} \cdot \diff{V}{t} = \frac{\gls{deltaP}}{\gls{mu} \cdot \left[\left(\gls{alpha_torta}\cdot\gls{rhoc}\cdot\frac{V}{\gls{A_trans}}\right) + \gls{Rm}\right]}
 \end{equation*}
 
 Estas es la forma más usual de encontrarse con la Ley de Darcy aplicada a filtración en la literatura, sin embargo, al ser una ecuación diferencial es necesario resolverla si queremos trabajar con ella.
 
 \begin{align*}
-    \frac{1}{A} \cdot \diff{V}{t} &= \frac{\Delta P}{\mu \cdot \left(\alpha\cdot\rho_{c}\cdot\frac{V}{A}\right) + R_{m}}
+    \frac{1}{\gls{A_trans}} \cdot \diff{V}{t} &= \frac{\gls{deltaP}}{\gls{mu} \cdot \left(\gls{alpha_torta}\cdot\gls{rhoc}\cdot\frac{V}{\gls{A_trans}}\right) + \gls{Rm}}
     \\\\
-    \frac{\alpha\cdot\rho_{c}\cdot\frac{V}{A}}{A} + \frac{R_{m}}{A} \ \dif{V} &= \frac{\Delta P}{\mu} \ \dif{t}
+    \frac{\gls{alpha_torta}\cdot\gls{rhoc}\cdot\frac{V}{\gls{A_trans}}}{\gls{A_trans}} + \frac{\gls{Rm}}{\gls{A_trans}} \ \dif{V} &= \frac{\gls{deltaP}}{\gls{mu}} \ \dif{t}
     \\\\
-    \int(\frac{\alpha\cdot\rho_{c}\cdot V}{A^{2}} \ \dif{V}) + \int(\frac{R_{m}}{A} \ \dif{V}) &= \int \frac{\Delta P}{\mu} \dif{t}
+    \int(\frac{\gls{alpha_torta}\cdot\gls{rhoc}\cdot V}{{\gls{A_trans}}^{2}} \ \dif{V}) + \int(\frac{\gls{Rm}}{\gls{A_trans}} \ \dif{V}) &= \int \frac{\gls{deltaP}}{\gls{mu}} \dif{t}
     \\\\
-    \frac{\alpha\cdot\rho_{c}\cdot V^{2}}{2A^{2}} + \frac{R_{m} \cdot V}{A} &= \frac{\Delta P}{\mu} \cdot t
+    \frac{\gls{alpha_torta}\cdot\gls{rhoc}\cdot V^{2}}{2{\gls{A_trans}}^{2}} + \frac{\gls{Rm} \cdot V}{\gls{A_trans}} &= \frac{\gls{deltaP}}{\gls{mu}} \cdot t
     \\\\
-    \frac{\alpha\cdot\rho_{c}\cdot V}{2A} + R_{m} &= \frac{\Delta P}{\mu} \cdot \frac{t}{V \div A}
+    \frac{\gls{alpha_torta}\cdot\gls{rhoc}\cdot V}{2\gls{A_trans}} + \gls{Rm} &= \frac{\gls{deltaP}}{\gls{mu}} \cdot \frac{t}{V \div \gls{A_trans}}
 \end{align*}
 
 Terminando de reordenar tendríamos:
 
 \begin{equation}\label{eq:ecuacion_de_filtracion_convencional}
-    \frac{t}{V \div A} = \frac{\mu\alpha\cdot\rho_{c}}{2\Delta P} \cdot \left(\frac{V}{A}\right) + \frac{\mu \cdot R_{m}}{\Delta P} 
+    \frac{t}{V \div \gls{A_trans}} = \frac{\gls{mu}\gls{alpha_torta}\cdot\gls{rhoc}}{2\gls{deltaP}} \cdot \left(\frac{V}{\gls{A_trans}}\right) + \frac{\gls{mu} \cdot \gls{Rm}}{\gls{deltaP}} 
 \end{equation}
 
 Esta forma de ordenar la ecuación tiene la ventaja de seguir la estructura de la ecuación de la linea recta ($y=mx+b$), donde:
 
 \begin{itemize}
-    \item $\frac{t}{V \div A}$ representa $y$
-    \item $\frac{\mu\alpha\cdot\rho_{c}}{2\Delta P}$ representa la pendiente ($m$)
-    \item $\left(\frac{V}{A}\right)$ representa $x$
-    \item $\frac{\mu \cdot R_{m}}{\Delta P}$ se corresponde con la intersección ($b$)
+    \item $\frac{t}{V \div \gls{A_trans}}$ representa $y$
+    \item $\frac{\gls{mu}\gls{alpha_torta}\cdot\gls{rhoc}}{2\gls{deltaP}}$ representa la pendiente ($m$)
+    \item $\left(\frac{V}{\gls{A_trans}}\right)$ representa $x$
+    \item $\frac{\gls{mu} \cdot \gls{Rm}}{\gls{deltaP}}$ se corresponde con la intersección ($b$)
 \end{itemize}
 
-Para trabajar con esta ecuación usualmente se simplifica para trabajar en términos de $\frac{t}{V}$. Para esto pasamos el término de $A$ al otro lado de la ecuación y agrupamos los términos de pendiente e intersección (\autoref{eq:kp_y_b_en_eq_de_ruth}). Esta forma de simplificar la ecuación se conoce como la \emph{ecuación linealizada de Ruth}.
+Para trabajar con esta ecuación usualmente se simplifica para trabajar en términos de $\frac{t}{V}$. Para esto pasamos el término de $\gls{A_trans}$ al otro lado de la ecuación y agrupamos los términos de pendiente e intersección (\autoref{eq:kp_y_b_en_eq_de_ruth}). Esta forma de simplificar la ecuación se conoce como la \emph{ecuación linealizada de Ruth}.
 
 \begin{equation}\label{eq:kp_y_b_en_eq_de_ruth}
-    K_{p} = \frac{\mu\alpha\cdot\rho_{c}}{2\Delta P \cdot A}
+    K_{p} = \frac{\gls{mu}\gls{alpha_torta}\cdot\gls{rhoc}}{2\gls{deltaP} \cdot \gls{A_trans}}
     \quad;\quad
-    B_{0} = \frac{\mu \cdot R_{m}}{\Delta P \cdot A}
+    B_{0} = \frac{\gls{mu} \cdot \gls{Rm}}{\gls{deltaP} \cdot \gls{A_trans}}
 \end{equation}
 
 \begin{equation}\label{eq:ecuacion_linealizada_de_ruth}
@@ -128,62 +127,62 @@ Para trabajar con esta ecuación usualmente se simplifica para trabajar en térm
 
 \subsection{Ajuste de la ecuación para tortas compresibles}
 
-Antes se especificó que $R_{c}$ se construía con la resistencia específica de la torta ($\alpha$), sin embargo, esto solo es aplicable para tortas incompresibles. En la incompresibles el valor de $\alpha$ es constante porque, al no comprimirse con el tiempo, la torta presenta la misma resistencia en todo el transcurso de la filtración. Con esto en mente, es necesario realizar un ajuste en $\alpha$ cuando se trabaja con tortas compresibles.
+Antes se especificó que $\gls{Rc}$ se construía con la resistencia específica de la torta ($\gls{alpha_torta}$), sin embargo, esto solo es aplicable para tortas incompresibles. En la incompresibles el valor de $\gls{alpha_torta}$ es constante porque, al no comprimirse con el tiempo, la torta presenta la misma resistencia en todo el transcurso de la filtración. Con esto en mente, es necesario realizar un ajuste en $\gls{alpha_torta}$ cuando se trabaja con tortas compresibles.
 
-El ajuste de alfa en tortas compresibles consiste en modificar el término de $\alpha$ añadiendo un término que consista en el cambio que sufre la presión en base al índice de compresibilidad ($s$) de la torta. Esto se realiza para relacionar la resistencia específica ``base'' de la torta con la presión aplicada, pues a mayor presión ($\Delta P$), mayor compresión de la torta y, por tanto, mayor resistencia específica. El término $s$ hace que esta relación crezca tomando en cuenta la forma en que se comprimen los sólidos específicos con los que estemos trabajando.
+El ajuste de alfa en tortas compresibles consiste en modificar el término de $\gls{alpha_torta}$ añadiendo un término que consista en el cambio que sufre la presión en base al índice de compresibilidad ($\gls{s_comp}$) de la torta. Esto se realiza para relacionar la resistencia específica ``base'' de la torta con la presión aplicada, pues a mayor presión ($\gls{deltaP}$), mayor compresión de la torta y, por tanto, mayor resistencia específica. El término $\gls{s_comp}$ hace que esta relación crezca tomando en cuenta la forma en que se comprimen los sólidos específicos con los que estemos trabajando.
 
 \begin{equation}\label{eq:alfa_en_tortas_compresibles}
-    \alpha = \alpha^{\prime} \cdot \Delta P^{s}
+    \gls{alpha_torta} = {\gls{alpha_torta}}^{\prime} \cdot {\gls{deltaP}}^{\gls{s_comp}}
 \end{equation}
 
 \begin{equation}
-    R_{c} = (\alpha^{\prime} \cdot \Delta P^{s}) \cdot \rho_{c} \cdot \left(\frac{V}{A}\right)
+    \gls{Rc} = ({\gls{alpha_torta}}^{\prime} \cdot {\gls{deltaP}}^{\gls{s_comp}}) \cdot \gls{rhoc} \cdot \left(\frac{V}{\gls{A_trans}}\right)
 \end{equation}
 
-Técnicamente en tortas incompresibles esta forma de construir $R_{c}$ también es aplicable, sin embargo, en tales tortas $s$ suele ser 0, por lo que la caida de presión se vuelve constante ($\Delta P^{0} = 1$), por lo que no es necesario añadirlo.
+Técnicamente en tortas incompresibles esta forma de construir $\gls{Rc}$ también es aplicable, sin embargo, en tales tortas $\gls{s_comp}$ suele ser 0, por lo que la caida de presión se vuelve constante (${\gls{deltaP}}^{0} = 1$), por lo que no es necesario añadirlo.
 
 El proceso para construir la ecuación con la que se trabaja en un proceso de filtración (\autoref{eq:ecuacion_de_filtracion_convencional}) es el mismo, por lo que a proximación solo se muestra el proceso resaltando las diferencias.
 
 \begin{align*}
-    \frac{1}{A} \cdot \diff{V}{t} &= \frac{\Delta P}{\mu \cdot \left(\textcolor{red}{\alpha^{\prime}\Delta P^{s}}\cdot\rho_{c}\cdot\frac{V}{A}\right) + R_{m}}
+    \frac{1}{\gls{A_trans}} \cdot \diff{V}{t} &= \frac{\gls{deltaP}}{\gls{mu} \cdot \left(\textcolor{red}{{\gls{alpha_torta}}^{\prime}{\gls{deltaP}}^{\gls{s_comp}}}\cdot\gls{rhoc}\cdot\frac{V}{\gls{A_trans}}\right) + \gls{Rm}}
     \\\\
-    \frac{\textcolor{red}{\alpha^{\prime}\Delta P^{s}}\cdot\rho_{c}\cdot\frac{V}{A}}{A} + \frac{R_{m}}{A} \ \dif{V} &= \frac{\Delta P}{\mu} \ \dif{t}
+    \frac{\textcolor{red}{{\gls{alpha_torta}}^{\prime}{\gls{deltaP}}^{\gls{s_comp}}}\cdot\gls{rhoc}\cdot\frac{V}{\gls{A_trans}}}{\gls{A_trans}} + \frac{\gls{Rm}}{\gls{A_trans}} \ \dif{V} &= \frac{\gls{deltaP}}{\gls{mu}} \ \dif{t}
     \\\\
-    \int\left(\frac{\textcolor{red}{\alpha^{\prime}\Delta P^{s}}\cdot\rho_{c}\cdot V}{A^{2}} \ \dif{V}\right) + \int\left(\frac{R_{m}}{A} \ \dif{V}\right) &= \int \frac{\Delta P}{\mu} \dif{t}
+    \int\left(\frac{\textcolor{red}{{\gls{alpha_torta}}^{\prime}{\gls{deltaP}}^{\gls{s_comp}}}\cdot\gls{rhoc}\cdot V}{{\gls{A_trans}}^{2}} \ \dif{V}\right) + \int\left(\frac{\gls{Rm}}{\gls{A_trans}} \ \dif{V}\right) &= \int \frac{\gls{deltaP}}{\gls{mu}} \dif{t}
     \\\\
-    \frac{\textcolor{red}{\alpha^{\prime}\Delta P^{s}}\cdot\rho_{c}\cdot V^{2}}{2A^{2}} + \frac{R_{m} \cdot V}{A} &= \frac{\Delta P}{\mu} \cdot t
+    \frac{\textcolor{red}{{\gls{alpha_torta}}^{\prime}{\gls{deltaP}}^{\gls{s_comp}}}\cdot\gls{rhoc}\cdot V^{2}}{2{\gls{A_trans}}^{2}} + \frac{\gls{Rm} \cdot V}{\gls{A_trans}} &= \frac{\gls{deltaP}}{\gls{mu}} \cdot t
     \\\\
-    \frac{\textcolor{red}{\alpha^{\prime}\Delta P^{s}}\cdot\rho_{c}\cdot V}{2A} + R_{m} &= \frac{\Delta P}{\mu} \cdot \frac{t}{V \div A}
+    \frac{\textcolor{red}{{\gls{alpha_torta}}^{\prime}{\gls{deltaP}}^{\gls{s_comp}}}\cdot\gls{rhoc}\cdot V}{2\gls{A_trans}} + \gls{Rm} &= \frac{\gls{deltaP}}{\gls{mu}} \cdot \frac{t}{V \div \gls{A_trans}}
 \end{align*}
 
 Así pues, la ecuación con la que se trabaja en un proceso de filtración cuando la torta es compresible es:
 
 \begin{equation}\label{eq:ecuacion_de_filtracion_convencional_para_tortas_compresibles}
-    \frac{t}{V \div A}=\left(\frac{V}{A}\right)\cdot\frac{\mu\cdot\alpha^{\prime}\cdot\Delta P^{s}\cdot\rho_{c}}{2\Delta P} + \frac{\mu \cdot R_{m}}{\Delta P} 
+    \frac{t}{V \div \gls{A_trans}}=\left(\frac{V}{\gls{A_trans}}\right)\cdot\frac{\gls{mu}\cdot{\gls{alpha_torta}}^{\prime}\cdot{\gls{deltaP}}^{\gls{s_comp}}\cdot\gls{rhoc}}{2\gls{deltaP}} + \frac{\gls{mu} \cdot \gls{Rm}}{\gls{deltaP}} 
 \end{equation}
 
 
 
 \resumebox{ejercicio}{Filtración en la cosecha de una endoglucanasa}[ej:endoglucanasa]{
     Te has incorporado como Ingeniero de Escalado en la planta de BioEnzymes Toluca. Se está validando la clarificación de un caldo de fermentación de \sci{Bacillus subtilis} para recuperar una endoglucanasa recombinante utilizada en la industria textil. La suspensión contiene biomasa y fragmentos celulares insolubles. \\
-    Para diseñar el filtro prensa industrial, realizas una prueba piloto en un filtro de laboratorio a presión constante de $\Delta P = \qty{200}{\kilo\pascal}$ (\qty{2d5}{\pascal}). El Director de Planta te pide caracterizar la suspensión obteniendo la resistencia específica de la torta ($\alpha$) y la resistencia del medio filtrante ($R_{m}$) a partir de la ecuación linealizada de Ruth, para luego calcular el tiempo exacto que tomará filtrar un lote completo de \qty{50}{\L}. \\
+    Para diseñar el filtro prensa industrial, realizas una prueba piloto en un filtro de laboratorio a presión constante de $\gls{deltaP} = \qty{200}{\kilo\pascal}$ (\qty{2d5}{\pascal}). El Director de Planta te pide caracterizar la suspensión obteniendo la resistencia específica de la torta ($\gls{alpha_torta}$) y la resistencia del medio filtrante ($\gls{Rm}$) a partir de la ecuación linealizada de Ruth, para luego calcular el tiempo exacto que tomará filtrar un lote completo de \qty{50}{\L}. \\
     Datos del bioproceso:
     \begin{itemize}
-        \item​ Presión de operación constante: $\Delta P = \qty{2d5}{\pascal}$ 
-        \item​ Área del filtro de prueba: $A = \qty{0.1}{\m\squared}$ 
-        \item​ Viscosidad del permeado/filtrado: $\mu = \qty{1.2d-3}{\kg\per\m\per\s}$ 
-        \item​ Concentración de sólidos secos por unidad de filtrado: $\rho_{c} = \qty{25}{\kg\per\m\cubed}$ 
-        \item​ Resultados del ajuste lineal de los datos de laboratorio ($\frac{t}{V}$ vs $V$): 
+        \item Presión de operación constante: $\gls{deltaP} = \qty{2d5}{\pascal}$ 
+        \item Área del filtro de prueba: $\gls{A_trans} = \qty{0.1}{\m\squared}$ 
+        \item Viscosidad del permeado/filtrado: $\gls{mu} = \qty{1.2d-3}{\kg\per\m\per\s}$ 
+        \item Concentración de sólidos secos por unidad de filtrado: $\gls{rhoc} = \qty{25}{\kg\per\m\cubed}$ 
+        \item Resultados del ajuste lineal de los datos de laboratorio ($\frac{t}{V}$ vs $V$): 
             \begin{itemize}
-                \item​ Pendiente de la recta: $K_{p} = \qty{1.5d5}{\s\per\m\tothe{6}}$
-                \item​ Ordenada al origen: $B_{0} = \qty{1200}{\s\per\m\cubed}$
+                \item Pendiente de la recta: $K_{p} = \qty{1.5d5}{\s\per\m\tothe{6}}$
+                \item Ordenada al origen: $B_{0} = \qty{1200}{\s\per\m\cubed}$
             \end{itemize}    
     \end{itemize}
     Responde lo siguiente:
     \begin{enumerate}
-        \item​ Escribir la ecuación de Ruth linealizada para filtración a presión constante. 
-        \item​ Calcular la resistencia específica de la torta ($\alpha$) en \unit{\m\per\kg} 
-        \item​ Calcular la resistencia del medio filtrante ($R_{m}$) en \unit{\per\m}
-        \item​ Determinar el tiempo ($t$) necesario para procesar un volumen \qty{0.05}{\m\cubed} (\qty{50}{\L})
+        \item Escribir la ecuación de Ruth linealizada para filtración a presión constante. 
+        \item Calcular la resistencia específica de la torta ($\gls{alpha_torta}$) en \unit{\m\per\kg} 
+        \item Calcular la resistencia del medio filtrante ($\gls{Rm}$) en \unit{\per\m}
+        \item Determinar el tiempo ($t$) necesario para procesar un volumen \qty{0.05}{\m\cubed} (\qty{50}{\L})
     \end{enumerate}
 }
