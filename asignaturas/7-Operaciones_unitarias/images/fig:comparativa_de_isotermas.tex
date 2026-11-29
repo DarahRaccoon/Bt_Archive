@@ -1,0 +1,20 @@
+\begin{tikzpicture}\begin{axis}[
+    width=12cm, height=6cm,
+    axis lines=left,
+    xlabel={$c$}, xmin=0, xtick=\empty,
+    ylabel={$q$}, ymin=0, ytick=\empty,
+    legend pos=south east,
+    legend cell align={left},
+    legend style={draw=black, fill=white, rounded corners=2pt, font=\footnotesize},
+    samples=150, domain=0:20
+]
+
+% Freundlich
+\addplot[thick, color=blue!80!black] { 10 * (x^0.8) };
+\addlegendentry{Freundlich}
+
+% Langmuir
+\addplot[thick, color=red!80!black] { (100 * x) / (2 + x) };
+\addlegendentry{Langmuir}
+
+\end{axis}\end{tikzpicture}

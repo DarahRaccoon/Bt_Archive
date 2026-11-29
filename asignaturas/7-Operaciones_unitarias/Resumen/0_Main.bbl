@@ -1,4 +1,4 @@
-\begin{thebibliography}{1}
+\begin{thebibliography}{3}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -12,5 +12,17 @@ Armando Tejeda~Mansir, Rosa~Mar{\'i}a. Montesinos~Cisneros, and Roberto
 \newblock \emph{Bioseparaciones}.
 \newblock Pearson Educaci\'on, Naucalpan de Ju\'arez, 2 edition, 2011.
 \newblock ISBN 978-607-32-0946-5.
+
+\bibitem[D{\'i}az~Fern{\'a}ndez(2021)]{diazfernandezIngenieriaBioprocesos2021}
+Mario D{\'i}az~Fern{\'a}ndez.
+\newblock \emph{{Ingenier\'ia de bioprocesos}}.
+\newblock Paraninfo, Madrid, 3ª edici\'on ampliada y revisada edition, 2021.
+\newblock ISBN 978-84-1366-023-3.
+
+\bibitem[Geankoplis(1998)]{geankoplisProcesosTransporteOperaciones1998}
+Christie~J. Geankoplis.
+\newblock \emph{Procesos de Transporte y Operaciones Unitarias}.
+\newblock Compa\~n\'ia Editorial Continental S.A. de C.V., M\'exico, 3 edition,
+  1998.
 
 \end{thebibliography}

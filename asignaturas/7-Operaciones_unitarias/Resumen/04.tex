@@ -59,6 +59,10 @@ Dado que ambas ecuaciones (\ref{eq:velocidad_de_filtracion_darcy} y \ref{eq:velo
 
 Como se mencionó antes, $k$ y $l$ son características del medio filtrante que oponen una resistencia a la filtración. Así como estos, existen otras variables que representan una resistencia a la filtración. La suma de todas estas resistencias las consideramos como la variable $R$
 
+\begin{equation}\label{eq:ley_de_darcy_R}
+    \frac{1}{A} \cdot \diff{V}{t} = \frac{\Delta P}{\mu \cdot R} 
+\end{equation}
+
 Las variables que representa una resistencia a la filtración se pueden englobar en dos tipos: la resistencia de la torta ($R_{c}$) y la resistencia del medio filtrante ($R_{m}$).
 
 En el caso de $R_{c}$ esta se compone de la resistencia específica de la torta ($\alpha$) y del peso que representan los sólidos respecto al volumen de líquido filtrado ($\rho_{c}\cdot\frac{V}{A}$, \autoref{eq:resistencia_de_la_torta}). Por su parte, $R_{m}$ necesita calcularse en base a datos experimentales.
@@ -73,19 +77,13 @@ La resistencia general ($R$) del proceso se define entonces como la suma de $R_{
     R = R_{c} + R_{m}
 \end{equation}
 
-Ingresando estos términos en la \autoref{eq:ley_de_darcy_kl} tenemos:
+Ingresando estos términos en la \autoref{eq:ley_de_darcy_R} tenemos:
 
 \begin{equation*}
-    \frac{1}{A} \cdot \diff{V}{t} = \frac{\Delta P}{\mu \cdot \left(\alpha\cdot\rho_{c}\cdot\frac{V}{A}\right) + R_{m}}
+    \frac{1}{A} \cdot \diff{V}{t} = \frac{\Delta P}{\mu \cdot \left[\left(\alpha\cdot\rho_{c}\cdot\frac{V}{A}\right) + R_{m}\right]}
 \end{equation*}
 
-Si simplificamos tendríamos:
-
-\begin{equation}\label{eq:ley_de_darcy_R}
-    \frac{1}{A} \cdot \diff{V}{t} = \frac{\Delta P}{\mu \cdot R}
-\end{equation}
-
-Esta es la forma más usual de encontrarse con la Ley de Darcy aplicada a filtración en la literatura, sin embargo, al ser una ecuación diferencial es necesario resolverla si queremos trabajar con ella.
+Estas es la forma más usual de encontrarse con la Ley de Darcy aplicada a filtración en la literatura, sin embargo, al ser una ecuación diferencial es necesario resolverla si queremos trabajar con ella.
 
 \begin{align*}
     \frac{1}{A} \cdot \diff{V}{t} &= \frac{\Delta P}{\mu \cdot \left(\alpha\cdot\rho_{c}\cdot\frac{V}{A}\right) + R_{m}}

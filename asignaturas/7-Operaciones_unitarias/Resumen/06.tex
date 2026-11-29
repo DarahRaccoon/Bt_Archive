@@ -1,61 +1,186 @@
 
-Una esterilización se considera efectiva cuando es suficiente para destruir las esporas de \sci{Geobacillus stearothermophilus}, que produce las esporas más resistentes conocidas hasta el momento.
+Existen muchas situaciones donde debe evitarse el crecimiento de determinados microorganismos. Muchos procesos fermentativos requieren inicialmente de la eliminación de microorganismos indeseables que afecten el crecimiento de nuestro microorganismo de interés y la producción del metabolito deseado. Asimismo, en el área de alimentos es clave para eliminar microorganismos indeseados en los alimentos y asegurar su conservación. Así pues, la degradación de materiales biológicos indeseados es de gran importancia en las cadenas de producción de los bioprocesos, desde el procesamiento de los productos hasta su almacenamiento y conservación en anaquel.\citep{diazfernandezIngenieriaBioprocesos2021} 
 
-\begin{equation}
-    k = A \cdot e^{-\frac{E_{a}}{R \cdot T}}
-\end{equation}
+Esta degradación puede hacerse mediante procesos como:
 
-Donde $k$ es la constante de Arrhenius, $A$ es la constante preexponencial, $E_{a}$ es la energía de activación, o inactivación en casos de esterilización, $R$ es la constante de los gases ideales y $T$ es la temperatura en Kelvin (\unit{\kelvin}).
+\begin{enumerate}
+    \item Destrucción o inactivación de los microorganismos (esterilización, pasteurización, alta presión, métodos químicos, radiaciones) 
+    \item Inhibición de los procesos microbiológicos y enzimáticos o no enzimáticos de materiales biológicos (reducir actividad de agua, uso de bajas temperaturas y/o conservantes), haciendo que se encuentren en un medio en que no puedan crecer.
+    \item Separación de los microorganismos del medio, por ejemplo, mediante la filtración de los medios líquidos previo a la inoculación.
+\end{enumerate}
 
-\begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{../images/fig:variacion_de_temperaturas_en_esterilizacion}}
+En el área de alimentos existen muchos procesos de inactivación, mientras que en la preparación de medios de cultivo el tratamiento térmico y la filtración siguen siendo mayoritarios, por lo que son los principales a estudiar.
+
+El tratamiento térmico se puede hacer tanto de forma discontinua como continua. En la esterilización discontinua (usada en laboratorio o plantas industriales que elaboran cantidades moderadas de producto), la combinación temperatura–tiempo de aplicación es la clave del proceso. El tratamiento continuo se utiliza en procesos que producen grandes cantidades de fases líquidas, por ejemplo, para la producción de leche.
+
+
+
+\section{Fases de una esterilización}\label{sec:fases_de_esterilizacion}
+
+\begin{figure}[t]\centering
+    \begin{subfigure}[t]{0.485\linewidth}\centering
+        \resizebox{\linewidth}{!}{\input{../images/fig:variacion_de_temperaturas_en_esterilizacion}}
+        \rule{\linewidth}{0.5pt}
+        \caption{Variación típica de $T$}
+        \label{fig:variacion_de_temperaturas_en_esterilizacion}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.485\linewidth}\centering
+        \resizebox{\linewidth}{!}{\input{../images/fig:variacion_de_k_en_esterilizacion}}
+        \rule{\linewidth}{0.5pt}
+        \caption{Variación típica de $k$}
+        \label{fig:variacion_de_k_en_esterilizacion}
+    \end{subfigure}
+    \par\vspace{12pt}
     \rule{\linewidth}{0.5pt}
-    \caption{Esquema habitual de temperaturas en un proceso de esterilización}
-    \label{fig:variacion_de_temperaturas_en_esterilizacion}
+    \caption{Variación típica de la temperatura ($T$) y la velocidad de degradación biológica ($k$) en un proceso de esterilización}
 \end{figure}
 
-A partir de esto se calcula nabla ($\nabla$)
+Todo ciclo de esterilización térmica comprende tres etapas principales:
 
-\begin{equation}
-    \nabla = k \cdot (t_{1} - t_{0}) = k \cdot \Delta T 
-\end{equation}
+\begin{itemize}
+    \item \emph{Calentamiento:} tiempo requerido para que el equipo y el medio alcancen la temperatura de operación.
+    \item \emph{Sostenimiento:} intervalo durante el cual dicha temperatura se mantiene constante el tiempo necesario para alcanzar el grado de esterilidad deseado.
+    \item \emph{Enfriamiento:} etapa final en la que el sistema desciende hasta una temperatura segura para su manipulación u operación posterior.
+\end{itemize}
 
-\begin{equation}
-    \nabla = \ln(\frac{N_{0}}{N})
-\end{equation}
+Por lo general, las únicas variables operativas que se controlan directamente son la temperatura de esterilización y la duración de la etapa de sostenimiento. Aunque algunos equipos permiten acelerar el calentamiento, rara vez se interviene en el enfriamiento debido al gasto energético adicional que implicaría forzarlo. Optimizar la combinación de tiempos y temperaturas en estas etapas permite reducir tanto el consumo energético como el costo global de la operación.
 
-Donde $N_{0}$ son las esporas iniciales y $N$ la cantidad de esporas con que se desea terminar.
-
-\begin{equation}
-    \nabla_{\text{Total}} = \nabla_{\text{Calentamiento}} + \nabla_{\text{Sostenimiento}} + \nabla_{\text{Enfriamiento}}
-\end{equation}
-
-\begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{../images/fig:variacion_de_k_en_esterilizacion}}
-    \rule{\linewidth}{0.5pt}
-    \caption{Esquema habitual de $k$ en un proceso de esterilización}
-    \label{fig:variacion_de_k_en_esterilizacion}
-\end{figure}
-
-
-
-\marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
-    \begin{subfigure}[t]{\linewidth}
+\begin{figure}[b]\centering
+    \begin{subfigure}[t]{0.485\linewidth}
         \resizebox{\linewidth}{!}{\input{../images/fig:variacion_de_temperaturas_en_esterilizacion_experimental}}
         \rule{\linewidth}{0.5pt}
-        \caption{Variación de temperatura}
+        \caption{Variación de $T$}
         \label{fig:variacion_de_temperaturas_en_esterilizacion_experimental}
     \end{subfigure}
-    \vspace{12pt}
-    \begin{subfigure}[t]{\linewidth}
+    \hfill
+    \begin{subfigure}[t]{0.485\linewidth}
         \resizebox{\linewidth}{!}{\input{../images/fig:variacion_de_k_en_esterilizacion_experimental}}
         \rule{\linewidth}{0.5pt}
         \caption{Variación de $k$}
         \label{fig:variacion_de_k_en_esterilizacion_experimental}
     \end{subfigure}
-    
-    \vspace{10pt}
+    \par\vspace{12pt}
     \rule{\linewidth}{0.5pt}
     \caption{Ejemplo de datos experimentales de las variaciones de temperatura y $k$ a lo largo de una esterilización}
     \label{fig:ejemplo_datos_experimentales}
+\end{figure}
+
+
+
+\section{Valores de operación}
+
+El efecto que tiene la temperatura sobre los microorganismos en un medio se ajusta a la ecuación de Arrhenius:
+
+\begin{equation}
+    k = A \cdot e^{-\frac{E_{a}}{R \cdot T}}
+\end{equation}
+
+Esta ecuación, de manera general, describe que la velocidad con que ocurre una reacción ($k$) depende de la frecuencia con que las partículas en un medio choquen entre sí ($A$), y varía exponencialmente con la energía necesaria para que se lleve a cabo la reacción, llamada energía de activación ($E_{a}$), y la temperatura ($T$).\footnote{$R$ aquí es la constante de los gases ideales}\footnote{La temperatura se toma en grados Kelvin (\unit{\kelvin})}
+
+En el contexto de una esterilización los valores se interpretan ligeramente diferente, y $k$ representa la velocidad con que los microorganismos son degradados, mientras que $E_{a}$ consistiría en la energía requerida para degradar a tal organismo.
+
+
+
+La forma en que la cantidad de microorganismos en un medio ($N$) se reduce conforme pasa el tiempo ($t$) en un proceso de esterilización puede expresarse con la siguiente ecuación diferencial:
+
+\marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:relacion_kt}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Concentración de microorganismos a lo largo del tiempo de una esterilización con diferentes valores de $k$}
+    \label{fig:relacion_kt}
 \end{figure}\end{minipage}}
+
+\begin{equation}\label{eq:cinetica_de_esterilizacion_diferencial}
+    -\diff{N}{t} = k \cdot N
+\end{equation}
+
+Esta ecuación lleva signo negativo (-) porque el número de microorganismos vivos disminuye con el tiempo (\autoref{fig:relacion_kt}), y su integración es la siguiente:
+
+\begin{gather}
+    N = N_{0} \cdot e^{-k \cdot t} \label{eq:cinetica_de_esterilizacion}
+    \\
+    \ln\left(\frac{N_{0}}{N}\right) = k \cdot t \label{eq:cinetica_de_esterilizacion_ln}
+\end{gather}
+
+Donde $N_{0}$ son las esporas iniciales y $N$ la cantidad de esporas con que se desea terminar. Aquí el valor de $k \cdot t$ representa la reducción de microorganismos en escala logarítmica natural (o sea, base $e$) alcanzada en un intervalo de tiempo determinado, aspecto que podemos englobar en la variable nabla ($\nabla$).
+
+\begin{gather}
+    \nabla = k \cdot (t_{1} - t_{0}) = k \cdot \Delta t \label{eq:nabla}
+    \\
+    \nabla = \ln\left(\frac{N_{0}}{N}\right) \label{eq:cinetica_de_esterilizacion_nabla}
+\end{gather}
+
+La variable $\nabla$ actúa como un indicador de la ``potencia'' del tratamiento térmico, pues cuanto mayor es su valor, menor es la probabilidad de supervivencia microbiana. Debido a que la inactivación es un fenómeno que se acumula a lo largo de todo el proceso, el valor total de $\nabla$ ($\nabla_{T}$) en una esterilización equivale a la suma de los valores de $\nabla$ a lo largo del proceso. Estos valores se dividen siguiendo las fases de la esterilización (\autoref{sec:fases_de_esterilizacion}).
+
+\begin{equation*}
+    \nabla_{T} = \nabla_{\text{Calentamiento}} + \nabla_{\text{Sostenimiento}} + \nabla_{\text{Enfriamiento}}
+\end{equation*}
+
+\begin{equation}
+    \nabla_{T} = \nabla_{c} + \nabla_{s} + \nabla_{e}
+\end{equation}
+
+El valor de $\nabla_{T}$ obtenido con la \autoref{eq:cinetica_de_esterilizacion_nabla} representa el valor de $\nabla$ necesario para que la esterilización se considere efectiva.
+
+Dado que las fases de calentamiento y enfriamiento no suelen ajustarse, sus valores de $\nabla$ ($\nabla_{c}$ y $\nabla_{e}$) tampoco se suelen contemplar como variables a ajustar en el proceso; en su lugar, se usan de referencia para conocer el valor de $\nabla_{s}$ que se va a buscar para hacer de nuestra esterilización un proceso que se considere efectivo.
+
+
+
+\section{Valores de referencia}
+
+Para los procesos de esterilización varios de los valores utilizados se suelen tomar de valores de referencia.
+
+El valor de $N_{0}$ más usual es $10^{12}$ esporas termorresistentes por \unit{\milli\liter}, mientras que el valor de $N$ objetivo se suele colocar en $1$ espora termorresistente por \unit{\milli\liter}. Una forma de verificar estos valores cuando se diseña un proceso de esterilización es tomar una muestra del producto, someterla a altas temperaturas ($\sim\qty{80}{\degreeCelsius}$) y realizar una siembra; las colonias que crezcan provendrán únicamente de esporas termorresistentes en el cultivo.
+
+Para $E_{a}$ se suele usar el valor de energía necesario para degradar a \sci{G. stearothermophilus}, el cual es de \qty{67.5}{\kilo\cal\per\mole}.
+
+
+
+\section{Pares de valores para ajustes en el proceso}
+
+De acuerdo con la \autoref{eq:cinetica_de_esterilizacion_ln}, alcanzar una determinada reducción microbiana desde $N_{0}$ hasta $N$ exige cumplir con un valor dado de $k \cdot t$ ($\nabla$). Dado que la constante cinética $k$ depende directamente de la temperatura, un mismo grado de esterilización puede lograrse mediante diferentes combinaciones de temperatura y tiempo ($k_{1} \cdot t_{1} = k_{2} \cdot t_{2}$).
+
+A partir de la ecuación de Arrhenius, las constantes cinéticas $k_{1}$ y $k_{2}$ evaluadas a dos temperaturas absolutas distintas ($T_{1}$ y $T_{2}$) se relacionan mediante la expresión:
+
+\begin{equation}
+    k_{2} = k_{1} \cdot e^{\frac{E_{a}}{R}\left(\frac{1}{T_{1}} - \frac{1}{T_{2}}\right)}
+\end{equation}
+
+Sustituyendo esta relación en la condición de equivalencia $k_{1} \cdot t_{1} = k_{2} \cdot t_{2}$, se obtiene la relación entre los tiempos necesaria para mantener la eficacia de la esterilización al modificar la temperatura de operación:
+
+\begin{equation}
+    \frac{t_{2}}{t_{1}} = e^{-\frac{E_{a}}{R}\left(\frac{1}{T_{1}} - \frac{1}{T_{2}}\right)}
+\end{equation}
+
+Esta relación expresa que es posible obtener un mismo nivel de inactivación aplicando temperaturas altas durante tiempos cortos o viceversa, temperaturas moderadas durante tiempos prolongados.
+
+Sin embargo, en la práctica industrial la destrucción microbiana no es el único criterio de diseño. Muchos medios de cultivo y alimentos contienen compuestos termolábiles de alto valor —como vitaminas, aminoácidos o enzimas— cuya degradación térmica también sigue una cinética de primer orden gobernada por su propia energía de activación ($E_{a}$). Debido a que la inactivación de esporas microbianas suele presentar energías de activación significativamente mayores que la degradación de los nutrientes, un aumento en la temperatura acelera mucho más la muerte de los microorganismos que la pérdida de calidad del medio. Por ello, los procesos a alta temperatura y tiempo corto (HTST, por sus siglas en inglés) suelen preferirse para garantizar la esterilidad preservando al máximo los componentes deseables.
+
+
+
+
+
+
+
+\resumebox{ejercicio}{Dimensionamiento isotérmico y contribución de etapas térmicas}[ej:esterilizacion]{
+    Trabajas como Ingeniero de Bioprocesos en la planta de vacunas recombinantes de BioMed León, Guanajuato. Se va a esterilizar por inyección directa de vapor en camisa un biorreactor industrial de $\qty{10000}{\liter}$ ($\qty{10}{\meter\cubed}$) que contiene medio complejo para el cultivo de \sci{Escherichia coli}.\\
+    El caldo está contaminado inicialmente con una carga de esporas bacterianas termorresistentes de \sci{Geobacillus stearothermophilus} de $N_{0}' = \qty{2.5e6}{\esporas\per\milli\liter}$. El criterio de calidad de la empresa establece que la probabilidad de tener un lote contaminado debe ser inferior a $1$ en $1000$ lotes ($P_{N} = N = \qty{1e-3}{\esporas}$ en todo el biorreactor).\\
+    Durante las pruebas en vacío y calentamiento, el sistema de control registra que las etapas de calentamiento gradual y enfriamiento aportan una inactivación previa equivalente a $\nabla_{c} = 12.5$ y $\nabla_{e} = 8.0$ respectivamente. Debes calcular el Criterio Nabla de sostenimiento ($\nabla_{s}$), el tiempo de isotermia ($t_{s}$) a $\qty{121.1}{\degreeCelsius}$ y evaluar la Eficiencia de Esterilización del proceso.\\
+    Datos del bioproceso:\begin{itemize}
+      \item Volumen del medio en el biorreactor ($V$): $\qty{10000}{\liter} = \qty{1.0e7}{\milli\liter}$
+      \item Concentración inicial de esporas ($N_{0}^{\prime}$): $\qty{2.5e6}{\esporas\per\milli\liter}$
+      \item Población total inicial de esporas en el recipiente ($N_{0}$): $$ N_{0} = N_{0}^{\prime} \cdot V = \left(\qty{2.5e6}{\esporas\per\milli\liter}\right) \cdot \left(\qty{1.0e7}{\milli\liter}\right) = \qty{2.5e13}{\esporas} $$
+      \item Nivel final de sobrevivientes / Probabilidad de falla ($N$): $N = \qty{1e-3}{\esporas}$ ($P_{N} = 0.001$)
+      \item Temperatura de la etapa de sostenimiento ($T_{s}$): $\qty{121.1}{\degreeCelsius}$ (250°F)
+      \item Constante cinética de muerte de \sci{G. stearothermophilus} a $\qty{121.1}{\degreeCelsius}$ ($k_{121}$): $\qty{2.54}{\per\min}$ ($D_{121} = \dfrac{2.303}{k_{121}} = \qty{0.907}{\min}$)
+      \item Contribución del Criterio Nabla en calentamiento ($\nabla_{c}$): $12.50$
+      \item Contribución del Criterio Nabla en enfriamiento ($\nabla_{e}$): $8.00$
+    \end{itemize}
+    Responde lo siguiente:\begin{enumerate}
+      \item Calcular el Criterio Nabla Total ($\nabla_{T}$) requerido para el proceso.
+      \item Determinar el Criterio Nabla efectivo de la etapa de sostenimiento ($\nabla_{s}$).
+      \item Calcular el tiempo exacto de sostenimiento isotérmico ($t_{s}$) a $\qty{121.1}{\degreeCelsius}$ en minutos y segundos.
+      \item Calcular la \gls{eta_est} y la \gls{lrv} del sistema.
+    \end{enumerate}
+}

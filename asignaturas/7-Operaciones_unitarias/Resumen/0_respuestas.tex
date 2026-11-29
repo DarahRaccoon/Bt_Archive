@@ -242,3 +242,57 @@
         \end{gather*}
     \end{enumerate}
 }
+
+
+% ---------------------------------------------------------------------------------------------------------------------------------- %
+
+
+    \section{Esterilización}
+
+
+\resumebox{respuesta}{}[ej:esterilizacion]{
+    Datos del bioproceso:
+    \begin{itemize}
+      \item Volumen del medio en el biorreactor ($V$): $\qty{10000}{\liter} = \qty{1.0e7}{\milli\liter}$
+      \item Concentración inicial de esporas ($N_{0}^{\prime}$): $\qty{2.5e6}{\esporas\per\milli\liter}$
+      \item Población total inicial de esporas en el recipiente ($N_{0}$): \begin{equation} N_{0} = N_{0}^{\prime} \cdot V = \left(\qty{2.5e6}{\esporas\per\milli\liter}\right) \cdot \left(\qty{1.0e7}{\milli\liter}\right) = \qty{2.5e13}{\esporas} \end{equation}
+      \item Nivel final de sobrevivientes / Probabilidad de falla ($N$): $N = \qty{1e-3}{\esporas}$ ($P_{N} = 0.001$)
+      \item Temperatura de la etapa de sostenimiento ($T_{s}$): $\qty{121.1}{\degreeCelsius}$ (250°F)
+      \item Constante cinética de muerte de \sci{G. stearothermophilus} a $\qty{121.1}{\degreeCelsius}$ ($k_{121}$): $\qty{2.54}{\per\min}$ ($D_{121} = \dfrac{2.303}{k_{121}} = \qty{0.907}{\min}$)
+      \item Contribución del Criterio Nabla en calentamiento ($\nabla_{c}$): $12.50$
+      \item Contribución del Criterio Nabla en enfriamiento ($\nabla_{e}$): $8.00$
+    \end{itemize}
+    Procedimiento:
+    \begin{enumerate}
+        \item Sustituimos la población total inicial ($N_{0}$) y el número final aceptable ($N$) \begin{gather*}
+            \frac{N_{0}}{N} = \frac{\num{2.5e13}}{\num{1.0e-3}} = \num{2.5e16}
+            \\
+            \nabla_{T} = \ln(\num{2.5e16}) = 37.7577 \approx 37.76
+            \end{gather*}
+        \item Despejamos $\nabla_{s}$ requerido durante la fase de isotermia a $\qty{121.1}{\degreeCelsius}$ \begin{gather*}
+            \nabla_{s} = \nabla_{T} - \nabla_{c} - \nabla_{e} = 37.7577 - 12.50 - 8.00 = 17.2577
+            \end{gather*}
+        \item En la fase de sostenimiento $T$ se mantiene constante a \qty{121.1}{\degreeCelsius}, y $k$ es uniforme (\qty{2.54}{\per\min}) \begin{gather*}
+            \nabla_{s} = k_{121} \cdot t_{s} \therefore t_{s} = \frac{\nabla_{s}}{k_{121}}
+            \\
+            t_{s} = \frac{17.2577}{\qty{2.54}{\per\min}} = \qty{6.7944}{\min}
+            \\
+            \qty{0.7944}{\min} \cdot \qty{60}{\s\per\min} \approx \qty{47.7}{\s} \therefore t_{s} = \qty{6}{\min}\ \qty{48}{\s}
+            \end{gather*}\textit{(Nota: Si se ignorara la contribución del calentamiento y enfriamiento, el tiempo calculado a $\qty{121.1}{\degreeCelsius}$ sería $t_{\text{teórico}} = \dfrac{37.7577}{\qty{2.54}{\per\min}} = \qty{14.86}{\min}$, sobreesterilizando el medio en más del $\qty{118}{\percent}$).}
+        \item \gls{eta_est} mide el porcentaje de inactivación alcanzado respecto a la carga original \begin{gather*}
+            \gls{eta_est} = \left(\frac{N_{0} - N}{N_{0}}\right) \cdot \qty{100}{\percent} = \left(\frac{\num{2.5e13} - \num{1.0e-3}}{\num{2.5e13}}\right) \cdot \qty{100}{\percent} \approx \qty{100.0}{\percent}
+            \end{gather*}
+            \gls{lrv} expresa el número de órdenes de magnitud destruidos \begin{equation*}
+            \text{\gls{lrv}} = \log_{10}\left(\frac{N_{0}}{N}\right) = \log_{10}(\num{2.5e16}) = \qty{16.40}{\ciclog}
+            \end{equation*}
+        \item \emph{Dictamen de Ingeniería}: Al incorporar los perfiles cinéticos de calentamiento ($\nabla_{c} = 12.50$) y enfriamiento ($\nabla_{e} = 8.00$), se determina que el tiempo de sostenimiento isotérmico a $\qty{121.1}{\degreeCelsius}$ debe programarse exactamente en $\qty{6}{\min}\ \qty{48}{\s}$. Esto garantiza una probabilidad de contaminación ultra-baja ($P_{N} = 0.001$), evita la caramelización de la glucosa y ahorra vapor industrial en la caldera.
+    \end{enumerate}
+}
+
+
+% ---------------------------------------------------------------------------------------------------------------------------------- %
+
+
+    \section{Evaporación}
+
+

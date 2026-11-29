@@ -1,0 +1,57 @@
+
+Las operaciones basadas en la transferencia de calor son muy importantes tanto en el laboratorio como en la industria de bioprocesos. 
+
+Partiendo del objeto de estudio (un fermentador, por ejemplo), las operaciones pueden consistir en un aumento (calentamiento) o descenso (enfriamiento) de la temperatura de este objeto de estudio.
+
+Asimismo, estas operaciones pueden o no llevar a cabo un cambio de fase, ya sea líquido-sólido (L-S, congelación), sólido-gas (S-G, liofilización), o líquido-vapor (L-G, evaporación).  
+
+
+
+\section{Calentamiento y enfriamiento no estacionario sin cambio de fase} 
+
+Ambas operaciones son muy frecuentes en procesos de materiales biológicos, en unos casos por motivos de conservación, en otros por ser parte del propio procesado de materias, por ejemplo para que sufran después transformaciones.\citep{diazfernandezIngenieriaBioprocesos2021}
+
+Consideremos que un material a una temperatura inicial ($T_{0}$) se coloca en un medio a otra temperatura ($T_{\infty}$), requiriéndose calcular el tiempo ($t$) que tarda en alcanzar ese material una temperatura próxima a la del medio ($T_{f}$). Si se requiere que el material alcance $T_{\infty}$, necesitará teóricamente un tiempo ``infinito'' para hacerlo. No obstante, el problema se complica porque en cada instante, la temperatura es diferente en cada punto del cuerpo. Es decir, se busca conocer la evolución de la temperatura con el tiempo y la posición.  
+
+Consideremos un material cuya forma se puede aproximar a esférica (por ejemplo, un pollo), a \qty{20}{\degreeCelsius}, que se introduce en un horno a \qty{180}{\degreeCelsius} cuando $t = 0$, en el que mantiene una cierta agitación interna debido a la geometría, o al bombeo, y por tanto un cierto coeficiente de transmisión de calor h. Se desea calcular el tiempo hasta que la temperatura en el centro del material, o en cierto radio, alcanza \qty{160}{\degreeCelsius}. Si hablamos en términos de resistencias, hay 2 resistencias a la transmisión de calor:  
+
+\begin{enumerate}
+    \item Convección en el exterior ``del cuerpo''. Resistencia  que se minimiza por ejemplo con un ventilador. 
+    \item Conducción en el interior ``del cuerpo''. Depende  en particular de la conductividad del material. Si no se puede cambiar y se quiere calentar todo, quizá la solución es cortar previamente el material para tener un radio menor.
+\end{enumerate}  
+
+De acuerdo con la etapa que controle el proceso de calentamiento, habrá tres situaciones posibles: 
+
+\begin{enumerate}
+    \item Si sólo hay resistencia exterior (porque el material conduce bien, como sucedería con materiales metálicos).
+    \item Si solo hay resistencia interior (porque el exterior está bien agitado y/o el material es poco conductor como la materia biológica).
+    \item Si existen las dos resistencias, tendríamos el caso general, en que ambas resistencias tienen una importancia análoga.
+\end{enumerate}
+
+Nótese que al desechar resistencias se trata de ver si una es mucho más pequeña que la otra; es decir, no se trata de ver el valor absoluto, sino sus valores comparados.
+
+
+
+%\subsection{Materiales con resistencia térmica baja}
+%
+%Es el caso del material que conduce muy bien sólo hay resistencia externa, situación que puede presentarse, por ejemplo, con procesado a vacío, o con sólidos buenos conductores como materiales metálicos. En este caso la temperatura del cuerpo es uniforme en cada momento cambiando con el tiempo a partir de $T_{0}$. La ecuación del balance de energía que se señala a continuación se puede integrar fácilmente si $T_{\infty}$ es constante, obteniéndose la segunda ecuación
+%
+%\begin{equation}
+%    M \cdot \hat{C}_{p} = h \cdot A \cdot (T_{\infty} - T)
+%\end{equation}
+%
+%\begin{equation}
+%    \ln\left(\frac{T_{\infty} - T_{0}}{T_{\infty} - T}\right) = \frac{h \cdot A}{M \cdot \hat{C}_{p}} \cdot t
+%\end{equation}
+%
+%Donde $M$ es la masa en \unit{\kg}. Si $T_{\infty}$ cambia con el tiempo puede resultar un poco más difícil la integración. El cálculo es válido si en lugar de sólido se trata de un líquido que no cambie su superficie.
+%
+%
+%
+%\subsection{Materiales con resistencia térmica media-alta}
+%
+%Si la sustancia tiene baja conductividad térmica, que es lo que ocurre en un material biológico, en cada instante la temperatura será distinta en cada punto, por lo que tendremos $T(x,t)$. La evolución de la temperatura se puede obtener a partir del balance de energía al sólido (sin término de ecuación de convección). Si no consideramos términos de generación o consumo, tendremos únicamente los términos de acumulación y de conducción, es decir:
+%
+%\begin{equation}
+%    \frac{\partial T}{\partial t} = \alpha \cdot \nabla^{2} \cdot T
+%\end{equation}

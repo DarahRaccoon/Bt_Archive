@@ -1,0 +1,82 @@
+
+La evaporación es una operación unitaria muy frecuente en la industria de base biológica, empleada principalmente para concentrar soluciones eliminando un solvente volátil (generalmente agua) de un soluto no volátil, siempre que los componentes de interés no sufran degradación térmica al elevar la temperatura. En muchos bioprocesos se utiliza acoplada a otras etapas de separación, por ejemplo, a continuación de operaciones con membranas como la ultrafiltración o la ósmosis inversa.\citep{diazfernandezIngenieriaBioprocesos2021}
+
+En un evaporador típico, el líquido en ebullición se encuentra dentro de un recipiente provisto de una superficie de calentamiento —generalmente haces de tubos o placas verticales u horizontales— que suministra la energía térmica necesaria. Este intercambio puede realizarse mediante resistencias eléctricas, un fluido térmico o, lo más habitual en la industria, vapor saturado que condensa en el lado opuesto de la superficie.\citep{geankoplisProcesosTransporteOperaciones1998}
+
+Durante la operación, el líquido se mantiene en su punto de ebullición correspondiente a la presión interna del equipo, mientras que la superficie de calentamiento opera a una temperatura superior. Sobre dicha superficie se generan burbujas de vapor que ascienden a través de la masa líquida hasta acumularse en el espacio superior (cámara de vapor), desde donde el vapor generado se extrae continuamente.\citep{geankoplisProcesosTransporteOperaciones1998}
+
+Para productos biológicos termolábiles (proteínas, enzimas, vitaminas o caldos de fermentación) que se desnaturalizan por encima de $\qtyrange{50}{60}{\degreeCelsius}$, se recurre a la \emph{evaporación al vacío}. Al reducir la presión en la cámara de ebullición mediante un condensador continuo y una bomba de vacío que extraiga los gases no condensables, disminuye el punto de ebullición del solvente, permitiendo concentrar el medio a temperaturas suaves sin comprometer su actividad biológica.
+
+
+\section{Ecuaciones de operación}
+
+Para dimensionar un evaporador de efecto simple se plantean los balances de materia y energía en estado estacionario entre las corrientes de alimentación ($F$), producto concentrado ($L$) y vapor generado ($V$), siendo $x$ la fracción másica de soluto en cada corriente.
+
+El balance global de materia es:
+
+\begin{equation}
+    F = L + V
+\end{equation}
+
+Suponiendo que el vapor generado está libre de soluto ($x_{V} = 0$), el balance de materia para los sólidos o solutos no volátiles queda:
+
+\begin{equation}
+    F \cdot x_{F} = L \cdot x_{L}
+\end{equation}
+
+Por su parte, el balance general de energía —incluyendo el caudal de vapor vivo de calefacción ($S$) que entra saturado y sale condensado a la misma temperatura ($T_{S}$) cediendo su calor latente ($\lambda_{S} = H_{S} - h_{C}$)— se expresa mediante entalpías específicas ($h$ para líquido y $H$ para vapor) como:
+
+\begin{equation}
+    q = S \cdot \lambda_{S} = V \cdot H_{V} + L \cdot h_{L} - F \cdot h_{F}
+\end{equation}
+
+Cuando las entalpías pueden aproximarse mediante calores específicos constantes ($C_{p,F}$) sin calores de disolución significativos, la carga térmica total ($q$) se desglosa en el calor sensible necesario para llevar la alimentación desde $T_{F}$ hasta la temperatura de ebullición $T_{1}$, más el calor latente de vaporización ($\lambda_{V}$) del solvente eliminado:
+
+\begin{equation}
+    q = q_{\text{sensible}} + q_{\text{latente}} = F \cdot C_{p,F} \cdot (T_{1} - T_{F}) + V \cdot \lambda_{V}
+\end{equation}
+
+A partir de la carga térmica $q$, el área de transferencia de calor ($A$) se determina mediante la ecuación de diseño:
+
+\begin{equation}
+    q = U \cdot A \cdot \Delta T
+\end{equation}
+
+En unidades del \gls{si}, el coeficiente global de transferencia de calor ($U$) suele situarse en el rango de $\qtyrange{1}{3}{\kilo\watt\per\meter\squared\per\kelvin}$ para evaporadores de convección natural y de $\qtyrange{2}{11}{\kilo\watt\per\meter\squared\per\kelvin}$ para equipos de convección forzada. No obstante, conforme avanza la concentración aumenta la viscosidad del fluido y pueden formarse depósitos sobre los tubos (incrustaciones o \textit{fouling}, frecuentes en caldos proteicos o ricos en sales de calcio), añadiendo una resistencia térmica ($R_{f}$) que reduce el valor efectivo de $U$ y exige ciclos periódicos de limpieza en línea (\textit{CIP}).
+
+Para fijar las condiciones de diseño deben especificarse la presión ($P_{S}$) y la temperatura ($T_{S}$) del vapor vivo, que habitualmente entra en condiciones de saturación. Al establecer la presión de operación en la cámara de ebullición ($P_{1}$) queda determinada la temperatura de saturación del solvente puro ($T_{\text{sat}}$). Sin embargo, en soluciones concentradas de azúcares o sales, la presencia del soluto reduce la presión de vapor del líquido y provoca una \gls{epe}, fenómeno linealizable mediante la regla de Dühring:
+
+\begin{equation}
+    T_{1} = T_{\text{sat}} + \text{EPE}
+\end{equation}
+
+De este modo, el vapor generado ($V$) abandona la cámara ligeramente sobrecalentado respecto a la presión $P_{1}$, y el gradiente térmico disponible se reduce a $\Delta T_{\text{real}} = T_{S} - T_{1} = T_{S} - (T_{\text{sat}} + \text{EPE})$, por lo que ignorar el $\text{EPE}$ conduce a subestimar el área de transferencia de calor ($A$) necesaria. En consecuencia, es posible reducir el tamaño del intercambiador aumentando la presión del vapor vivo ($P_{S}$) o disminuyendo la presión en la cámara de ebullición mediante sistemas de vacío parcial, estrategia especialmente útil para productos termosensibles.
+
+
+\section{Economía de la evaporación}
+
+Desde el punto de vista económico, el parámetro fundamental para evaluar el desempeño térmico es la \emph{economía del evaporador} ($E$), definida como la relación entre la masa de solvente evaporado y la masa de vapor vivo consumido:
+
+\begin{equation}
+    E = \frac{V}{S}
+\end{equation}
+
+En un evaporador de efecto simple, la economía es inferior a la unidad ($E < 1$, típicamente entre $\num{0.80}$ y $\num{0.95}$), ya que el vapor generado suele desecharse en el condensador. Para maximizar el aprovechamiento energético, el diseño debe favorecer el contacto térmico con la disolución (seleccionando equipos como evaporadores de película descendente o de película agitada para fluidos muy viscosos o termosensibles), garantizar una separación eficiente entre el líquido y el vapor, y aplicar estrategias de integración térmica como el precalentamiento de la alimentación, la evaporación multiefecto o la recompresión de vapor, que permite elevar la temperatura del vapor exhausto para reutilizarlo como medio calefactor.\citep{diazfernandezIngenieriaBioprocesos2021}
+
+La \textbf{evaporación multiefecto} constituye la base de los sistemas industriales de alta eficiencia. Consiste en acoplar varios evaporadores en serie de modo que el vapor generado en un primer efecto sirva como agente calefactor en el siguiente, el cual opera a una presión y temperatura inferiores (alcanzando economías $E > 1$). Estos sistemas suelen configurarse en tres o más etapas, permitiendo concentrar el producto progresivamente hasta alcanzar contenidos de sólidos muy elevados (incluso cercanos al $\qty{90}{\percent}$), empleando además diseños compactos que minimizan las pérdidas de calor hacia el entorno.\citep{diazfernandezIngenieriaBioprocesos2021}
+
+En la industria alimentaria y biotecnológica, esta operación se aplica ampliamente para concentrar zumos a temperaturas moderadas —aportando estabilidad microbiológica por alta concentración de azúcares y reduciendo costes de transporte—, en el refinado de azúcares y concentración de sales, así como en el sector lácteo, donde permite concentrar el suero desde un $\qty{15}{\percent}$ hasta un $\qty{50}{\percent}$ de materia seca antes de su secado por atomización.\citep{diazfernandezIngenieriaBioprocesos2021}
+
+Dado que los costes energéticos suelen representar una fracción determinante de los gastos operativos, el análisis termodinámico mediante el concepto de energía mínima de separación (proceso reversible) permite identificar dónde existe mayor margen de mejora: este margen es reducido en operaciones como la extracción líquido-líquido, pero considerable en procesos con membranas (ósmosis inversa) o transferencia de calor. En las instalaciones térmicas reales, las pérdidas acumuladas en la generación de vapor (gases de combustión, purgas, convección), en las tuberías de distribución y en los propios equipos provocan que apenas alrededor de dos tercios ($\frac{2}{3}$) de la energía térmica inicial se aprovechen de forma útil.\citep{diazfernandezIngenieriaBioprocesos2021}
+
+La optimización energética aborda distintos niveles jerárquicos: desde la selección del método de separación más eficiente y la tecnología adecuada (como múltiples efectos, termocompresión mediante eyectores de vapor en plantas pequeñas o recompresión mecánica de vapor —\textit{MVR}— en grandes instalaciones para recomprimir y reutilizar directamente el vapor generado), hasta el ajuste fino de los equipos y el control de proceso. Diversos estudios industriales destacan siete áreas principales para lograr ahorros energéticos significativos:\citep{diazfernandezIngenieriaBioprocesos2021}
+
+\begin{enumerate}
+    \item \emph{Impulsión de fluidos:} selección adecuada de diámetros y velocidades de flujo, uso de variadores de frecuencia y reducción de pérdidas de carga en redes.
+    \item \emph{Calderas y hornos:} recuperación de calor residual, precalentamiento con gases de escape, aislamiento y mantenimiento preventivo, y ajuste de la relación aire/combustible.
+    \item \emph{Recuperación de calor:} aprovechamiento térmico en compresores, eliminación de fugas de vapor y aire comprimido, e integración de corrientes de baja temperatura.
+    \item \emph{Aprovechamiento de subproductos:} recuperación de disolventes y valorización energética de gases o corrientes residuales de bajo poder calorífico.
+    \item \emph{Integración de procesos:} aprovechamiento térmico de corrientes de producto, recuperación de condensados, estratificación de corrientes por presión o temperatura y diseño de redes en cascada.
+    \item \emph{Mejora de la operación:} sintonización de lazos de control de temperatura y limpieza periódica o en línea (\textit{CIP}) de intercambiadores de calor para evitar incrustaciones.
+    \item \emph{Medidas generales:} sustitución de fuentes energéticas, gestión eléctrica y corrección del factor de potencia, aislamiento de edificios, iluminación eficiente y capacitación del personal.
+\end{enumerate}

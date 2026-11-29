@@ -25,9 +25,22 @@
 \contentsline {subsection}{\numberline {1.1}Tortas}{19}{subsection.2.1.1}%
 \contentsline {subsection}{\numberline {1.2}Ley de D'Arcy}{20}{subsection.2.1.2}%
 \contentsline {subsection}{\numberline {1.3}Ajuste de la ecuación para tortas compresibles}{22}{subsection.2.1.3}%
-\contentsline {chapter}{\numberline {3}Operación de transporte de calor: Esterilización}{25}{chapter.3}%
-\contentsline {chapter}{\numberline {4}Operación de transporte de calor: Evaporación}{27}{chapter.4}%
-\contentsline {chapter}{Respuestas de ejercicios}{28}{chapter.4}%
-\contentsline {section}{\numberline {1}Centrifugación}{29}{section.Alph0.1}%
-\contentsline {section}{\numberline {2}Filtración}{33}{section.Alph0.2}%
-\contentsline {chapter}{Bibliografía}{34}{appendix*.16}%
+\contentsline {part}{II\hspace {1em}Operaciones unitarias de transferencia de calor}{25}{part.2}%
+\contentsline {chapter}{\numberline {3}Transferencia de calor en bioprocesos}{26}{chapter.3}%
+\contentsline {section}{\numberline {1}Calentamiento y enfriamiento no estacionario sin cambio de fase}{26}{section.3.1}%
+\contentsline {chapter}{\numberline {4}Operación de transporte de calor: Esterilización}{28}{chapter.4}%
+\contentsline {section}{\numberline {1}Fases de una esterilización}{29}{section.4.1}%
+\contentsline {section}{\numberline {2}Valores de operación}{30}{section.4.2}%
+\contentsline {section}{\numberline {3}Valores de referencia}{31}{section.4.3}%
+\contentsline {section}{\numberline {4}Pares de valores para ajustes en el proceso}{31}{section.4.4}%
+\contentsline {chapter}{\numberline {5}Operación de transporte de calor: Evaporación}{34}{chapter.5}%
+\contentsline {section}{\numberline {1}Ecuaciones de operación}{35}{section.5.1}%
+\contentsline {section}{\numberline {2}Economía de la evaporación}{36}{section.5.2}%
+\contentsline {chapter}{Respuestas de ejercicios}{38}{Item.40}%
+\contentsline {section}{\numberline {1}Centrifugación}{39}{section.Alph0.1}%
+\contentsline {section}{\numberline {2}Filtración}{43}{section.Alph0.2}%
+\contentsline {section}{\numberline {3}Esterilización}{43}{section.Alph0.3}%
+\contentsline {section}{\numberline {4}Evaporación}{44}{section.Alph0.4}%
+\contentsline {chapter}{Bibliografía}{45}{appendix*.17}%
+\contentsline {chapter}{Acrónimos}{46}{section*.18}%
+\contentsline {chapter}{Simbología}{47}{section*.20}%
