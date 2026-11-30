@@ -282,21 +282,6 @@
         "articulos": []
       }
     },
-    {"id": "5-Tópicos de biotecnología",
-      "nombre": "Tópicos de biotecnología",
-      "cuatrimestre": 5,
-      "icono": "fa-seedling",
-      "descripcion": "Panorama general de las áreas de aplicación de la biotecnología moderna y análisis de casos actuales.",
-      "rutaResumen": "asignaturas/5-Tópicos de biotecnología/Resumen/0_Main.pdf",
-      "rutaDiapositivas": "asignaturas/5-Tópicos de biotecnología/Diapositivas/0_Main.pdf",
-      "rutaManual": "manuales/5 - Tópicos de biotecnología.pdf",
-      "portada": "asignaturas/5-Tópicos de biotecnología/portada.jpg",
-      "videos": [],
-      "recursosExtra": {
-        "ejercicios": [],
-        "articulos": []
-      }
-    },
     {"id": "7-Control_de_calidad",
       "nombre": "Control de calidad",
       "cuatrimestre": 7,

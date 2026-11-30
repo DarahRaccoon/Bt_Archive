@@ -198,6 +198,29 @@
         "articulos": []
       }
     },
+    {"id": "5-Tópicos de biotecnología",
+      "nombre": "Tópicos de biotecnología",
+      "cuatrimestre": 5,
+      "icono": "fa-seedling",
+      "descripcion": "Panorama general de las áreas de aplicación de la biotecnología moderna y análisis de casos actuales.",
+      "rutaResumen": "asignaturas/5-Tópicos de biotecnología/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/5-Tópicos de biotecnología/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/5 - Tópicos de biotecnología.pdf",
+      "portada": "asignaturas/5-Tópicos de biotecnología/portada.jpg",
+      "videos": [
+        {
+          "titulo": " ¿De qué está hecha tu SANGRE? ",
+          "autor": "La Hiperactina",
+          "descripcion": "Explora la composición de la sangre y su importancia en el cuerpo humano",
+          "url": "https://www.youtube.com/watch?v=KwH-BSsVI4A",
+          "embedUrl": "https://www.youtube.com/embed/KwH-BSsVI4A?si=SDdtH1B7PNbVSyNr"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
     {"id": "5-Fundamentos_de_bioprocesos",
       "nombre": "Fundamentos de bioprocesos",
       "cuatrimestre": 5,

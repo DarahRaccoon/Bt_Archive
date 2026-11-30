@@ -2,25 +2,48 @@
 \headcommand {\beamer@framepages {1}{1}}
 \headcommand {\beamer@sectionpages {1}{1}}
 \headcommand {\beamer@subsectionpages {1}{1}}
-\headcommand {\sectionentry {1}{Introducción a O.U.}{2}{Introducción a O.U.}{0}}
-\headcommand {\beamer@sectionpages {2}{1}}
+\headcommand {\sectionentry {1}{O.U. de momento}{2}{O.U. de momento}{0}}
 \headcommand {\beamer@subsectionpages {2}{1}}
-\headcommand {\sectionentry {2}{O.U. de momento}{2}{O.U. de momento}{0}}
-\headcommand {\beamer@subsectionpages {2}{1}}
-\headcommand {\beamer@subsectionentry {0}{2}{1}{2}{Centrifugación}}
-\headcommand {\beamer@subsubsectionentry {0}{2}{1}{1}{2}{Definición}}
-\headcommand {\slideentry {2}{1}{1}{2/2}{Centrifugación}{0}}
+\headcommand {\beamer@subsectionentry {0}{1}{1}{2}{Centrifugación}}
+\headcommand {\beamer@subsubsectionentry {0}{1}{1}{1}{2}{Definición}}
+\headcommand {\slideentry {1}{1}{1}{2/2}{Centrifugación}{0}}
 \headcommand {\beamer@framepages {2}{2}}
-\headcommand {\beamer@sectionpages {2}{2}}
-\headcommand {\beamer@subsectionpages {2}{2}}
-\headcommand {\sectionentry {3}{Bibliografía}{3}{Bibliografía}{0}}
-\headcommand {\beamer@sectionpages {3}{2}}
-\headcommand {\beamer@subsectionpages {3}{2}}
-\headcommand {\sectionentry {4}{Referencias}{3}{Referencias}{0}}
-\headcommand {\slideentry {4}{0}{0}{3/3}{}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{1}{1}{2}{3}{Fundamento físico}}
+\headcommand {\slideentry {1}{1}{2}{3/3}{Centrifugación}{0}}
 \headcommand {\beamer@framepages {3}{3}}
-\headcommand {\beamer@partpages {1}{3}}
-\headcommand {\beamer@subsectionpages {3}{3}}
-\headcommand {\beamer@sectionpages {3}{3}}
-\headcommand {\beamer@documentpages {3}}
-\headcommand {\gdef \inserttotalframenumber {3}}
+\headcommand {\slideentry {1}{1}{3}{4/4}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {4}{4}}
+\headcommand {\slideentry {1}{1}{4}{5/5}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {5}{5}}
+\headcommand {\slideentry {1}{1}{5}{6/6}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {6}{6}}
+\headcommand {\slideentry {1}{1}{6}{7/7}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {7}{7}}
+\headcommand {\slideentry {1}{1}{7}{8/8}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {8}{8}}
+\headcommand {\slideentry {1}{1}{8}{9/9}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {9}{9}}
+\headcommand {\slideentry {1}{1}{9}{10/10}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {10}{10}}
+\headcommand {\slideentry {1}{1}{10}{11/11}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {11}{11}}
+\headcommand {\slideentry {1}{1}{11}{12/12}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {12}{12}}
+\headcommand {\beamer@subsubsectionentry {0}{1}{1}{3}{13}{Tipos de centrífugas}}
+\headcommand {\slideentry {1}{1}{12}{13/13}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {13}{13}}
+\headcommand {\slideentry {1}{1}{13}{14/14}{Centrifugación}{0}}
+\headcommand {\beamer@framepages {14}{14}}
+\headcommand {\beamer@sectionpages {2}{14}}
+\headcommand {\beamer@subsectionpages {2}{14}}
+\headcommand {\sectionentry {2}{Bibliografía}{15}{Bibliografía}{0}}
+\headcommand {\beamer@sectionpages {15}{14}}
+\headcommand {\beamer@subsectionpages {15}{14}}
+\headcommand {\sectionentry {3}{Referencias}{15}{Referencias}{0}}
+\headcommand {\slideentry {3}{0}{0}{15/15}{}{0}}
+\headcommand {\beamer@framepages {15}{15}}
+\headcommand {\beamer@partpages {1}{15}}
+\headcommand {\beamer@subsectionpages {15}{15}}
+\headcommand {\beamer@sectionpages {15}{15}}
+\headcommand {\beamer@documentpages {15}}
+\headcommand {\gdef \inserttotalframenumber {15}}

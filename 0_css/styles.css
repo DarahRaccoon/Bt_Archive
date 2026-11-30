@@ -1164,6 +1164,8 @@ a {
         padding: var(--spacing-section-mobile) 0;
     }
     
+    .section-nav-sticky {position: static;}
+
     .grid--2cols,
     .grid--3cols,
     .grid--4cols {

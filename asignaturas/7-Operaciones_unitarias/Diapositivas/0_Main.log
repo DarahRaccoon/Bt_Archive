@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  25 NOV 2026 12:27
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  30 NOV 2026 15:03
 **/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Diaposi
 tivas/0_Main.tex
 
@@ -196,8 +196,8 @@ x) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex)
 (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
 \c@pgfmathroundto@lastzeros=\count307
 )))
-(/usr/share/texmf-dist/tex/latex/base/size10.clo
-File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+(/usr/share/texmf-dist/tex/latex/extsizes/size9.clo
+File: size9.clo 1999/11/11 v1.4a NON-Standard LaTeX file (size option)
 luaotfload | db : Font names database loaded from /home/darah/.texlive/texmf-var
 /luatex-cache/generic/names/luaotfload-names.luc.gz)
 (/usr/share/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
@@ -989,6 +989,12 @@ positioning.code.tex
 File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 (/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
+intersections.code.tex
+(/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryintersections.code.t
+ex (/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex)
+\pgf@intersect@solutions=\count389
+))
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
 arrows.code.tex
 File: tikzlibraryarrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
@@ -1079,7 +1085,7 @@ decorations.code.tex
 \pgfdecoratedinputsegmentcompleteddistance=\dimen334
 \pgfdecoratedinputsegmentremainingdistance=\dimen335
 \pgf@decorate@distancetomove=\dimen336
-\pgf@decorate@repeatstate=\count389
+\pgf@decorate@repeatstate=\count390
 \pgfdecorationsegmentamplitude=\dimen337
 \pgfdecorationsegmentlength=\dimen338
 )
@@ -1119,14 +1125,13 @@ Package pgfplots info on input line 124: Initializing with LUA version Lua 5.3
 \t@pgfplots@tokb=\toks56
 \t@pgfplots@tokc=\toks57
 \pgfplots@tmpa=\dimen339
-\c@pgfplots@coordindex=\count390
-\c@pgfplots@scanlineindex=\count391
+\c@pgfplots@coordindex=\count391
+\c@pgfplots@scanlineindex=\count392
 
 (/usr/share/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric.code.tex))
 (/usr/share/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.code.tex)
 (/usr/share/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_l
 oader.code.tex
-(/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex)
 (/usr/share/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_p
 gfutil-common-lists.tex)
 (/usr/share/texmf-dist/tex/generic/pgf/libraries/luamath/pgflibraryluamath.code
@@ -1143,13 +1148,13 @@ ands instead of write18 (shell-escape)
 ext.code.tex)
 (/usr/share/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsarray.code.te
 x
-\c@pgfplotsarray@tmp=\count392
+\c@pgfplotsarray@tmp=\count393
 )
 (/usr/share/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsmatrix.code.t
 ex)
 (/usr/share/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstableshared.code.t
 ex
-\c@pgfplotstable@counta=\count393
+\c@pgfplotstable@counta=\count394
 \t@pgfplotstable@a=\toks58
 )
 (/usr/share/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsdeque.code.te
@@ -1157,7 +1162,7 @@ x) (/usr/share/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.code.tex
 (/usr/share/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.data.code.tex)) (/usr/share/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb.code.tex)
 (/usr/share/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplots.surfshading
 .code.tex
-\c@pgfplotslibrarysurf@no=\count394
+\c@pgfplotslibrarysurf@no=\count395
 
 (/usr/share/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots.surfshading.
 pgfsys-luatex.def)))
@@ -1179,7 +1184,7 @@ decorations.pathreplacing.code.tex
 ons.pathreplacing.code.tex))
 (/usr/share/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplots.contourlua
 .code.tex)
-\pgfplots@numplots=\count395
+\pgfplots@numplots=\count396
 \pgfplots@xmin@reg=\dimen340
 \pgfplots@xmax@reg=\dimen341
 \pgfplots@ymin@reg=\dimen342
@@ -1198,20 +1203,20 @@ Package: myunits
 
 (/usr/share/texmf-dist/tex/latex/siunitx/siunitx.sty
 Package: siunitx 2025-07-09 v3.4.14 A comprehensive (SI) units package
-\l__siunitx_number_uncert_offset_int=\count396
-\l__siunitx_number_exponent_fixed_int=\count397
-\l__siunitx_number_min_decimal_int=\count398
-\l__siunitx_number_min_integer_int=\count399
-\l__siunitx_number_round_precision_int=\count400
-\l__siunitx_number_lower_threshold_int=\count401
-\l__siunitx_number_upper_threshold_int=\count402
-\l__siunitx_number_group_first_int=\count403
-\l__siunitx_number_group_size_int=\count404
-\l__siunitx_number_group_minimum_int=\count405
+\l__siunitx_number_uncert_offset_int=\count397
+\l__siunitx_number_exponent_fixed_int=\count398
+\l__siunitx_number_min_decimal_int=\count399
+\l__siunitx_number_min_integer_int=\count400
+\l__siunitx_number_round_precision_int=\count401
+\l__siunitx_number_lower_threshold_int=\count402
+\l__siunitx_number_upper_threshold_int=\count403
+\l__siunitx_number_group_first_int=\count404
+\l__siunitx_number_group_size_int=\count405
+\l__siunitx_number_group_minimum_int=\count406
 \l__siunitx_angle_tmp_dim=\dimen346
 \l__siunitx_angle_marker_box=\box111
 \l__siunitx_angle_unit_box=\box112
-\l__siunitx_compound_count_int=\count406
+\l__siunitx_compound_count_int=\count407
 
 (/usr/share/texmf-dist/tex/latex/translations/translations.sty
 Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
@@ -1227,9 +1232,9 @@ Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
 \l__siunitx_table_after_box=\box118
 \l__siunitx_table_before_dim=\dimen349
 \l__siunitx_table_carry_dim=\dimen350
-\l__siunitx_unit_tmp_int=\count407
-\l__siunitx_unit_position_int=\count408
-\l__siunitx_unit_total_int=\count409
+\l__siunitx_unit_tmp_int=\count408
+\l__siunitx_unit_position_int=\count409
+\l__siunitx_unit_total_int=\count410
 )
 (/usr/share/texmf-dist/tex/latex/cancel/cancel.sty
 Package: cancel 2013/04/12 v2.2 Cancel math terms
@@ -1242,12 +1247,12 @@ Package: mychemfig
 (/usr/share/texmf-dist/tex/generic/simplekv/simplekv.tex
 Package: simplekv 2025/06/15 v0.32 Simple keyval package (CT)
 )
-\CF_cnt_atomgroup=\count410
-\CF_cnt_group=\count411
-\CF_cnt_atom=\count412
-\CF_cnt_cycle=\count413
-\CF_cnt_cyclebonds=\count414
-\CF_cnt_compound=\count415
+\CF_cnt_atomgroup=\count411
+\CF_cnt_group=\count412
+\CF_cnt_atom=\count413
+\CF_cnt_cycle=\count414
+\CF_cnt_cyclebonds=\count415
+\CF_cnt_compound=\count416
 \CF_dim=\dimen351
 \CF_turnangle=\dimen352
 \CF_arrowsize=\dimen353
@@ -1259,7 +1264,7 @@ Package: simplekv 2025/06/15 v0.32 Simple keyval package (CT)
 \CF_substtoks=\toks59
 \CF_harrow_boxup=\box123
 \CF_harrow_boxdown=\box124
-\CF_hreact_cnt=\count416
+\CF_hreact_cnt=\count417
 )
 Package: chemfig 2025/10/30 v1.71 Draw molecule with an easy syntax (CT)
 ))
@@ -1291,51 +1296,349 @@ language=dflt;+tlig;"
 LT;language=dflt;+tlig;"
 
 
+(/usr/share/texmf-dist/tex/latex/beamer/beamerfontthemeserif.sty)
+(/usr/share/texmf-dist/tex/latex/tools/multicol.sty
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count418
+\mult@box=\box125
+\multicol@leftmargin=\dimen355
+\c@unbalance=\count419
+\c@collectmore=\count420
+\doublecol@number=\count421
+\multicoltolerance=\count422
+\multicolpretolerance=\count423
+\full@width=\dimen356
+\page@free=\dimen357
+\premulticols=\dimen358
+\postmulticols=\dimen359
+\multicolsep=\skip83
+\multicolbaselineskip=\skip84
+\partial@page=\box126
+\last@line=\box127
+\mc@boxedresult=\box128
+\maxbalancingoverflow=\dimen360
+\mult@rightbox=\box129
+\mult@grightbox=\box130
+\mult@firstbox=\box131
+\mult@gfirstbox=\box132
+\@tempa=\box133
+\@tempa=\box134
+\@tempa=\box135
+\@tempa=\box136
+\@tempa=\box137
+\@tempa=\box138
+\@tempa=\box139
+\@tempa=\box140
+\@tempa=\box141
+\@tempa=\box142
+\@tempa=\box143
+\@tempa=\box144
+\@tempa=\box145
+\@tempa=\box146
+\@tempa=\box147
+\@tempa=\box148
+\@tempa=\box149
+\@tempa=\box150
+\@tempa=\box151
+\@tempa=\box152
+\@tempa=\box153
+\@tempa=\box154
+\@tempa=\box155
+\@tempa=\box156
+\@tempa=\box157
+\@tempa=\box158
+\@tempa=\box159
+\@tempa=\box160
+\@tempa=\box161
+\@tempa=\box162
+\@tempa=\box163
+\@tempa=\box164
+\@tempa=\box165
+\@tempa=\box166
+\@tempa=\box167
+\@tempa=\box168
+\c@minrows=\count424
+\c@columnbadness=\count425
+\c@finalcolumnbadness=\count426
+\last@try=\dimen361
+\multicolovershoot=\dimen362
+\multicolundershoot=\dimen363
+\mult@nat@firstbox=\box169
+\colbreak@box=\box170
+\mc@col@check@num=\count427
+\g__mc_curr_col_int=\count428
+)
 (/usr/share/texmf-dist/tex/latex/changepage/changepage.sty
 Package: changepage 2009/10/20 v1.0c check page and change page layout
-\c@cp@cntr=\count417
-\cp@tempcnt=\count418
+\c@cp@cntr=\count429
+\cp@tempcnt=\count430
 )
 (/usr/share/texmf-dist/tex/latex/colortbl/colortbl.sty
 Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
 \everycr=\toks60
-\minrowclearance=\skip83
-\rownum=\count419
+\minrowclearance=\skip85
+\rownum=\count431
 )
-(/usr/share/texmf-dist/tex/latex/natbib/natbib.sty
+(/usr/share/texmf-dist/tex/latex/glossaries-extra/glossaries-extra.sty
+Package: glossaries-extra 2025/11/03 v1.9 (NLCT)
+
+(/usr/share/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
+
+(/usr/share/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks61
+\XKV@tempa@toks=\toks62
+\XKV@tempb@toks=\toks63
+)
+\XKV@depth=\count432
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+(/usr/share/texmf-dist/tex/latex/glossaries/base/glossaries.sty
+Package: glossaries 2025/11/09 v4.9 (NLCT)
+
+(/usr/share/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(/usr/share/texmf-dist/tex/latex/mfirstuc/mfirstuc.sty
+Package: mfirstuc 2025/04/03 v2.09 (NLCT)
+\@glsmfirst=\toks64
+\@glsmrest=\toks65
+)
+(/usr/share/texmf-dist/tex/latex/xfor/xfor.sty
+Package: xfor 2009/02/05 v1.05 (NLCT)
+)
+(/usr/share/texmf-dist/tex/latex/tracklang/tracklang.sty
+Package: tracklang 2025/03/11 v1.6.6 (NLCT) Track Languages
+
+(/usr/share/texmf-dist/tex/generic/tracklang/tracklang.tex)
+Package tracklang Info: Tracking dialect `spanish' (language `spanish') on inpu
+t line 264.
+Package tracklang Info: Tracking dialect `spanish' (language `spanish') on inpu
+t line 264.
+)
+(/usr/share/texmf-dist/tex/latex/glossaries-spanish/glossaries-spanish.ldf
+File: glossaries-spanish.ldf 2014/11/23 v1.0
+
+(/usr/share/texmf-dist/tex/latex/glossaries-spanish/glossaries-spanish-noenc.ld
+f)) (/usr/share/texmf-dist/tex/latex/datatool/datatool-base.sty
+Package: datatool-base 2025/12/04 v3.4.3 (NLCT)
+\l__datatool_tmpa_int=\count433
+\l__datatool_tmpb_int=\count434
+\l__datatool_tmpc_int=\count435
+\l__datatool_tmpd_int=\count436
+\l__datatool_count_int=\count437
+\l__datatool_tmp_datatype_int=\count438
+\l__datatool_tmpa_dim=\dimen364
+\l__datatool_tmpb_dim=\dimen365
+
+(/usr/share/texmf-dist/tex/latex/datatool/datatool-lua.def
+File: datatool-lua.def 2025/12/04 v3.4.3 (NLCT)
+)
+\@dtl@toks=\toks66
+\@dtl@tmpcount=\count439
+\dtl@tmplength=\skip86
+\l__datatool_measure_box=\box171
+\dtl@sortresult=\count440
+
+(/usr/share/texmf-dist/tex/latex/datatool/datatool-utf8.ldf
+File: datatool-utf8.ldf 2025/12/04 v3.4.3 (NLCT)
+)
+\@dtl@datatype=\count441
+\c_datatool_unknown_int=\count442
+\l__datatool_year_int=\count443
+\l__datatool_month_int=\count444
+\l__datatool_day_int=\count445
+\l__datatool_hour_int=\count446
+\l__datatool_minute_int=\count447
+\l__datatool_second_int=\count448
+\l__datatool_tzhour_int=\count449
+\l__datatool_tzminute_int=\count450
+\l__datatool_julian_int=\count451
+\l__datatool_local_julian_int=\count452
+\l__datatool_prefix_int=\count453
+\l__datatool_suffix_int=\count454
+\@dtl@foreach@level=\count455
+
+
+Package tracklang Warning: No `datatool' support for dialect `spanish'  on inpu
+t line 9924.
+
+\dtl@codeA=\count456
+\dtl@codeB=\count457
+)
+\g__glossary_main_sortcount_int=\count458
+\g__glossary_acronym_sortcount_int=\count459
+\g__glossary_symbols_sortcount_int=\count460
+\gls@level=\count461
+\@gls@tmpb=\toks67
+\gls@tmplen=\skip87
+\l__glossaries_tmpa_dim=\dimen366
+\l__glossaries_tmpb_dim=\dimen367
+\glskeylisttok=\toks68
+\glslabeltok=\toks69
+\glsshorttok=\toks70
+\glslongtok=\toks71
+ (/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-hypernav.sty
+Package: glossary-hypernav 2025/11/09 v4.9 (NLCT)
+)
+(/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-list.sty
+Package: glossary-list 2025/11/09 v4.9 (NLCT)
+\glslistdottedwidth=\skip88
+)
+(/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-long.sty
+Package: glossary-long 2025/11/09 v4.9 (NLCT)
+
+(/usr/share/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip89
+\LTright=\skip90
+\LTpre=\skip91
+\LTpost=\skip92
+\LTchunksize=\count462
+\LTcapwidth=\dimen368
+\LT@head=\box172
+\LT@firsthead=\box173
+\LT@foot=\box174
+\LT@lastfoot=\box175
+\LT@gbox=\box176
+\LT@cols=\count463
+\LT@rows=\count464
+\c@LT@tables=\count465
+\c@LT@chunks=\count466
+\LT@p@ftn=\toks72
+)
+\glsdescwidth=\skip93
+\glspagelistwidth=\skip94
+)
+(/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-super.sty
+Package: glossary-super 2025/11/09 v4.9 (NLCT)
+
+(/usr/share/texmf-dist/tex/latex/supertabular/supertabular.sty
+Package: supertabular 2025/06/26 v4.2d the supertabular environment
+\c@tracingst=\count467
+\ST@wd=\dimen369
+\ST@rightskip=\skip95
+\ST@leftskip=\skip96
+\ST@parfillskip=\skip97
+\ST@pageleft=\dimen370
+\ST@headht=\dimen371
+\ST@tailht=\dimen372
+\ST@pagesofar=\dimen373
+\ST@pboxht=\dimen374
+\ST@rowht=\dimen375
+\ST@prevht=\dimen376
+\ST@toadd=\dimen377
+\ST@dimen=\dimen378
+\ST@pbox=\box177
+))
+(/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-tree.sty
+Package: glossary-tree 2025/11/09 v4.9 (NLCT)
+\l__glossaries_tree_max_known_level_int=\count468
+\l__glossaries_tree_offset_dim=\dimen379
+\l__glossaries_tree_namewidth_dim=\dimen380
+\l__glossaries_tree_symbolwidth_dim=\dimen381
+\l__glossaries_tree_prenamesym_width_dim=\dimen382
+\l__glossaries_tree_presubnamesym_width_dim=\dimen383
+\l__glossaries_tree_namewidth_padding_dim=\dimen384
+\l__glossaries_tree_symbolwidth_padding_dim=\dimen385
+\l__glossaries_tree_namesymbolwidth_dim=\dimen386
+\l__glossaries_tree_namesymbolwidth_padding_dim=\dimen387
+\l__glossaries_tree_level_int=\count469
+\glstreeindent=\skip98
+))
+\@glsxtr@leveloffset=\count470
+\glsxtrresourcecount=\count471
+\@glsxtrnewgls@inner=\count472
+\glsshortpltok=\toks73
+\glslongpltok=\toks74
+
+(/usr/share/texmf-dist/tex/latex/glossaries-extra/glossaries-extra-abbrstyles.d
+ef
+File: glossaries-extra-abbrstyles.def 2025/11/03 v1.9 (NLCT)
+)
+\mglselementindex=\count473
+
+(/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-longbooktabs.sty
+Package: glossary-longbooktabs 2025/11/09 v4.9 (NLCT)
+
+(/usr/share/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen388
+\lightrulewidth=\dimen389
+\cmidrulewidth=\dimen390
+\belowrulesep=\dimen391
+\belowbottomsep=\dimen392
+\aboverulesep=\dimen393
+\abovetopsep=\dimen394
+\cmidrulesep=\dimen395
+\cmidrulekern=\dimen396
+\defaultaddspace=\dimen397
+\@cmidla=\count474
+\@cmidlb=\count475
+\@aboverulesep=\dimen398
+\@belowrulesep=\dimen399
+\@thisruleclass=\count476
+\@lastruleclass=\count477
+\@thisrulewidth=\dimen400
+)
+(/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-longragged.sty
+Package: glossary-longragged 2025/11/09 v4.9 (NLCT)
+))
+(/usr/share/texmf-dist/tex/latex/glossaries-extra/glossaries-extra-stylemods.st
+y
+Package: glossaries-extra-stylemods 2025/11/03 v1.9 (NLCT)
+\glsxtrAltTreeIndent=\skip99
+\glsxtrtreetopindent=\skip100
+)) (/usr/share/texmf-dist/tex/latex/natbib/natbib.sty
 Package: natbib 2010/09/13 8.31b (PWD, AO)
-\bibhang=\skip84
-\bibsep=\skip85
+\bibhang=\skip101
+\bibsep=\skip102
 LaTeX Info: Redefining \cite on input line 694.
-\c@NAT@ctr=\count420
-)) (./0_Main.aux
-LaTeX Info: Redefining \. on input line 12.
-LaTeX Info: Redefining \% on input line 12.
+\c@NAT@ctr=\count478
+))
+(../../0-tex_resources/glosario_general.tex
+\glswrite=\write5
+\glo@main@file=\write6
+
+\openout6 = 0_Main.glo
+Package glossaries Info: Writing glossary file 0_Main.glo on input line 3.
+\glo@acronym@file=\write7
+
+\openout7 = 0_Main.acn
+Package glossaries Info: Writing glossary file 0_Main.acn on input line 3.
+\glo@symbols@file=\write8
+
+\openout8 = 0_Main.slo
+Package glossaries Info: Writing glossary file 0_Main.slo on input line 3.
+) (./0_Main.aux
+LaTeX Info: Redefining \. on input line 21.
+LaTeX Info: Redefining \% on input line 21.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 12.
+(babel)             Reported on input line 21.
 )
 \openout1 = 0_Main.aux
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 5.
-LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: luatex
@@ -1356,12 +1659,12 @@ LaTeX Font Info:    ... okay on input line 5.
 * \topmargin=-72.26999pt
 * \headheight=14.22636pt
 * \headsep=0.0pt
-* \topskip=10.0pt
+* \topskip=9.0pt
 * \footskip=14.22636pt
-* \marginparwidth=3.0pt
-* \marginparsep=11.0pt
+* \marginparwidth=4.0pt
+* \marginparsep=10.0pt
 * \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \skip\footins=8.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -1373,17 +1676,17 @@ LaTeX Font Info:    ... okay on input line 5.
 
 (/usr/share/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count421
-\scratchdimen=\dimen355
-\scratchbox=\box125
-\nofMPsegments=\count422
-\nofMParguments=\count423
-\everyMPshowfont=\toks61
-\MPscratchCnt=\count424
-\MPscratchDim=\dimen356
-\MPnumerator=\count425
-\makeMPintoPDFobject=\count426
-\everyMPtoPDFconversion=\toks62
+\scratchcounter=\count479
+\scratchdimen=\dimen401
+\scratchbox=\box178
+\nofMPsegments=\count480
+\nofMParguments=\count481
+\everyMPshowfont=\toks75
+\MPscratchCnt=\count482
+\MPscratchDim=\dimen402
+\MPnumerator=\count483
+\makeMPintoPDFobject=\count484
+\everyMPtoPDFconversion=\toks76
 ) (/usr/share/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 
@@ -1403,65 +1706,53 @@ G,.JBIG2,.JB2,.eps]
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 5.
+Package hyperref Info: Link coloring OFF on input line 6.
  (./0_Main.out)
 (./0_Main.out)
-\@outlinefile=\write5
+\@outlinefile=\write9
 
-\openout5 = 0_Main.out
-LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 5.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 5.
+\openout9 = 0_Main.out
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmr/m/n on input line 5.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 5.
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 6.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/ArgentumSans(0)/b/n on input line 5
-.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/ArgentumSans(0)/b/n on input line 5
-.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 5.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 6.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/ArgentumSans(0)/m/n on input line 5
+(Font)                  OT1/cmss/m/n --> TU/ArgentumSans(0)/m/n on input line 6
 .
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 (Font)                  OT1/cmss/bx/n --> TU/ArgentumSans(0)/m/n on input line 
-5.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 5.
+6.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/ArgentumSans(0)/m/it on input line 
-5.
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/ArgentumSans(0)/m/it on input line
- 5.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 5.
+(Font)                  OT1/cmr/bx/it --> TU/lmr/m/it on input line 6.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 5.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 5.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 6.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  TU/ArgentumSans(0)/m/n --> TU/ArgentumSans(0)/b/n on in
-put line 5.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 6.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  TU/ArgentumSans(0)/m/it --> TU/ArgentumSans(0)/b/it on 
-input line 5.
+(Font)                  TU/lmr/m/it --> TU/lmr/b/it on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/b/n --> TU/lmr/b/n on input line 5.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  TU/ArgentumSans(0)/b/n --> TU/ArgentumSans(0)/b/n on in
-put line 5.
+(Font)                  TU/lmr/b/n --> TU/lmr/b/n on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 (Font)                  TU/ArgentumSans(0)/m/n --> TU/ArgentumSans(0)/b/n on in
-put line 5.
+put line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  TU/ArgentumSans(0)/m/it --> TU/ArgentumSans(0)/b/it on 
-input line 5.
+(Font)                  TU/lmr/m/it --> TU/lmr/b/it on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  TU/lmtt/m/n --> TU/lmtt/b/n on input line 5.
+(Font)                  TU/lmtt/m/n --> TU/lmtt/b/n on input line 6.
 
 (/usr/share/texmf-dist/tex/latex/translator/translator-basic-dictionary-English
 .dict
@@ -1487,15 +1778,15 @@ Dictionary: translator-numbers-dictionary, Language: English
 sh.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 )
-LaTeX Info: Redefining \. on input line 5.
-LaTeX Info: Redefining \% on input line 5.
-LaTeX Info: Redefining \microtypecontext on input line 5.
-Package microtype Info: Applying patch `item' on input line 5.
-Package microtype Info: Applying patch `toc' on input line 5.
-Package microtype Info: Applying patch `eqnum' on input line 5.
-Package microtype Info: Applying patch `footnote' on input line 5.
-Package microtype Info: Applying patch `verbatim' on input line 5.
-LaTeX Info: Redefining \microtypesetup on input line 5.
+LaTeX Info: Redefining \. on input line 6.
+LaTeX Info: Redefining \% on input line 6.
+LaTeX Info: Redefining \microtypecontext on input line 6.
+Package microtype Info: Applying patch `item' on input line 6.
+Package microtype Info: Applying patch `toc' on input line 6.
+Package microtype Info: Applying patch `eqnum' on input line 6.
+Package microtype Info: Applying patch `footnote' on input line 6.
+Package microtype Info: Applying patch `verbatim' on input line 6.
+LaTeX Info: Redefining \microtypesetup on input line 6.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1517,63 +1808,61 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup8
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 5.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 5.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 5.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 5.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 5.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 5.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 5.
-LaTeX Font Info:    Redeclaring math accent \check on input line 5.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 5.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 5.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 5.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 5.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 5.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 6.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 6.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 6.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 6.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 6.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 6.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 6.
+LaTeX Font Info:    Redeclaring math accent \check on input line 6.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 6.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 6.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 6.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 6.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 6.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 5.
+(Font)              `operators' in the math version `normal' on input line 6.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmr/m/n on input line 5.
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 6.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 5.
+(Font)              `operators' in the math version `bold' on input line 6.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmss/b/n --> TU/lmr/m/n on input line 5.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 6.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 5.
-LaTeX Font Info:    Redeclaring math alphabet \mathrm on input line 5.
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 6.
+LaTeX Font Info:    Redeclaring math alphabet \mathrm on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  TU/ArgentumSans(0)/m/it --> TU/lmr/m/it on input line 5
-.
+(Font)                  TU/lmr/m/it --> TU/lmr/m/it on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  TU/ArgentumSans(0)/b/n --> TU/lmr/b/n on input line 5.
+(Font)                  TU/lmr/b/n --> TU/lmr/b/n on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
 (Font)                  TU/ArgentumSans(0)/m/n --> TU/ArgentumSans(0)/m/n on in
-put line 5.
+put line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  TU/lmtt/m/n --> TU/lmtt/m/n on input line 5.
+(Font)                  TU/lmtt/m/n --> TU/lmtt/m/n on input line 6.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 5.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  TU/ArgentumSans(0)/b/it --> TU/lmr/b/it on input line 5
-.
+(Font)                  TU/lmr/b/it --> TU/lmr/b/it on input line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 (Font)                  TU/ArgentumSans(0)/b/n --> TU/ArgentumSans(0)/b/n on in
-put line 5.
+put line 6.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  TU/lmtt/b/n --> TU/lmtt/b/n on input line 5.
+(Font)                  TU/lmtt/b/n --> TU/lmtt/b/n on input line 6.
 
-Package chemgreek Info: Activating mapping `fontspec' on line 5.
+Package chemgreek Info: Activating mapping `fontspec' on line 6.
 
 
 Package pgfplots notification 'compat/show suggested version=true': document ha
@@ -1586,29 +1875,30 @@ File: translations-basic-dictionary-spanish.trsl (spanish translation file `tra
 nslations-basic-dictionary')
 )
 Package translations Info: loading dictionary `translations-basic-dictionary' f
-or `spanish'. on input line 5.
+or `spanish'. on input line 6.
  (./0_Main.nav)
-<../portada.jpg, id=33, 4166.56625pt x 5890.005pt>
+<../portada.jpg, id=29, 4166.56625pt x 5890.005pt>
 File: ../portada.jpg Graphic file (type jpg)
 <use ../portada.jpg>
-Package luatex.def Info: ../portada.jpg  used on input line 5.
+Package luatex.def Info: ../portada.jpg  used on input line 6.
 (luatex.def)             Requested size: 455.24408pt x 643.49873pt.
-<../../0-tex_resources/logo_upsin.png, id=34, 1927.4409pt x 903.6159pt>
+<../../0-tex_resources/logo_upsin.png, id=30, 1927.4409pt x 903.6159pt>
 File: ../../0-tex_resources/logo_upsin.png Graphic file (type png)
 <use ../../0-tex_resources/logo_upsin.png>
 Package luatex.def Info: ../../0-tex_resources/logo_upsin.png  used on input li
-ne 5.
+ne 6.
 (luatex.def)             Requested size: 71.13188pt x 33.3395pt.
  [1
 
+
+\openout5 = 0_Main.ist
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}<../portada.jpg><../../0-tex_
-resources/logo_upsin.png>]
+resources/logo_upsin.png>] (./03.tex
 (/usr/share/texmf-dist/tex/latex/microtype/mt-LatinModernRoman.cfg
 File: mt-LatinModernRoman.cfg 2026/02/26 v1.2 microtype config. file: Latin Mod
 ern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 23.
-
+LaTeX Font Info:    Trying to load font information for U+msa on input line 9.
 
 (/usr/share/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -1616,8 +1906,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (/usr/share/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 23.
-
+LaTeX Font Info:    Trying to load font information for U+msb on input line 9.
 
 (/usr/share/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
@@ -1630,51 +1919,115 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman
 (RS)
 ) [2
 
-] (./0_Main.bbl)
-[3
+] [3
+
+] [4
+
+] [5
 
 ]
-\tf@nav=\write6
+(../images/fig:fuerzas_de_aceleracion_en_campo_centrifugo.tex) [6
 
-\openout6 = 0_Main.nav
-\tf@toc=\write7
+] [7
 
-\openout7 = 0_Main.toc
-\tf@snm=\write8
+] [8
 
-\openout8 = 0_Main.snm
- (./0_Main.aux
-LaTeX Info: Redefining \. on input line 12.
-LaTeX Info: Redefining \% on input line 12.
+]
+[9
+
+] [10
+
+] [11
+
+] [12
+
+] (../images/fig:centrífuga_tubular.tex) [13
+
+]
+(../images/fig:centrifuga_de_discos.tex) [14
+
+]) (./0_Main.bbl) [15
+
+]
+\tf@nav=\write10
+
+\openout10 = 0_Main.nav
+\tf@toc=\write11
+
+\openout11 = 0_Main.toc
+\tf@snm=\write12
+
+\openout12 = 0_Main.snm
+
+
+Package glossaries Warning: No \printglossary or \printglossaries found. 
+(Remove \makeglossaries if you don't want any glossaries.) 
+This document will not have a glossary.
+
+(./0_Main.aux
+LaTeX Info: Redefining \. on input line 21.
+LaTeX Info: Redefining \% on input line 21.
 )
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `0_Main.out' has not changed.
-(rerunfilecheck)             Checksum: 332C8728FDD22C8B3CC63A2C720525BD;605.
+(rerunfilecheck)             Checksum: 0DC5F046C1A7C700CAB5030F406E7C5D;458.
 )
 
 Here is how much of LuaTeX's memory you used:
- 50817 strings out of 476076
- 125240,1977958 words of node,token memory allocated
- 3813 words of node memory still in use:
-   28 hlist, 7 vlist, 4 rule, 36 disc, 3 local_par, 64 glue, 16 kern, 21 penalty
-, 2 margin_kern, 216 glyph, 134 attribute, 67 glue_spec, 68 attribute_list, 8 wr
+ 64499 strings out of 476076
+ 125240,2373549 words of node,token memory allocated
+ 4064 words of node memory still in use:
+   29 hlist, 7 vlist, 4 rule, 36 disc, 4 local_par, 67 glue, 16 kern, 22 penalty
+, 3 margin_kern, 219 glyph, 178 attribute, 78 glue_spec, 90 attribute_list, 8 wr
 ite, 1 pdf_start_link, 1 pdf_end_link, 2 pdf_dest, 1 pdf_action, 18 pdf_colorsta
 ck nodes
-   avail lists: 1:3,2:658,3:338,4:207,5:108,6:24,7:1112,8:2,9:326,10:15,11:123,1
-2:1
- 71845 multiletter control sequences out of 65536+600000
- 58 fonts using 5442071 bytes
- 142i,14n,129p,1093b,1067s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/fonts/TTF/ArgentumSans-LightItalic.ttf></usr/share/fonts/TTF/Argentu
-mSans-Light.ttf></usr/share/fonts/TTF/ArgentumSans-SemiBold.ttf></usr/share/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on 0_Main.pdf (3 pages, 2098236 bytes).
+   avail lists: 1:3,2:4606,3:1675,4:326,5:294,6:60,7:4097,8:86,9:921,10:20,11:41
+2,12:1
+ 85286 multiletter control sequences out of 65536+600000
+ 74 fonts using 6667431 bytes
+ 142i,14n,129p,2618b,1427s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-PDF statistics: 95 PDF objects out of 1000 (max. 8388607)
- 66 compressed objects within 1 object stream
- 14 named destinations out of 1000 (max. 1048576)
- 56 words of extra memory for PDF output out of 10000 (max. 100000000)
+warning  (pdf backend): unreferenced destination with name 'glo:vg'
+
+warning  (pdf backend): unreferenced destination with name 'glo:vinf'
+
+warning  (pdf backend): unreferenced destination with name 'glo:mu'
+
+warning  (pdf backend): unreferenced destination with name 'glo:Fa'
+
+warning  (pdf backend): unreferenced destination with name 'glo:Ff'
+
+warning  (pdf backend): unreferenced destination with name 'glo:Fac'
+
+warning  (pdf backend): unreferenced destination with name 'glo:dp'
+
+warning  (pdf backend): unreferenced destination with name 'glo:omega'
+
+warning  (pdf backend): unreferenced destination with name 'glo:ac'
+
+warning  (pdf backend): unreferenced destination with name 'glo:g'
+
+warning  (pdf backend): unreferenced destination with name 'glo:deltarho'
+
+warning  (pdf backend): unreferenced destination with name 'glo:rhol'
+
+warning  (pdf backend): unreferenced destination with name 'glo:rhop'
+</usr/share/texmf-dist/fonts/opentype/public/lm/lmroman9-italic.otf></usr/share/
+texmf-dist/fonts/opentype/public/lm/lmroman7-italic.otf></usr/share/fonts/TTF/Ar
+gentumSans-Light.ttf></usr/share/fonts/TTF/ArgentumSans-SemiBold.ttf></usr/share
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texmf-dist/fonts/type1/public/
+amsfonts/cm/cmmi9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6
+.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmsy9.pfb>
+Output written on 0_Main.pdf (15 pages, 2170615 bytes).
+
+PDF statistics: 376 PDF objects out of 1000 (max. 8388607)
+ 268 compressed objects within 3 object streams
+ 61 named destinations out of 1000 (max. 1048576)
+ 108 words of extra memory for PDF output out of 10000 (max. 100000000)
 

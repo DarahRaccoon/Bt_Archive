@@ -1,12 +1,3 @@
-\ifx\ISMAIN\undefined
-    \documentclass{AsignaturaResumen}
-    \SetTitulo{Operaciones unitarias}
-    \input{../../0-tex_resources/glosario_general}
-    \begin{document}
-\fi
-
-
-\footnotetext{Se planea agregar la explicación su obtención en un futuro}
 
 La centrifugación es una operación unitaria utilizada para separar los sólidos presentes en un líquido. La forma en que una centrifugación logra esto es, esencialmente, mediante una sedimentación. Ahora bien, cuando pensamos en una sedimentación usualmente visualizamos el \hypertarget{ejemplo_sedimentacion}{ejemplo} de un líquido en reposo y partículas desplazándose hacia el fondo de este por efecto de la gravedad. Aunque este ejemplo sí constituye una forma de sedimentación, es solo un caso de cómo puede ocurrir tal proceso. Si vemos más a fondo sus fundamentos podremos ver cómo se aplica la sedimentación en la operación de centrifugación.
 
@@ -321,7 +312,7 @@ Para obtener $t_{s}$ partimos de la velocidad de sedimentación en un campo cent
     \ln(\gls{R0}) - \ln(\gls{R1}) = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot{\gls{omega}}^{2}}{18\gls{mu}} \cdot t_{s}
 \end{gather*}
 
-Al despejar $t_{s}$ se tiene que:\footnotemark
+Al despejar $t_{s}$ se tiene que:\footnote{Se planea agregar la explicación su obtención en un futuro}
 
 \begin{equation}\label{eq:tiempo_de_sedimentacion_centrifuga_tubular}
     t_{s} = \frac{18\gls{mu}\cdot\ln\left(\frac{\gls{R0}}{\gls{R1}}\right)}{\gls{deltarho}\cdot{\gls{omega}}^{2}\cdot {\gls{dp}}^{2}}
@@ -467,7 +458,7 @@ En el caso de $t_{s}$ se vuelve a utilizar la usada para una centrífuga tubular
 Donde $n$ es el número de discos, $\gls{theta}$ el ángulo de inclinación de los discos, y $\gls{R0}$ y $\gls{R1}$ los radios externo e interno de la pila de discos, respectivamente.
 
 \resumebox{ejercicio}{Cosecha de Microalgas}[ej:cosecha_de_microalgas]{
-    Contexto industrial: Trabajas como Ingeniero Junior en NovAlgae, una empresa biotecnológica ubicada en Mazatlán, Sinaloa, que cultiva la microalga Nannochloropsis oculata para producir biodiesel y pigmentos antioxidantes. El biorreactor solar fotobióptico produce miles de litros de cultivo acuoso diluido. \\
+    Trabajas como Ingeniero Junior en NovAlgae, una empresa biotecnológica ubicada en Mazatlán, Sinaloa, que cultiva la microalga Nannochloropsis oculata para producir biodiesel y pigmentos antioxidantes. El biorreactor solar fotobióptico produce miles de litros de cultivo acuoso diluido. \\
     Para cosechar la biomasa se ha rentado una centrífuga de discos continuos. Sin embargo, operador de planta nota que el agua de salida sale verde opaca, lo que significa que gran parte de las microalgas se están perdiendo en el drenaje. Te piden calcular el Factor Sigma del paquete de discos y redefinir el caudal de operación para recuperar el 100\% de las algas a una eficiencia real del 55\%. \\
     Datos del bioproceso:
     \begin{itemize}
@@ -497,7 +488,7 @@ Donde $n$ es el número de discos, $\gls{theta}$ el ángulo de inclinación de l
 }
 
 \resumebox{ejercicio}{Clarificación de cerveza artesanal sin filtración}[ej:clarificacion_de_cerveza]{
-    Contexto industrial: En Cervecería del Pacifico Biotechs, están lanzando una nueva cerveza estilo Hazy IPA. Para eliminar las levaduras en suspensión sin usar tierra de diatomeas (la cual destruye los ésteres aromáticos del lúpulo), se instalará una centrifuga de discos de clarificación continua en la linea principal de envasado a un caudal rigido de \qty{3600}{\L\per\hour} (\qty{1d-3}{\m\cubed\per\s}). \\
+    En Cervecería del Pacifico Biotechs, están lanzando una nueva cerveza estilo Hazy IPA. Para eliminar las levaduras en suspensión sin usar tierra de diatomeas (la cual destruye los ésteres aromáticos del lúpulo), se instalará una centrifuga de discos de clarificación continua en la linea principal de envasado a un caudal rigido de \qty{3600}{\L\per\hour} (\qty{1d-3}{\m\cubed\per\s}). \\
     El proveedor de maquinaria te entrega un tazón estandarizado que gira a $\gls{N_rpm}$ = \qty{5500}{\rpm} con discos de dimensiones $r_{2}$ = \qty{0.2}{\m}, $r_{1}$ = \qty{0.09}{\m}, e inclinación $\gls{theta}$ = 50°. Asumiendo una eficiencia real de separación del 50\% ($\gls{ef_hid}$ = 0.5), debes determinar cuántos discos ($\gls{Nd}$) debe tener el paquete internamente para entregar una cerveza completamente brillante. \\
     Datos del bioproceso:
     \begin{itemize}
