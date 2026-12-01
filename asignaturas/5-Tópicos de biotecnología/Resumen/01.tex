@@ -1,0 +1,92 @@
+Los análisis clínicos constituyen una herramienta fundamental en el diagnóstico, pronóstico y seguimiento de diversas patologías. A través del estudio de muestras biológicas —como sangre, orina, heces o exudados—, el laboratorio clínico permite evaluar el estado fisiológico de un paciente mediante la medición de parámetros celulares, bioquímicos, microbiológicos e inmunológicos.
+
+Para que los resultados emitidos sean clínicamente útiles y confiables, todo el proceso analítico debe regirse bajo estrictos estándares de calidad y bioseguridad, abarcando desde la preparación del paciente hasta la emisión e interpretación del informe final.
+
+\section{Fases del proceso analítico}
+
+El flujo de trabajo en un laboratorio de diagnóstico clínico se divide en tres etapas secuenciales. La mayor proporción de los errores en el laboratorio ocurre fuera de la fase de medición instrumental, concentrándose principalmente en la etapa previa al análisis \Nota{Se estima que alrededor del 60\% al 70\% de los errores en el laboratorio clínico ocurren en la fase preanalítica.}.
+
+\begin{enumerate}
+    \item \textbf{Fase preanalítica:} Comprende todos los procedimientos previos al análisis de la muestra. Incluye la solicitud médica, la preparación del paciente (ayuno, suspensión de fármacos o reposo), la identificación inequívoca, la toma de muestra, su conservación y el transporte hacia el área de procesamiento.
+    \item \textbf{Fase analítica:} Consiste en el procesamiento técnico y la medición de los analitos de interés mediante métodos manuales o automatizados. En esta etapa se aplican controles de calidad internos y externos para garantizar la exactitud y precisión de los equipos y reactivos.
+    \item \textbf{Fase postanalítica:} Abarca la validación técnica y clínica de los resultados obtenidos, su comparación con los intervalos de referencia biológicos, la emisión del reporte final y el resguardo o disposición final de las muestras biológicas conforme a la normativa de residuos peligrosos (RPBI).
+\end{enumerate}
+
+\section{Toma, conservación y envío de muestras}
+
+La integridad de una muestra biológica determina la validez del resultado analítico. Una toma defectuosa o condiciones inadecuadas de transporte pueden alterar la concentración real de los analitos (por ejemplo, hemólisis por agitación brusca o degradación de glucosa por glucólisis celular).
+
+\subsection{Muestras sanguíneas y código de colores}
+
+La sangre es la matriz biológica más utilizada en el diagnóstico clínico. Dependiendo del estudio requerido, se puede trabajar con sangre total (con anticoagulante), plasma (fracción líquida de sangre anticoagulada) o suero (fracción líquida obtenida tras la coagulación y centrifugación). Para evitar la contaminación cruzada de aditivos durante la venopunción múltiple, se sigue un orden estricto de llenado de tubos al vacío (Tabla \ref{tab:tubos_vacutainer}).
+
+\begin{table}\centering
+    {\tabstyle
+    \caption{Orden de llenado y características de los tubos al vacío más empleados en flebotomía.}
+    \label{tab:tubos_vacutainer}
+    \begin{tabular}{M{0.2\linewidth}m{0.2\linewidth}m{0.2\linewidth}m{0.2\linewidth}}\hline
+        \theader{Color de tapón} & \theader{Aditivo} & \theader{Muestra obtenida} & \theader{Aplicaciones principales} \\ \hline
+        
+        Azul celeste & Citrato de sodio & Plasma citratado & Pruebas de coagulación (TP, TTPa, fibrinógeno). \\
+        Rojo / Amarillo & Sin anticoagulante / Activador de coágulo y gel & Suero & Química sanguínea, perfiles hormonales, serología. \\
+        Verde & Heparina de litio o sodio & Plasma heparinizado & Química clínica de urgencia, gasometrías. \\
+        Lila / Morado & EDTA ($\ce{K2}$ o $\ce{K3}$) & Sangre total / Plasma & Biometría hemática, hemoglobina glucosilada ($\ce{HbA1c}$). \\
+        Gris & Fluoruro de sodio y oxalato de potasio & Plasma & Determinación de glucosa y lactato (inhibe glucólisis). \\
+        
+        \hline
+    \end{tabular}}
+\end{table}
+
+\resumebox{definicion}{Hemólisis}[def:hemolisis]{
+Ruptura de la membrana de los eritrocitos con la consecuente liberación de hemoglobina y componentes intracelulares (como potasio, lactato deshidrogenasa y aspartato aminotransferasa) hacia el suero o plasma, lo que genera interferencias ópticas y químicas en las mediciones.
+}
+
+\subsection{Criterios de rechazo y transporte}
+
+Antes de ingresar una muestra a la fase analítica, el personal de laboratorio debe verificar que cumpla con los criterios de aceptación. Son motivos frecuentes de rechazo:
+\begin{itemize}
+    \item Etiquetado ausente, ilegible o discordante con la solicitud de estudio.
+    \item Volumen insuficiente para la relación sangre-anticoagulante (crítico en tubos con citrato de sodio, donde la proporción debe ser estrictamente 9:1).
+    \item Presencia de coágulos en muestras destinadas a estudios con sangre total (como la biometría hemática).
+    \item Hemólisis severa, lipemia marcada o ictericia que interfieran con los métodos espectrofotométricos.
+    \item Tiempo de transporte excedido o ruptura de la cadena de frío.
+\end{itemize}
+
+Para el envío de muestras entre unidades médicas o laboratorios de referencia se emplea el \textbf{sistema de triple embalaje} (recipiente primario hermético, embalaje secundario con material absorbente y embalaje exterior rígido), manteniendo generalmente temperaturas de refrigeración entre $\qty{2}{\celsius}$ y $\qty{8}{\celsius}$ para analitos lábiles, o congelación a $\qty{-20}{\celsius}$ para determinaciones especiales.
+
+\section{Instrumentación y equipos de laboratorio}
+
+El laboratorio de diagnóstico moderno combina equipos básicos de preparación de muestras con analizadores automatizados de alto rendimiento:
+
+\begin{itemize}
+    \item \textbf{Centrífugas clínicas:} Separan las fases líquidas (suero o plasma) de los elementos formes mediante campos centrífugos controlados, operando habitualmente entre $\qty{3000}{\rpm}$ y $\qty{4000}{\rpm}$ durante $\qty{10}{\min}$ a $\qty{15}{\min}$.
+    \item \textbf{Espectrofotómetros y analizadores bioquímicos:} Miden la absorbancia de luz a longitudes de onda específicas (ley de Lambert-Beer) para cuantificar metabolitos y actividades enzimáticas tras reacciones colorimétricas.
+    \item \textbf{Contadores hematológicos automatizados:} Emplean principios de impedancia eléctrica (principio Coulter) y citometría de flujo óptica para contar y clasificar eritrocitos, leucocitos y plaquetas.
+    \item \textbf{Microscopios ópticos:} Indispensables para la revisión de frotis sanguíneos, análisis del sedimento urinario y detección de parásitos en muestras coproparasitoscópicas.
+    \item \textbf{Baños termostatizados e incubadoras:} Mantienen temperaturas constantes (generalmente $\qty{37}{\celsius}$) necesarias para reacciones enzimáticas, pruebas de coagulación y cultivos microbiológicos.
+\end{itemize}
+
+\section{Control de calidad analítico}
+
+El aseguramiento de la calidad en el laboratorio clínico tiene como objetivo minimizar los errores aleatorios y sistemáticos para garantizar resultados reproducibles y veraces.
+
+\resumebox{definicion}{Exactitud vs. Precisión}[def:exactitud_precision]{
+La \textbf{exactitud} (o veracidad) es el grado de concordancia entre el valor obtenido y el valor verdadero o de referencia del analito. La \textbf{precisión} es el grado de concordancia entre mediciones repetidas de una misma muestra bajo condiciones establecidas, evaluada estadísticamente mediante la desviación estándar ($s$) y el coeficiente de variación ($CV$).
+}
+
+\subsection{Control de calidad interno y reglas de Westgard}
+
+El control de calidad interno (CCI) consiste en procesar diariamente materiales de control con concentraciones conocidas (niveles normal y patológico) junto con las muestras de los pacientes. Los valores obtenidos se grafican en cartas de \textbf{Levey-Jennings}, donde se establecen límites de control basados en la media ($\bar{x}$) y múltiplos de la desviación estándar ($\pm 1s, \pm 2s, \pm 3s$).
+
+Para interpretar estas gráficas y decidir si una corrida analítica se acepta o se rechaza, se aplican las \textbf{reglas múltiples de Westgard}:
+\begin{itemize}
+    \item $\mathbf{1_{2s}}$: Regla de advertencia; un control excede $\bar{x} \pm 2s$. Activa la inspección de las demás reglas.
+    \item $\mathbf{1_{3s}}$: Regla de rechazo; un control excede $\bar{x} \pm 3s$ (detecta error aleatorio).
+    \item $\mathbf{2_{2s}}$: Regla de rechazo; dos controles consecutivos exceden $\bar{x} + 2s$ o $\bar{x} - 2s$ (detecta error sistemático).
+    \item $\mathbf{R_{4s}}$: Regla de rechazo; la diferencia entre dos controles en una misma corrida supera $4s$ (detecta error aleatorio).
+    \item $\mathbf{10_{\bar{x}}}$: Regla de rechazo; diez mediciones consecutivas caen del mismo lado de la media (detecta sesgo sistemático).
+\end{itemize}
+
+\resumebox{dato}{Normatividad mexicana en el laboratorio clínico}[dato:nom_clinicos]{
+En México, la organización y funcionamiento de los laboratorios clínicos están regulados por la \textbf{NOM-007-SSA3-2011}, mientras que el manejo, separación, envasado y disposición final de las muestras biológicas y punzocortantes se rige bajo la \textbf{NOM-087-ECOL-SSA1-2002} (clasificación de RPBI).
+}

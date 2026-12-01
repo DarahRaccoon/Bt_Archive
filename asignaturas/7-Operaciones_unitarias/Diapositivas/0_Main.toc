@@ -3,5 +3,7 @@
 \beamer@subsectionintoc {1}{1}{Centrifugación}{2}{0}{1}
 \beamer@subsubsectionintoc {1}{1}{1}{Definición}{2}{0}{1}
 \beamer@subsubsectionintoc {1}{1}{2}{Fundamento físico}{3}{0}{1}
-\beamer@subsubsectionintoc {1}{1}{3}{Tipos de centrífugas}{13}{0}{1}
-\beamer@sectionintoc {2}{Bibliografía}{15}{0}{2}
+\beamer@subsubsectionintoc {1}{1}{3}{Diseño de operaciones de centrífugación}{10}{0}{1}
+\beamer@subsubsectionintoc {1}{1}{4}{Tipos de centrífugas}{12}{0}{1}
+\beamer@subsubsectionintoc {1}{1}{5}{Ecuaciones de diseño de centrífugas}{14}{0}{1}
+\beamer@sectionintoc {2}{Bibliografía}{22}{0}{2}

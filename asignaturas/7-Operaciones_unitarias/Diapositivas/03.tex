@@ -13,163 +13,302 @@
 
 
 \begin{frame}{Teoría de la sedimentación}
-    Una sedimentación cuenta con dos aspectos físicos principales como fundamento: 
+    La sedimentación es la base de la centrifugación, y cuenta con dos aspectos físicos como fundamento: 
     \begin{itemize}
         \item La diferencia de densidades entre un líquido y la partícula 
         \item La presencia de una fuerza de aceleración
     \end{itemize}
-    La aceleración para ambos es la misma, por lo que la \emph{fuerza impulsora} es la diferencia entre la densidad de la partícula ($\gls{rhop}$) y la del fluido ($\gls{rhol}$).
-    \begin{equation}\label{eq:diferencia_de_densidades}
+    Líquido y partícula están sujetos a la misma aceleración, por lo que la \emph{fuerza impulsora} es la diferencia de densidades entre la partícula ($\gls{rhop}$) y el fluido ($\gls{rhol}$).
+    \begin{equation*}
         \gls{deltarho} = \gls{rhop} - \gls{rhol}
-    \end{equation}
+    \end{equation*}
+    La sedimentación común se basa en la aceleración del campo de aceleración de la gravedad. En la centrifugación se realiza un movimiento giratorio para generar un campo centrífugo de aceleración.
 \end{frame}
 
-\begin{frame}{Fuerzas de aceleración}
-    Hay dos aceleraciones que actúan sobre las partículas en un líquido en centrifugación y favorecen la sedimentación de las partículas de interés. 
-    \\
-    Estas se llaman también \emph{campos de aceleración}.
-    \begin{itemize}
-        \item Gravitacional
-        \item Centrífugo
-    \end{itemize}
-\end{frame}
 
-\begin{frame}{Campo gravitacional}
-    En el caso del campo gravitacional es simplemente la aceleración de la gravedad generada por la Tierra y que tira de los objetos hacia el suelo. 
-    \\
-    Su valor es el de la constante $\gls{g}$.
-    \\
-    \begin{equation}\label{eq:aceleracion_gravitacional}
-        a_{g} = \gls{g} = \qty{9.81}{\m\per\s\squared}
-    \end{equation}
-\end{frame}
-
-\begin{frame}{Campo centrífugo}\begin{columns}[T]
-    \begin{column}{0.65\linewidth}
-        Se origina del movimiento giratorio que realiza la centrífuga, y está compuesta a su vez de dos fuerzas: 
-        \begin{itemize}
-            \item Centrípeta: Se puede interpretar como aquella fuerza que ``tira'' de la partícula hacia el centro del eje de rotación
-            \item Centrífuga: Si bien no es una fuerza en el sentido estricto de la palabra, se comporta como tal, y resulta de la inercia (la tendencia de las partículas a mantener su movimiento en línea recta)
-        \end{itemize}
-    \end{column} 
-    \begin{column}{0.35\linewidth}
-        \begin{figure}[H]\centering
-            \resizebox{0.9\linewidth}{!}{\input{../images/fig:fuerzas_de_aceleracion_en_campo_centrifugo}}
-        \end{figure}
-    \end{column}
-\end{columns}
-\end{frame}
-
-\begin{frame}{Campo centrífugo}
-    La aceleración generada por el campo centrífugo ($\gls{ac}$) se deriva de dos aspectos:
-    \begin{itemize}
-        \item La velocidad con que gira la centrífuga, o sea, su velocidad angular ($\gls{omega}$)
-        \item La distancia de la partícula respecto al eje de rotación ($r$)
-    \end{itemize}
-    Con esto en mente podemos definir la velocidad de aceleración en un campo centrífugo ($\gls{ac}$) de la siguiente manera:
-    \begin{equation}\label{eq:aceleracion_centrifuga}
-        \gls{ac} = {\gls{omega}}^{2} \cdot r
-    \end{equation}
-\end{frame}
-
-\begin{frame}{Fuerza de aceleración general}
-    Cualquier partícula con masa, al ser acelerada, cuenta con una fuerza, y esta puede ser calculada con la Segunda Ley de Newton.
-    \begin{equation}\label{eq:segunda_ley_de_newton}
-        F = m \cdot a
-    \end{equation}
-    En una centrifugación la aceleración es ejercida por alguno de los campos mencionados (gravitacional o centrífugo), mientras que la masa la podemos calcular con el volumen de la partícula ($\pi \cdot {\gls{dp}}^{3}$) y su densidad ($\gls{rhop}$).\footnote[frame]{El 6 proviene de análisis geométricos de una esfera}
-    \begin{equation}\label{eq:fuerza_de_aceleracion}
-        \gls{Fac} = \frac{(\pi\cdot {\gls{dp}}^{3}\cdot\gls{rhop})\cdot(a)}{6}
-    \end{equation}
-\end{frame}
-
-\begin{frame}{Fuerzas de oposición}
-    En una centrifugación podemos encontrar también fuerzas que se oponen a la aceleración de las partículas.\citep{tejedamansirBioseparaciones2011} 
-    \\
-    En este caso podemos identificar dos:
-    \begin{itemize}
-        \item La fuerza de flotación ($\gls{Ff}$)
-        \item La fuerza de arrastre ($\gls{Fa}$)
-    \end{itemize}
-\end{frame}
-
-\begin{frame}{Fuerza de flotación}
-    Es la fuerza generada por el líquido que es desplazado por la partícula cuando esta se mueve por el líquido. Esencialmente es idéntica a la fuerza de aceleración, pero tomando en cuenta la masa del líquido desplazado por la partícula. 
-    \\
-    Dado que el volumen de líquido desplazado es igual al volumen de la partícula, solo es necesario cambiar la densidad de la partícula por la densidad del líquido.
-    \\
-    \begin{equation}\label{eq:fuerza_de_flotacion}
-        \gls{Ff} = \frac{\pi\cdot {\gls{dp}}^{3}\cdot\gls{rhol}\cdot(a)}{6}
-    \end{equation}
-\end{frame}
-
-\begin{frame}{Fuerza de arrastre}
-    Es aquella fuerza que opone el líquido al movimiento de la partícula a través de este.
-    \\
-    Esta fuerza se compone de 3 elementos:
-    \begin{itemize}
-        \item La viscosidad del líquido en que se encuentra la partícula ($\gls{mu}$)
-        \item La velocidad a la que la partícula fluye en el líquido ($\gls{vinf}$)
-        \item Las características geométricas de la partícula ($3\pi\cdot\gls{dp}$)\footnote[frame]{Valores geométricos generales para una partícula esférica}
-    \end{itemize}
-    Estas se combinan de la siguiente manera
-    \begin{equation}\label{eq:fuerza_de_arrastre}
-        \gls{Fa} = 3\pi\cdot \gls{dp}\cdot\gls{mu}\cdot \gls{vinf}
-    \end{equation}
-\end{frame}
 
 \begin{frame}{Ley de Stokes}
-    Ley de Stokes: ``Cuando se aplica una fuerza a una partícula en un medio continuo esta se acelera hasta que alcanza una velocidad a la cual la resistencia a su movimiento iguala a la fuerza aplicada''\citep{tejedamansirBioseparaciones2011}
-    \begin{gather}
-        \gls{Fac} = \gls{Ff} + \gls{Fa} \quad\longrightarrow\quad \frac{\pi \cdot {\gls{dp}}^{3}\cdot\gls{rhop}\cdot(a)}{6} = \frac{\pi\cdot {\gls{dp}}^{3} \cdot\gls{rhol}\cdot(a)}{6} + (3\pi\cdot \gls{dp}\cdot\gls{mu}\cdot \gls{vinf})
-        \\
-        \gls{vinf} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot(a)}{18\gls{mu}}
-    \end{gather}
     \begin{columns}
-        \begin{column}{0.5\linewidth}
-            Para un campo gravitacional:
-            \begin{equation}\label{eq:velocidad_de_sedimentacion_en_campo_gravitacional}
-                \gls{vg} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot(\gls{g})}{18\gls{mu}}
-            \end{equation}
+        \begin{column}{0.475\linewidth}
+            ``Cuando se aplica una fuerza a una partícula en un medio continuo esta se acelera hasta que alcanza una velocidad a la cual la resistencia a su movimiento iguala a la fuerza aplicada''\citep{tejedamansirBioseparaciones2011}
+            \begin{equation*}
+                \gls{Fac} = \gls{Ff} + \gls{Fa}
+            \end{equation*}
         \end{column}
-        \begin{column}{0.5\linewidth}
-            Para un campo centrífugo:
-            \begin{equation}\label{eq:velocidad_de_sedimentacion_en_campo_centrifugo}
-                v_{\omega} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot({\gls{omega}}^{2}\cdot r)}{18\gls{mu}}
-            \end{equation}
+        \begin{column}{0.475\linewidth}
+            \missingfigure{Diagrama de esfera de Tejeda}
         \end{column}
     \end{columns}
 \end{frame}
 
 
 
+\begin{frame}{Fuerzas de aceleración (\gls{Fac})}
+    Hay dos aceleraciones que actúan sobre las partículas en un líquido en centrifugación y favorecen la sedimentación de las partículas de interés. Estas se llaman también \emph{campos de aceleración}.
+    
+    \vfill
+    \begin{columns}[T]
+        \begin{column}{0.375\textwidth}
+            \emph{Campo gravitacional}: Es la aceleración de la gravedad generada por la Tierra y que tira de los objetos hacia el suelo. Su valor es el de la constante $\gls{g}$.
+            \begin{equation*}\label{eq:aceleracion_gravitacional}
+                a_{g} = \gls{g} = \qty{9.81}{\m\per\s\squared}
+            \end{equation*}
+        \end{column}
+        \begin{column}{0.575\textwidth}
+            \emph{Campo centrífugo}: Se origina del movimiento giratorio que realiza la centrífuga y se deriva de dos aspectos:
+            \begin{itemize}
+                \item La velocidad con que gira la centrífuga (velocidad angular, $\gls{omega}$)
+                \item La distancia de la partícula respecto al eje ($r$)
+            \end{itemize}
+            La velocidad de aceleración del campo centrífugo ($\gls{ac}$) es:
+            \begin{equation*}
+                \gls{ac} = {\gls{omega}}^{2} \cdot r
+            \end{equation*}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+
+\begin{frame}{Fuerzas de aceleración (\gls{Fac}): Fuerzas del campo centrífugo}
+    \begin{columns}[c]
+        \begin{column}{0.65\linewidth}
+            El campo de aceleración centrífugo está compuesto de dos fuerzas: 
+            \begin{itemize}
+                \item Centrípeta: Se puede interpretar como aquella fuerza que ``tira'' de la partícula hacia el centro del eje de rotación
+                \item Centrífuga: Si bien no es una fuerza en el sentido estricto de la palabra, se comporta como tal, y resulta de la inercia (la tendencia de las partículas a mantener su movimiento en línea recta)
+            \end{itemize}
+        \end{column} 
+        \begin{column}{0.35\linewidth}
+            \begin{figure}[H]\centering
+                \resizebox{0.9\linewidth}{!}{\input{../images/fig:fuerzas_de_aceleracion_en_campo_centrifugo}}
+            \end{figure}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+
+
+\begin{frame}{Fuerza de aceleración general (\gls{Fac})}
+    Cualquier partícula con masa, al ser acelerada, cuenta con una fuerza, y esta puede ser calculada con la Segunda Ley de Newton.
+    \begin{equation*}\label{eq:segunda_ley_de_newton}
+        F = m \cdot a
+    \end{equation*}
+    En una centrifugación la aceleración es ejercida por alguno de los campos mencionados (gravitacional o centrífugo), mientras que la masa la podemos calcular con el volumen de la partícula ($\pi \cdot {\gls{dp}}^{3}$) y su densidad ($\gls{rhop}$).\footnote[frame]{El 6 proviene de análisis geométricos de una esfera}
+    \begin{equation*}\label{eq:fuerza_de_aceleracion}
+        \gls{Fac} = \frac{(\pi\cdot {\gls{dp}}^{3}\cdot\gls{rhop})\cdot(a)}{6}
+    \end{equation*}
+    \begin{columns}
+        \begin{column}{0.45\linewidth}
+            Para un campo gravitacional:
+            \begin{equation*}\label{eq:velocidad_de_sedimentacion_en_campo_gravitacional}
+                \gls{vg} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot(\gls{g})}{18\gls{mu}}
+            \end{equation*}
+        \end{column}
+        \begin{column}{0.45\linewidth}
+            Para un campo centrífugo:
+            \begin{equation*}\label{eq:velocidad_de_sedimentacion_en_campo_centrifugo}
+                v_{\omega} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot({\gls{omega}}^{2}\cdot r)}{18\gls{mu}}
+            \end{equation*}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+
+
+\begin{frame}{Fuerzas de oposición (\gls{Ff} y \gls{Fa})}
+    En una centrifugación podemos encontrar también fuerzas que se oponen a la aceleración de las partículas. Podemos identificar dos:\citep{tejedamansirBioseparaciones2011}
+    
+    \vfill
+    \begin{columns}[T]
+        \begin{column}{0.475\linewidth}
+            \emph{Fuerza de flotación (\gls{Ff})}: Fuerza generada por el líquido desplazado por la partícula en suspensión. 
+            
+            Es igual a \gls{Fac}, pero contempla la masa del líquido (\gls{rhol}), no de la partícula.
+            \begin{equation*}
+                \gls{Ff} = \frac{\pi\cdot {\gls{dp}}^{3}\cdot\gls{rhol}\cdot(a)}{6}
+            \end{equation*}
+        \end{column}
+        \begin{column}{0.475\linewidth}
+            \emph{Fuerza de arrastre (\gls{Fa})}: Fuerza que opone el líquido al movimiento de la partícula a través de este. Se compone de 3 elementos:
+            \begin{itemize}
+                \item La viscosidad del líquido en que se encuentra la partícula ($\gls{mu}$)
+                \item La velocidad a la que la partícula fluye en el líquido ($\gls{vinf}$)
+                \item Las características geométricas de la partícula ($3\pi\cdot\gls{dp}$)\footnote[frame]{Valores geométricos generales para una partícula esférica}.
+            \end{itemize}
+            \begin{equation*}\label{eq:fuerza_de_arrastre}
+                \gls{Fa} = 3\pi\cdot \gls{dp}\cdot\gls{mu}\cdot \gls{vinf}
+            \end{equation*}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+
+
+\begin{frame}{Velocidad de sedimentación (\gls{vinf})}
+    Reemplazando las fuerzas antes vistas (\gls{Fac}, \gls{Ff} y \gls{Fa}) en la ecuación de la Ley de Stokes, y con un sencillo despeje, podemos obtener la ecuación que describe la velocidad con que una partícula sedimenta bajo un campo de aceleración dado ($a$).
+    \begin{gather*}
+        \gls{Fac} = \gls{Ff} + \gls{Fa}
+        \\
+        \frac{\pi \cdot {\gls{dp}}^{3}\cdot\gls{rhop}\cdot(a)}{6} = \frac{\pi\cdot {\gls{dp}}^{3} \cdot\gls{rhol}\cdot(a)}{6} + (3\pi\cdot \gls{dp}\cdot\gls{mu}\cdot \gls{vinf})
+        \\
+        \gls{vinf} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot(a)}{18\gls{mu}}
+    \end{gather*}
+\end{frame}
+
+
+    \subsubsection{Diseño de operaciones de centrífugación}
+
+
+\begin{frame}{Principio central: Condición de retención}
+    ``Para producir un líquido libre de sólidos, el tiempo de permanencia ($t_{p}$) de las partículas en el equipo impuesto por el flujo volumétrico debe ser igual o mayor al tiempo de sedimentación de la partícula ($t_{s}$)''.\citep{tejedamansirBioseparaciones2011}
+    
+    \begin{equation*}
+        t_{s} \geq t_{p}  \quad\longrightarrow\quad \text{Centrifugación efectiva}
+    \end{equation*}
+\end{frame}
+
+
+
+\begin{frame}{Tiempos de sedimentación y permanencia}
+    Hasta ahora no tenemos ecuaciones de donde despejar $t_{s}$ o $t_{p}$. La forma en que podemos resolver esto es analizando en su lugar las velocidades relacionadas a cada tiempo.
+
+    Para $t_{s}$ ya tenemos una ecuación que describe la velocidad con que una partícula sedimenta ($\gls{vinf}$).
+
+    Para $t_{p}$ debemos analizar la velocidad con que las partículas viajan a través de la centrífuga ($v_{z}$)\footnote[frame]{Vel. con que la partícula recorre una distancia $z$ en la centrífuga}. Esta ecuación debe formularse para la geometría de cada tipo de centrífuga.
+
+    Los dos términos de velocidad ($v_{\omega}$ y $v_{z}$) se pueden expresar como una derivada, compuesta por cambio en la distancia ($\dif{z}$) a lo largo del tiempo ($\dif{t}$). Si resolvemos esta derivada podemos obtener $t_{s}$ y $t_{p}$.
+    \begin{gather*}
+        \gls{vinf} = \diff{x}{t} \quad\longrightarrow\quad \gls{vinf} \cdot \int{\dif{t}} = \int{\dif{x}} \quad\longrightarrow\quad t_{s} = \frac{x}{\gls{vinf}}
+        \\
+        v_{z} = \diff{z}{t} \quad\longrightarrow\quad v_{z} \cdot \int{\dif{t}} = \int{\dif{z}} \quad\longrightarrow\quad t_{p} = \frac{z}{v_{z}}
+    \end{gather*}
+\end{frame}
+
+
     \subsubsection{Tipos de centrífugas}
 
 
-\begin{frame}{Centrífuga tubular}\begin{columns}[T]
-    \begin{column}{0.7\linewidth}
-        Consisten en un tubo vertical central que genera un campo centrífugo al girar a altas velocidades.
-        \\
-        El líquido es ingresado por la parte inferior y conforme fluye los sólidos se van sedimentando en las paredes del tubo por el campo centrífugo generado, mientras que el líquido ya clarificado sale por la parte superior.
-        \\
-        Los sólidos sedimentados (``torta'') crecen con el tiempo y genera reducción en la eficiencia, por lo que es necesario retirar periódicamente la torta de manera manual, por lo que el funcionamiento de estos equipos es exclusivamente por lotes.
-        \\
-        Este tipo de centrífuga es una de las más eficientes y sencillas. 
-    \end{column}
-    \begin{column}{0.3\linewidth}
-        \begin{figure}[H]\centering\resizebox{\linewidth}{!}{\input{../images/fig:centrífuga_tubular}}\end{figure}
-    \end{column}
-\end{columns}\end{frame}
+\begin{frame}{Centrífuga tubular}
+    \begin{columns}
+        \begin{column}{0.65\linewidth}
+            Consisten en un tubo vertical central que genera un campo centrífugo al girar a altas velocidades.
+            
+            El líquido ingresa por la parte inferior y, conforme fluye, los sólidos se van sedimentando en las paredes del tubo por el campo centrífugo generado, mientras que el líquido ya clarificado sale por la parte superior.
+            
+            Los sólidos sedimentados (``torta'') crecen con el tiempo y genera reducción en la eficiencia, por lo que es necesario retirar periódicamente la torta de manera manual, por lo que el funcionamiento de estos equipos es exclusivamente por lotes.
+            
+            Este tipo de centrífuga es una de las más eficientes y sencillas. 
+        \end{column}
+        \begin{column}{0.3\linewidth}
+            \begin{figure}[H]\centering\resizebox{\linewidth}{!}{\input{../images/fig:centrífuga_tubular}}\end{figure}
+        \end{column}
+    \end{columns}
+\end{frame}
 
-\begin{frame}{Centrífuga de discos}\begin{columns}[T]
-    \begin{column}{0.7\linewidth}
-        Constan de una serie de discos con forma de cono que se apilan sobre un eje vertical central, el cual al girar genera el campo centrífugo que sedimenta los sólidos presentes en el líquido centrifugado. 
-        \\
-        El líquido se alimenta continuamente hacia el fondo del tazón y fluye de nuevo hacia arriba entre las separaciones de los discos hacia la salida en la parte superior del equipo. Los sólidos son atrapados entre los discos y se deslizan hacia las paredes de la centrífuga debido a su ángulo.
-        \\
-        Los sólidos acumulados deben retirarse periódicamente, tanto de manera manual como con sistemas automatizados de descarga periódica o continua.
-    \end{column}
-    \begin{column}{0.3\linewidth}
-        \begin{figure}[H]\centering\resizebox{\linewidth}{!}{\input{../images/fig:centrifuga_de_discos}}\end{figure}
-    \end{column}
-\end{columns}\end{frame}
+\begin{frame}{Centrífuga de discos}
+    \begin{columns}
+        \begin{column}{0.65\linewidth}
+            Constan de una serie de discos con forma de cono que se apilan sobre un eje vertical central, el cual al girar genera el campo centrífugo que sedimenta los sólidos presentes en el líquido centrifugado. 
+            
+            El líquido se alimenta continuamente hacia el fondo del tazón y fluye de nuevo hacia arriba entre las separaciones de los discos hacia la salida en la parte superior del equipo. Los sólidos son atrapados entre los discos y se deslizan hacia las paredes de la centrífuga debido a su ángulo.
+            
+            Los sólidos acumulados deben retirarse periódicamente, tanto de manera manual como con sistemas automatizados de descarga periódica o continua.
+        \end{column}
+        \begin{column}{0.3\linewidth}
+            \begin{figure}[H]\centering\resizebox{\linewidth}{!}{\input{../images/fig:centrifuga_de_discos}}\end{figure}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+
+    \subsubsection{Ecuaciones de diseño de centrífugas}
+
+
+\begin{frame}[allowframebreaks]{Ecuación para centrífugas tubulares}
+    Obtenemos las ecuaciones de $t_{s}$ y $t_{p}$ partiendo de las velocidades asociadas a cada uno ($\gls{vinf}$ y $v_{z}$) 
+    
+    Para obtener $t_{s}$ partimos de la velocidad de sedimentación en un campo centrífugo ($\gls{vinf}$, \autoref{eq:velocidad_de_sedimentacion_en_campo_centrifugo}). Esta velocidad también se puede expresar como una derivada de la distancia radial recorrida por la partícula ($r$)\footnote{``Radial'' se refiere a que la partícula viaja paralela al radio de la centrífuga, o sea, del centro hacia las paredes} respecto al tiempo ($\diff{r}{t}$). Esta derivada puede resolverse mediante integración. 
+
+    \begin{gather*}
+        \diff{r}{t} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot({\gls{omega}}^{2}\cdot r)}{18\gls{mu}}
+        \\\\
+        \int\limits_{\gls{R1}}^{\gls{R0}}{\frac{1}{r} \ \dif{r}} = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot{\gls{omega}}^{2}}{18\gls{mu}} \cdot \int\limits_{t_{0}}^{t_{s}}{\dif{t}}
+        \\\\
+        \ln(\gls{R0}) - \ln(\gls{R1}) = \frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot{\gls{omega}}^{2}}{18\gls{mu}} \cdot t_{s}
+    \end{gather*}
+
+    Al despejar $t_{s}$ se tiene que:\footnote{Se planea agregar la explicación su obtención en un futuro}
+
+    \begin{equation*}\label{eq:tiempo_de_sedimentacion_centrifuga_tubular}
+        t_{s} = \frac{18\gls{mu}\cdot\ln\left(\frac{\gls{R0}}{\gls{R1}}\right)}{\gls{deltarho}\cdot{\gls{omega}}^{2}\cdot {\gls{dp}}^{2}}
+    \end{equation*}
+
+
+    Por otro lado, para una centrífuga tubular el tiempo de permanencia ($t_{p}$) consiste en el tiempo que la partícula tarda en recorrer el largo de la centrífuga ($L$, \autoref{fig:centrífuga_tubular}). Esta velocidad puede ser calculada si conocemos el caudal de alimentación ($\gls{Q}$) y el área por la cual pasa el fluido ($A$). 
+
+    \begin{equation*}
+        v_{z} = \frac{\gls{Q}}{A}
+    \end{equation*}
+
+    Si bien para el área se parte de la fórmula clásica de un círculo ($\pi \cdot r^{2}$) es necesario en este caso hacer un ajuste, para eliminar el espacio ocupado por los sólidos acumulados. Tal ajuste consiste simplemente en calcular la diferencia entre el radio la interfase líquida ($\gls{R0}$) y lo que ocupa la torta ($\gls{R1}$).
+
+    \begin{equation*}
+        A = \pi \cdot ({\gls{R0}}^{2} - {\gls{R1}}^{2})
+    \end{equation*}
+
+    Aplicando este ajuste tenemos:  
+
+    \begin{equation*}\label{eq:velocidad_de_permanencia_centrifuga_tubular}
+        v_{z} = \frac{\gls{Q}}{\pi\cdot({\gls{R0}}^{2} - {\gls{R1}}^{2})}
+    \end{equation*}
+
+    Esta velocidad se puede expresar también como la derivada de la longitud recorrida por la partícula ($L$) respecto al tiempo ($\diff{L}{t}$). Tomando en cuenta todo lo anterior, esta derivada se resuelve de la siguiente manera:
+
+    \begin{gather*}
+        \diff{L}{t} = \frac{\gls{Q}}{\pi\cdot({\gls{R0}}^{2} - {\gls{R1}}^{2})}
+        \\\\
+        \int\limits_{0}^{L}{\dif{L}} = \frac{\gls{Q}}{\pi\cdot({\gls{R0}}^{2} - {\gls{R1}}^{2})} \cdot \int\limits_{t_0}^{t_{p}}{\dif{t}}
+        \\\\
+        L = \frac{\gls{Q}}{\pi \cdot ({\gls{R0}}^{2} - {\gls{R1}}^{2})} \cdot t_{p}
+    \end{gather*}
+
+    Por último, ya podemos despejar $t_{p}$:
+
+    \begin{equation*}\label{eq:tiempo_de_permanencia_centrifuga_tubular}
+        t_{p} = \frac{\pi \cdot ({\gls{R0}}^{2} - {\gls{R1}}^{2}) \cdot L}{\gls{Q}}
+    \end{equation*}
+
+    Dado que ya tenemos las ecuaciones de los tiempos de sedimentación y de residencia, podemos igualarlas para cumplir con la condición de retención (\autoref{eq:condicion_de_retencion}) y encontrar así la ecuación de diseño de una centrífuga tubular.
+
+    \begin{gather*}
+        t_{s} = t_{p}
+        \\\\
+        \frac{18\gls{mu}\cdot\ln(\frac{\gls{R0}}{\gls{R1}})}{\gls{deltarho}\cdot{\gls{omega}}^{2}\cdot {\gls{dp}}^{2}} = \frac{\pi \cdot ({\gls{R0}}^{2} - {\gls{R1}}^{2}) \cdot L}{\gls{Q}}
+    \end{gather*}
+
+    Si bien esta es ya la ecuación de diseño de una centrífuga tubular, recordemos que la forma convencional de representarlas con $\gls{Q}$ despejada (\autoref{sec:condicion_de_retencion}), lo cual nos dejaría con lo siguiente:
+
+    \begin{equation*}
+        \gls{Q} = \frac{{\gls{dp}}^{2} \cdot \gls{deltarho} \cdot \pi \cdot {\gls{omega}}^{2} \cdot L \cdot ({\gls{R0}}^{2} - {\gls{R1}}^{2})}{18\gls{mu} \cdot \ln\left(\frac{\gls{R0}}{\gls{R1}}\right)}
+    \end{equation*}
+
+
+    \footnote[frame]{Añadimos $\gls{g}$ en $\gls{vg}$ y $\gls{Sigma}$ para poder dividir en la forma convencional de la fórmula.}
+
+    \begin{equation*}
+        \gls{Q}=\left(\frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot\textcolor{red}{\gls{g}}}{18\gls{mu}}\right)\cdot\left[\left(\frac{\pi\cdot{\gls{omega}}^{2}\cdot L}{\textcolor{red}{\gls{g}}}\right)\cdot\left(\frac{{\gls{R0}}^{2} - {\gls{R1}}^{2}}{\ln\left(\frac{\gls{R0}}{\gls{R1}}\right)}\right)\right]
+    \end{equation*}
+\end{frame}
+
+
+\begin{frame}{Ecuación para centrífugas de discos}
+    La ecuación de diseño de una centrífuga de discos se formula siguiendo la misma lógica que en la centrífuga tubular: satisfacer la condición de retención igualando el tiempo de sedimentación ($t_{s}$) con el tiempo de permanencia ($t_{p}$) (\autoref{eq:condicion_de_retencion}).
+
+    En el caso de $t_{s}$ se vuelve a utilizar la usada para una centrífuga tubular (\autoref{eq:tiempo_de_sedimentacion_centrifuga_tubular}). En el caso de  $t_{p}$ su ecuación la tomamos de \citeauthor{tejedamansirBioseparaciones2011}.\footnotemark Tras igualarla con $t_{s}$ y despejar $\gls{Q}$ obtenemos la ecuación de diseño para las centrífugas de discos:
+
+    \begin{equation}\label{eq:diseño_de_centrifugas_de_discos}
+        \gls{Q}=\left(\frac{{\gls{dp}}^{2}\cdot\gls{deltarho}\cdot \gls{g}}{18\gls{mu}}\right)\cdot\left[\left(\frac{2\pi\cdot{\gls{omega}}^{2}\cdot n}{3\gls{g}}\right)\cdot\left(\frac{{\gls{R0}}^{3}-{\gls{R1}}^{3}}{\tan(\gls{theta})}\right)\right]
+    \end{equation}
+
+    Donde $n$ es el número de discos, $\gls{theta}$ el ángulo de inclinación de los discos, y $\gls{R0}$ y $\gls{R1}$ los radios externo e interno de la pila de discos, respectivamente.
+\end{frame}
