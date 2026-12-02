@@ -42,11 +42,19 @@
 \contentsline {section}{\numberline {2}Efecto de solutos}{37}{section.5.2}%
 \contentsline {section}{\numberline {3}Diseño de intercambiadores de calor}{37}{section.5.3}%
 \contentsline {section}{\numberline {4}Economía de la evaporación}{37}{section.5.4}%
-\contentsline {chapter}{Respuestas de ejercicios}{41}{tcbfloat.caption.21}%
-\contentsline {section}{\numberline {1}Centrifugación}{42}{section.Alph0.1}%
-\contentsline {section}{\numberline {2}Filtración}{46}{section.Alph0.2}%
-\contentsline {section}{\numberline {3}Esterilización}{46}{section.Alph0.3}%
-\contentsline {section}{\numberline {4}Evaporación}{47}{section.Alph0.4}%
-\contentsline {chapter}{Bibliografía}{51}{appendix*.22}%
-\contentsline {chapter}{Acrónimos}{52}{section*.23}%
-\contentsline {chapter}{Simbología}{53}{section*.25}%
+\contentsline {part}{III\hspace {1em}Operaciones unitarias de transferencia de masa}{41}{part.3}%
+\contentsline {chapter}{\numberline {6}Operación de transporte de masa: Adsorción}{42}{chapter.6}%
+\contentsline {section}{\numberline {1}Ecuaciones de diseño de operaciones adsorciones}{43}{section.6.1}%
+\contentsline {subsection}{\numberline {1.1}Isotermas}{43}{subsection.6.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.1}Isoterma de Freundlich}{43}{subsubsection.6.1.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.2}Isoterma de Langmuir}{43}{subsubsection.6.1.1.2}%
+\contentsline {section}{\numberline {2}Estudios de adsorción}{44}{section.6.2}%
+\vspace {20pt}\hrule \vspace {10pt}
+\contentsline {chapter}{Respuestas de ejercicios}{46}{tcbfloat.caption.25}%
+\contentsline {section}{\numberline {1}Centrifugación}{47}{section.Alph0.1}%
+\contentsline {section}{\numberline {2}Filtración}{51}{section.Alph0.2}%
+\contentsline {section}{\numberline {3}Esterilización}{51}{section.Alph0.3}%
+\contentsline {section}{\numberline {4}Evaporación}{52}{section.Alph0.4}%
+\contentsline {chapter}{Bibliografía}{56}{appendix*.26}%
+\contentsline {chapter}{Acrónimos}{57}{section*.27}%
+\contentsline {chapter}{Simbología}{58}{section*.29}%

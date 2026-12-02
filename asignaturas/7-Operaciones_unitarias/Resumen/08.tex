@@ -7,16 +7,15 @@ En los bioprocesos, la adsorción se utiliza principalmente durante las etapas d
 
 La adsorción es un fenómeno que llega a un estado de equilibrio. Esto significa que llega un momento en el que la velocidad a la que las moléculas se adhieren a la superficie del sólido es igual a la velocidad a la que se desprenden de ella, proceso conocido como desorción. Por lo tanto, no significa que todo el soluto se adsorba, sino que se alcanza un equilibrio entre la adsorción y la desorción. También puede llegar un momento en el que la superficie del sólido se sature y ya no tenga suficientes espacios disponibles para retener más moléculas.
 
+
+
+\section{Ecuaciones de diseño de operaciones adsorciones}
+
+\subsection{Isotermas}
+
 Para estudiar matemáticamente la adsorción se utilizan las isotermas, que son modelos que relacionan los datos de equilibrio de adsorción a una temperatura constante. Entre las más utilizadas se encuentran las isotermas de Freundlich y Langmuir.
 
-\section{Isotermas}
-
-\begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{../images/fig:comparativa_de_isotermas}}
-    \rule{\linewidth}{0.5pt}
-    \caption{Comparativa entre las isotermas de Freundlich y Langmuir}
-    \label{fig:comparativa_de_isotermas}
-\end{figure}
+\subsubsection{Isoterma de Freundlich}
 
 La isoterma de Freundlich es un modelo potencial que considera que la superficie del sólido es heterogénea, es decir, que presenta diferentes sitios de adsorción. Además, supone que la adsorción puede continuar en varias capas y no establece un límite máximo de saturación. Su expresión matemática es:
 
@@ -26,6 +25,8 @@ La isoterma de Freundlich es un modelo potencial que considera que la superficie
 
 Donde $q$ representa la cantidad de soluto adsorbido, $k$ es la concentración del soluto en equilibrio, $K$ es una constante relacionada con la capacidad de adsorción y $n$ es un parámetro del modelo.
 
+\subsubsection{Isoterma de Langmuir}
+
 Por otro lado, la isoterma de Langmuir considera que la superficie del sólido es homogénea, es decir, que todos los sitios de adsorción son iguales. Este modelo supone que la adsorción ocurre en una sola capa de moléculas (monocapa), por lo que existe una capacidad máxima de adsorción. Cuando todos los sitios disponibles se ocupan, el sólido alcanza la saturación y ya no puede adsorber más soluto. Su expresión matemática es:
 
 \begin{equation}\label{eq:isoterma_de_langmuir}
@@ -34,7 +35,16 @@ Por otro lado, la isoterma de Langmuir considera que la superficie del sólido e
 
 Donde representa la capacidad máxima de adsorción, es la concentración del soluto en equilibrio y es una constante del modelo.
 
+\bigskip
+
 La diferencia principal entre ambas isotermas es que Langmuir considera una adsorción en monocapa y establece un límite de saturación, mientras que Freundlich considera una superficie heterogénea y permite representar una adsorción en multicapa sin establecer una saturación máxima. Como se observa en la \autoref{fig:comparativa_de_isotermas}, la curva de Langmuir llega a una meseta cuando el sólido se satura, mientras que la de Freundlich continúa aumentando.
+
+\begin{figure}\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:comparativa_de_isotermas}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Comparativa entre las isotermas de Freundlich y Langmuir}
+    \label{fig:comparativa_de_isotermas}
+\end{figure}
 
 
 
@@ -55,3 +65,19 @@ Después, se repite el experimento utilizando diferentes concentraciones inicial
 Un ejemplo de este experimento es utilizar carbón activado como adsorbente y azul de metileno como soluto. La concentración del colorante puede medirse mediante un espectrofotómetro, lo que permite conocer cuánto soluto permanece en la solución después de la adsorción.
 
 \resumebox{dato}{}{\qty{1}{\g} de carbón activado puede presentar aproximadamente \qty{500}{\m\squared} de superficie.}
+
+\resumebox{ejercicio}{}[ej:1]{
+    La lisozima se purifica mediante adsorción de intercambio catiónico en modo discontinuo a partir de 1000 litros de solución de proteína de clara de huevo (concentración total de proteína = \qty{10}{\g\per\liter}). La lisozima constituye el 5\% de las proteínas de la clara de huevo en peso.\\
+    Se llevaron a cabo experimentos preliminares de unión de lisozima a escala de laboratorio utilizando dos adsorbentes de intercambio catiónico y las concentraciones libres y unidas determinadas se muestran a continuación:
+    \begin{table}[H]\centering{\tabstyle[nc]
+        \begin{tabular}{ccc}\hline
+            \theader{Concentración de lisosima (\unit{\g\per\liter})} & \theader{Adsorbente 1 (\unit{\g\per\liter})} & \theader{Adsorbente 2 (\unit{\g\per\liter})} \\ \hline
+                0.2 & 15 & 10 \\
+                0.4 & 18 & 15 \\
+                0.6 & 20 & 20 \\
+                0.8 & 22 & 25 \\
+                1.0 & 23 & 28 \\
+            \hline\end{tabular}}
+    \end{table}
+    Comente sobre la naturaleza de las isotermas de adsorción. ¿Qué adsorbente será mejor para la separación mencionada anteriormente?
+}
