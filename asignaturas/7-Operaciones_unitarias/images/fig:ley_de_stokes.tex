@@ -1,0 +1,17 @@
+\begin{tikzpicture}[
+    lp/.style={thick},
+    texto/.style={font=\sffamily}
+]
+
+\draw (0,-1) -- (1.85,-1);
+\draw (0, 1) -- (1.85, 1);
+
+\draw[lp, arrows={-Stealth}] (0, 1) -- (0, 2) node[pos=0.95, right, texto] {$F_{f}$};
+\draw[lp, arrows={-Stealth}] (0, 1) -- (0, 4) node[pos=0.95, right, texto] {$F_{a}$};
+\draw[lp, arrows={-Stealth}] (0,-1) -- (0,-2) node[pos=0.90, right, texto] {$F_{ac}$};
+
+\draw[lp, arrows={Stealth-Stealth}] (1.5,-1) -- (1.5,1) node[midway, right, texto] {$d_{p}$};
+
+\shade[ball color=blue] (0,0) circle (1cm);
+
+\end{tikzpicture}

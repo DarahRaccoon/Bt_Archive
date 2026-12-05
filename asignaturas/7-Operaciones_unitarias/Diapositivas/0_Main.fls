@@ -460,6 +460,8 @@ INPUT ../../0-tex_resources/logo_upsin.png
 INPUT ../../0-tex_resources/logo_upsin.png
 OUTPUT 0_Main.ist
 INPUT /var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map
+INPUT ./01.tex
+INPUT ./05.tex
 INPUT ./03.tex
 INPUT /usr/share/texmf-dist/tex/latex/microtype/mt-LatinModernRoman.cfg
 INPUT /home/darah/.texlive/texmf-var/luatex-cache/generic/fonts/otl/lmroman6-regular.luc
@@ -489,6 +491,7 @@ INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmr8.tfm
 INPUT /usr/share/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmr6.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmr5.tfm
+INPUT ../images/fig:ley_de_stokes.tex
 INPUT ../images/fig:fuerzas_de_aceleracion_en_campo_centrifugo.tex
 INPUT ../images/fig:centrífuga_tubular.tex
 INPUT ../images/fig:centrifuga_de_discos.tex
@@ -500,6 +503,13 @@ INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT /home/darah/.texlive/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-italic.luc
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
+INPUT ./04.tex
+INPUT ./05.tex
+INPUT ./06.tex
+INPUT ./07.tex
+INPUT ./08.tex
+INPUT ./09.tex
+INPUT ./10.tex
 INPUT ./0_Main.bbl
 OUTPUT 0_Main.nav
 OUTPUT 0_Main.toc

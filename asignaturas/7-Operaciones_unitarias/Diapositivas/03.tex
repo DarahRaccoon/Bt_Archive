@@ -29,15 +29,15 @@
 
 \begin{frame}{Ley de Stokes}
     \begin{columns}
-        \begin{column}{0.475\linewidth}
+        \begin{column}{0.7\linewidth}
             ``Cuando se aplica una fuerza a una partícula en un medio continuo esta se acelera hasta que alcanza una velocidad a la cual la resistencia a su movimiento iguala a la fuerza aplicada''\citep{tejedamansirBioseparaciones2011}
             \begin{equation*}
                 \gls{Fac} = \gls{Ff} + \gls{Fa}
             \end{equation*}
         \end{column}
-        \begin{column}{0.475\linewidth}
-            \missingfigure{Diagrama de esfera de Tejeda}
-        \end{column}
+        \begin{column}{0.25\linewidth}\begin{figure}[H]\centering
+            \resizebox{!}{0.75\textheight}{\input{../images/fig:ley_de_stokes}}
+        \end{figure}\end{column}
     \end{columns}
 \end{frame}
 
@@ -88,7 +88,7 @@
 
 
 
-\begin{frame}{Fuerza de aceleración general (\gls{Fac})}
+\begin{frame}{Fuerzas de aceleración (\gls{Fac}): General}
     Cualquier partícula con masa, al ser acelerada, cuenta con una fuerza, y esta puede ser calculada con la Segunda Ley de Newton.
     \begin{equation*}\label{eq:segunda_ley_de_newton}
         F = m \cdot a
@@ -156,35 +156,6 @@
 \end{frame}
 
 
-    \subsubsection{Diseño de operaciones de centrífugación}
-
-
-\begin{frame}{Principio central: Condición de retención}
-    ``Para producir un líquido libre de sólidos, el tiempo de permanencia ($t_{p}$) de las partículas en el equipo impuesto por el flujo volumétrico debe ser igual o mayor al tiempo de sedimentación de la partícula ($t_{s}$)''.\citep{tejedamansirBioseparaciones2011}
-    
-    \begin{equation*}
-        t_{s} \geq t_{p}  \quad\longrightarrow\quad \text{Centrifugación efectiva}
-    \end{equation*}
-\end{frame}
-
-
-
-\begin{frame}{Tiempos de sedimentación y permanencia}
-    Hasta ahora no tenemos ecuaciones de donde despejar $t_{s}$ o $t_{p}$. La forma en que podemos resolver esto es analizando en su lugar las velocidades relacionadas a cada tiempo.
-
-    Para $t_{s}$ ya tenemos una ecuación que describe la velocidad con que una partícula sedimenta ($\gls{vinf}$).
-
-    Para $t_{p}$ debemos analizar la velocidad con que las partículas viajan a través de la centrífuga ($v_{z}$)\footnote[frame]{Vel. con que la partícula recorre una distancia $z$ en la centrífuga}. Esta ecuación debe formularse para la geometría de cada tipo de centrífuga.
-
-    Los dos términos de velocidad ($v_{\omega}$ y $v_{z}$) se pueden expresar como una derivada, compuesta por cambio en la distancia ($\dif{z}$) a lo largo del tiempo ($\dif{t}$). Si resolvemos esta derivada podemos obtener $t_{s}$ y $t_{p}$.
-    \begin{gather*}
-        \gls{vinf} = \diff{x}{t} \quad\longrightarrow\quad \gls{vinf} \cdot \int{\dif{t}} = \int{\dif{x}} \quad\longrightarrow\quad t_{s} = \frac{x}{\gls{vinf}}
-        \\
-        v_{z} = \diff{z}{t} \quad\longrightarrow\quad v_{z} \cdot \int{\dif{t}} = \int{\dif{z}} \quad\longrightarrow\quad t_{p} = \frac{z}{v_{z}}
-    \end{gather*}
-\end{frame}
-
-
     \subsubsection{Tipos de centrífugas}
 
 
@@ -218,6 +189,35 @@
             \begin{figure}[H]\centering\resizebox{\linewidth}{!}{\input{../images/fig:centrifuga_de_discos}}\end{figure}
         \end{column}
     \end{columns}
+\end{frame}
+
+
+    \subsubsection{Diseño de operaciones de centrífugación}
+
+
+\begin{frame}{Principio central: Condición de retención}
+    ``Para producir un líquido libre de sólidos, el tiempo de permanencia ($t_{p}$) de las partículas en el equipo impuesto por el flujo volumétrico debe ser igual o mayor al tiempo de sedimentación de la partícula ($t_{s}$)''.\citep{tejedamansirBioseparaciones2011}
+    
+    \begin{equation*}
+        t_{s} \geq t_{p}  \quad\longrightarrow\quad \text{Centrifugación efectiva}
+    \end{equation*}
+\end{frame}
+
+
+
+\begin{frame}{Tiempos de sedimentación y permanencia}
+    Hasta ahora no tenemos ecuaciones de donde despejar $t_{s}$ o $t_{p}$. La forma en que podemos resolver esto es analizando en su lugar las velocidades relacionadas a cada tiempo.
+
+    Para $t_{s}$ ya tenemos una ecuación que describe la velocidad con que una partícula sedimenta ($\gls{vinf}$).
+
+    Para $t_{p}$ debemos analizar la velocidad con que las partículas viajan a través de la centrífuga ($v_{z}$)\footnote[frame]{Vel. con que la partícula recorre una distancia $z$ en la centrífuga}. Esta ecuación debe formularse para la geometría de cada tipo de centrífuga.
+
+    Los dos términos de velocidad ($v_{\omega}$ y $v_{z}$) se pueden expresar como una derivada, compuesta por cambio en la distancia ($\dif{z}$) a lo largo del tiempo ($\dif{t}$). Si resolvemos esta derivada podemos obtener $t_{s}$ y $t_{p}$.
+    \begin{gather*}
+        \gls{vinf} = \diff{x}{t} \quad\longrightarrow\quad \gls{vinf} \cdot \int{\dif{t}} = \int{\dif{x}} \quad\longrightarrow\quad t_{s} = \frac{x}{\gls{vinf}}
+        \\
+        v_{z} = \diff{z}{t} \quad\longrightarrow\quad v_{z} \cdot \int{\dif{t}} = \int{\dif{z}} \quad\longrightarrow\quad t_{p} = \frac{z}{v_{z}}
+    \end{gather*}
 \end{frame}
 
 
