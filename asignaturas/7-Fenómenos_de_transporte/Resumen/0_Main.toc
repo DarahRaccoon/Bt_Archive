@@ -49,4 +49,3 @@
 \contentsline {section}{\numberline {4}Transporte de calor}{42}{section.Alph0.4}%
 \contentsline {section}{\numberline {5}Transporte de masa}{47}{section.Alph0.5}%
 \contentsline {chapter}{Bibliografía}{50}{appendix*.37}%
-\contentsline {chapter}{Simbología}{52}{section*.38}%

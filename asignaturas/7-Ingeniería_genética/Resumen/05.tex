@@ -1,7 +1,7 @@
 \ifx\ISMAIN\undefined
     \documentclass{AsignaturaResumen}
     \SetTitulo{Ingeniería genética}
-    \input{../../0-tex_resources/glosario_general}
+    \GlosarioInp
     \begin{document}
     \chapter{Técnicas de amplificación de ácidos nucléicos}
 \fi
@@ -240,7 +240,7 @@ La técnica, como cualquier otra, presenta sus ventajas y desventajas (\autoref{
 
 
 \subsubsection{Sanger}
-\FloatBarrier
+
 
 \begin{figure}
     \begin{subfigure}[t]{0.485\linewidth}
@@ -291,13 +291,13 @@ La metodología general de esta técnica es:
     \input{tables/tab:ventajas_desventajas_secuenciacion_sanger}
 
 
-\FloatBarrier
+
 \subsection[Segunda generación]{Segunda generación: Secuenciación masiva en paralelo (NGS)}
 
 La segunda generación, también llamada \acrfull{ngs}, permite secuenciar millones de fragmentos simultáneamente. Se basa en la amplificación de fragmentos de ADN y en la detección de la incorporación de nucleótidos a estos. Diferentes compañías han creado plataformas (conjunto de tecnologías, instrumentos y herramientas) con tecnologías y fundamentos ligeramente diferentes. Las principales plataformas son: \emph{\nameref{sec:illumina}}, \emph{\nameref{sec:ion}}, \emph{\nameref{sec:roche_454}} y \emph{\nameref{sec:solid}} \citep{erenDNASequencingMethods2022}.
 
 
-\FloatBarrier
+
 \subsubsection{Illumina}\label{sec:illumina}
 
 La secuenciación por síntesis (SBS) con terminadores reversibles utiliza \acrshort{dntps} marcados con fluoróforos y un grupo bloqueante en el extremo $3^{\prime}$. En cada ciclo se incorpora un solo nucleótido, se lava, se detecta la fluorescencia y se desbloquea el grupo $3^{\prime}$ para permitir el siguiente ciclo. Es la plataforma más utilizada por su alta precisión y rendimiento \citep{erenDNASequencingMethods2022}.
@@ -324,7 +324,7 @@ La metodología general de esta técnica es:
 
 
 
-\FloatBarrier
+
 \subsubsection{Ion Torrent}\label{sec:ion}
 
 La secuenciación por semiconductor detecta la liberación de protones (\ce{H+}) cuando se incorpora un nucleótido. El cambio de pH se mide con un sensor semiconductor, que lo convierte en una señal eléctrica. No requiere óptica, lo que reduce costos y tiempo \citep{erenDNASequencingMethods2022}.
@@ -351,7 +351,7 @@ La metodología general de esta técnica es:
     
     
 
-\FloatBarrier
+
 \subsubsection{Roche 454}\label{sec:roche_454}
 
 La plataforma Roche 454 utiliza como base la pirosecuenciación, la cual es una técnica que se basa en sintetizar nucleótidos que, junto con otros reactivos y enzimas incluidos en el proceso, hacen que se libere luz cuando se une un nucleótido, lo cual se puede detectar con una cámara. Cada tipo de nucleótido se va añadiendo secuencialmente, o sea, uno por ciclo, lo que permite saber la secuencia del ADN. La altura del pico de medición es proporcional al número de nucleótidos incorporados \citep{erenDNASequencingMethods2022}.
@@ -377,7 +377,7 @@ La metodología general de esta técnica es:
 
 
 
-\FloatBarrier
+
 \subsubsection{SOLiD}\label{sec:solid}
 
 La secuenciación por ligación utiliza una ADN ligasa y sondas marcadas con fluoróforos. La lectura se basa en la ligación secuencial de sondas, no en la polimerización. Cada ciclo de ligación revela información sobre dos bases a la vez mediante un código de colores \citep{erenDNASequencingMethods2022}.
@@ -404,13 +404,13 @@ La metodología general de esta técnica es:
 
 
 
-\FloatBarrier
+
 \subsection[Tercera generación]{Tercera generación: Secuenciación de molécula única en tiempo real}
 
 La tercera generación, también llamada \textit{long-read sequencing}, permite secuenciar moléculas individuales de ADN sin amplificación por PCR, generando lecturas muy largas, de hasta decenas o cientos de miles de bases\footnote{Miles de pares de bases se denominan \acrfull{kb}}. Las plataformas principales son \nameref{sec:pacific} y \nameref{sec:oxford} \citep{erenDNASequencingMethods2022}.
 
 
-\FloatBarrier
+
 \subsubsection{Pacific Bioscience (PacBio)}\label{sec:pacific}
 
 La tecnología \acrfull{smrt}\footnote{En inglés ``Single Molecule Real-Time''} utiliza una polimerasa inmovilizada en el fondo de un pocillo nanométrico, y a medida que la polimerasa incorpora nucleótidos marcados con fluoróforos, se emite una señal luminosa que se detecta en tiempo real. El ADN de interés se puede  convertir en la molécula circular para que la polimerasa lo lea en repetidas ocasiones, generando algo llamado \acrfull{ccs}\footnote{En ingles ``Circular Consensus Sequencing''}, lo que que aumenta la precisión de la secuenciación \citep{erenDNASequencingMethods2022}.
@@ -436,7 +436,7 @@ La metodología general de esta técnica es:
 
 
 
-\FloatBarrier
+
 \subsubsection{Oxford Nanopore Technologies (ONT)}\label{sec:oxford}
 
 Utiliza un nanoporo proteico insertado en una membrana que es a su vez atravesado por una corriente iónica. Cuando una hebra de ADN atraviesa el poro, cada base produce una interrupción característica de la corriente la cual puede ser interpretada por un algoritmo para determinar la secuencia. Esta técnica no requiere amplificación ni enzimas, y los equipos son incluso portátiles \citep{erenDNASequencingMethods2022}.
@@ -461,7 +461,7 @@ La metodología general de esta técnica es:
 
 
 
-\FloatBarrier
+
 \subsection[Cuarta generación]{Cuarta generación: Tecnologías emergentes}
 
 La cuarta generación se refiere a tecnologías aún en desarrollo que buscan superar las limitaciones de las generaciones anteriores, como la secuenciación directa de ARN, la secuenciación de moléculas individuales sin nanoporos o el uso de nanotubos de carbono. No hay plataformas comerciales ampliamente establecidas, pero se espera que ofrezcan mayor precisión, portabilidad y menor costo \citep{erenDNASequencingMethods2022}.

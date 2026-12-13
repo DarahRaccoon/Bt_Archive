@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  1 DEC 2026 13:55
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  8 DEC 2026 14:42
 **/home/darah/Documentos/Bt_Archive/asignaturas/7-Operaciones_unitarias/Resumen
 /0_Main.tex
 
@@ -46,8 +46,8 @@ latex/Classes/AsignaturaResumen.cls
 Document Class: AsignaturaResumen 
 (/usr/share/texmf-dist/tex/latex/base/book.cls
 Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
-(/usr/share/texmf-dist/tex/latex/base/bk10.clo
-File: bk10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+(/usr/share/texmf-dist/tex/latex/base/bk11.clo
+File: bk11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 luaotfload | db : Font names database loaded from /home/darah/.texlive/texmf-var
 /luatex-cache/generic/names/luaotfload-names.luc.gz)
 \c@part=\count273
@@ -1926,23 +1926,23 @@ or `spanish'. on input line 7.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: twoside 
-* h-part:(L,W,R)=(35.56593pt, 376.99904pt, 184.9429pt)
+* h-part:(L,W,R)=(42.67912pt, 369.88585pt, 184.9429pt)
 * v-part:(T,H,B)=(49.79231pt, 702.78308pt, 92.47145pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=376.99904pt
+* \textwidth=369.88585pt
 * \textheight=702.78308pt
-* \oddsidemargin=-36.70406pt
+* \oddsidemargin=-29.59087pt
 * \evensidemargin=112.67291pt
 * \topmargin=-48.70404pt
 * \headheight=12.0pt
 * \headsep=14.22636pt
-* \topskip=10.0pt
+* \topskip=11.0pt
 * \footskip=42.67912pt
 * \marginparwidth=135.15059pt
 * \marginparsep=21.33955pt
-* \columnsep=30.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \columnsep=32.84999pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -1986,12 +1986,12 @@ Package hyperref Info: Link coloring ON on input line 7.
 * \topmargin=-27.36447pt
 * \headheight=12.0pt
 * \headsep=14.22636pt
-* \topskip=10.0pt
+* \topskip=11.0pt
 * \footskip=28.45274pt
 * \marginparwidth=135.15059pt
 * \marginparsep=21.33955pt
-* \columnsep=30.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \columnsep=32.84999pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -2050,12 +2050,12 @@ resources/logo_upsin.png>]
 * \topmargin=2.9103pt
 * \headheight=12.0pt
 * \headsep=14.22636pt
-* \topskip=10.0pt
+* \topskip=11.0pt
 * \footskip=42.67912pt
 * \marginparwidth=135.15059pt
 * \marginparsep=21.33955pt
-* \columnsep=30.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \columnsep=32.84999pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -2112,12 +2112,12 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman
 * \topmargin=2.9103pt
 * \headheight=12.0pt
 * \headsep=14.22636pt
-* \topskip=10.0pt
+* \topskip=11.0pt
 * \footskip=42.67912pt
 * \marginparwidth=135.15059pt
 * \marginparsep=21.33955pt
-* \columnsep=30.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \columnsep=32.84999pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -2138,62 +2138,78 @@ Capítulo 1.
 
 
 ] (../images/fig:fuerzas_de_aceleracion_en_campo_centrifugo.tex)
-LaTeX Info: Redefining \. on input line 61.
-LaTeX Info: Redefining \% on input line 61.
+LaTeX Info: Redefining \. on input line 50.
+LaTeX Info: Redefining \% on input line 50.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 61.
+(babel)             Reported on input line 50.
 
 [3] [4]
-LaTeX Info: Redefining \. on input line 137.
-LaTeX Info: Redefining \% on input line 137.
- [5]
+LaTeX Info: Redefining \. on input line 116.
+LaTeX Info: Redefining \% on input line 116.
+ [5] (../images/fig:ley_de_stokes.tex)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [6]
 (../images/fig:centrífuga_tubular.tex) (../images/fig:centrifuga_de_discos.tex
 )
-LaTeX Info: Redefining \. on input line 221.
-LaTeX Info: Redefining \% on input line 221.
+Underfull \vbox (badness 3449) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 216.
+LaTeX Info: Redefining \% on input line 216.
  [7]
+[8]
+LaTeX Info: Redefining \. on input line 250.
+LaTeX Info: Redefining \% on input line 250.
+ [9] [10]
+LaTeX Info: Redefining \. on input line 302.
+LaTeX Info: Redefining \% on input line 302.
+ [11] [12]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [8]
-LaTeX Info: Redefining \. on input line 271.
-LaTeX Info: Redefining \% on input line 271.
-
-[9] [10]
-LaTeX Info: Redefining \. on input line 349.
-LaTeX Info: Redefining \% on input line 349.
- [11] [12]
-LaTeX Info: Redefining \. on input line 444.
-LaTeX Info: Redefining \% on input line 444.
- [13] [14]
-LaTeX Info: Redefining \. on input line 444.
-LaTeX Info: Redefining \% on input line 444.
- [15] [16
+LaTeX Info: Redefining \. on input line 370.
+LaTeX Info: Redefining \% on input line 370.
+ [13]
+[14]
+LaTeX Info: Redefining \. on input line 451.
+LaTeX Info: Redefining \% on input line 451.
+ [15] [16]
+LaTeX Info: Redefining \. on input line 451.
+LaTeX Info: Redefining \% on input line 451.
+ [17] [18
 
 ]
-LaTeX Info: Redefining \. on input line 516.
-LaTeX Info: Redefining \% on input line 516.
- [17]) [18
+LaTeX Info: Redefining \. on input line 523.
+LaTeX Info: Redefining \% on input line 523.
+ [19] [20])
+LaTeX Info: Redefining \. on input line 23.
+LaTeX Info: Redefining \% on input line 23.
+ [21
 
 ]
 Capítulo 2.
-(./04.tex (../images/fig:esquema_de_equipo_de_filtracion.tex) [19
+(./04.tex (../images/fig:esquema_de_equipo_de_filtracion.tex) [22
 
-] [20]
+]
+Underfull \vbox (badness 2644) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 57.
+LaTeX Info: Redefining \% on input line 57.
+ [23]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 108.
-LaTeX Info: Redefining \% on input line 108.
- [21]
-Underfull \vbox (badness 1769) has occurred while \output is active []
+ [24]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [22])
+LaTeX Info: Redefining \. on input line 131.
+LaTeX Info: Redefining \% on input line 131.
+ [25]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [26])
 LaTeX Info: Redefining \. on input line 25.
 LaTeX Info: Redefining \% on input line 25.
 
-[23] [24]
+[27] [28]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: luatex
 * paper: <default>
@@ -2211,12 +2227,12 @@ LaTeX Info: Redefining \% on input line 25.
 * \topmargin=2.9103pt
 * \headheight=12.0pt
 * \headsep=14.22636pt
-* \topskip=10.0pt
+* \topskip=11.0pt
 * \footskip=42.67912pt
 * \marginparwidth=135.15059pt
 * \marginparsep=21.33955pt
-* \columnsep=30.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \columnsep=32.84999pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -2226,23 +2242,27 @@ LaTeX Info: Redefining \% on input line 25.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [25
+ [29
 
 
 ]
 Capítulo 3.
-(./05.tex [26
+(./05.tex
+Underfull \vbox (badness 2142) has occurred while \output is active []
+
+ [30
 
 
 ])
 LaTeX Info: Redefining \. on input line 27.
 LaTeX Info: Redefining \% on input line 27.
- [27]
+
+[31]
 Capítulo 4.
 (./06.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [28
+ [32
 
 ]
 (../images/fig:variacion_de_temperaturas_en_esterilizacion.tex)
@@ -2250,45 +2270,43 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 (../images/fig:variacion_de_temperaturas_en_esterilizacion_experimental.tex
 PGFPlots: reading {../data/esterilizacion.dat}
 )
-Underfull \hbox (badness 10000) in paragraph at lines 50--52
-[][]
- []
-
 (../images/fig:variacion_de_k_en_esterilizacion_experimental.tex
 PGFPlots: reading {../data/esterilizacion.dat}
 )
+Underfull \hbox (badness 10000) in paragraph at lines 57--59
+[][]
+ []
+
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 LaTeX Info: Redefining \. on input line 74.
 LaTeX Info: Redefining \% on input line 74.
- [29]
-(../images/fig:relacion_kt.tex) [30]
-Underfull \vbox (badness 1478) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 153.
-LaTeX Info: Redefining \% on input line 153.
- [31])
-[32]
+ [33]
+(../images/fig:relacion_kt.tex) [34]
+LaTeX Info: Redefining \. on input line 134.
+LaTeX Info: Redefining \% on input line 134.
+ [35] [36])
 LaTeX Info: Redefining \. on input line 28.
 LaTeX Info: Redefining \% on input line 28.
- [33]
+ [37] [38]
 Capítulo 5.
 (./07.tex (../images/fig:diagrama_de_evaporador.tex)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [34
+ [39
 
 ]
-LaTeX Info: Redefining \. on input line 52.
-LaTeX Info: Redefining \% on input line 52.
-
-[35] [36]
-LaTeX Info: Redefining \. on input line 132.
-LaTeX Info: Redefining \% on input line 132.
- [37]) [38]
+[40]
+LaTeX Info: Redefining \. on input line 76.
+LaTeX Info: Redefining \% on input line 76.
+ [41] [42]
+LaTeX Info: Redefining \. on input line 141.
+LaTeX Info: Redefining \% on input line 141.
+ [43]) [44]
 LaTeX Info: Redefining \. on input line 30.
 LaTeX Info: Redefining \% on input line 30.
- [39] [40]
+ [45] [46]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: luatex
 * paper: <default>
@@ -2306,12 +2324,12 @@ LaTeX Info: Redefining \% on input line 30.
 * \topmargin=2.9103pt
 * \headheight=12.0pt
 * \headsep=14.22636pt
-* \topskip=10.0pt
+* \topskip=11.0pt
 * \footskip=42.67912pt
 * \marginparwidth=135.15059pt
 * \marginparsep=21.33955pt
-* \columnsep=30.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \columnsep=32.84999pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -2321,7 +2339,7 @@ LaTeX Info: Redefining \% on input line 30.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [41
+ [47
 
 
 ]
@@ -2329,20 +2347,22 @@ Capítulo 6.
 (./08.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [42
+ [48
 
 
 ]
-(../images/fig:comparativa_de_isotermas.tex)
-Underfull \vbox (badness 3189) has occurred while \output is active []
+LaTeX Info: Redefining \. on input line 41.
+LaTeX Info: Redefining \% on input line 41.
 
-LaTeX Info: Redefining \. on input line 54.
-LaTeX Info: Redefining \% on input line 54.
- [43])
-[44]
+[49] (../images/fig:comparativa_de_isotermas.tex) [50]
+Overfull \hbox (17.14087pt too wide) in paragraph at lines 83--83
+ [][] 
+ []
+
+)
 LaTeX Info: Redefining \. on input line 36.
 LaTeX Info: Redefining \% on input line 36.
- [45]
+ [51]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: luatex
 * paper: <default>
@@ -2360,12 +2380,12 @@ LaTeX Info: Redefining \% on input line 36.
 * \topmargin=-41.59085pt
 * \headheight=12.0pt
 * \headsep=14.22636pt
-* \topskip=10.0pt
+* \topskip=11.0pt
 * \footskip=42.67912pt
 * \marginparwidth=0.0pt
 * \marginparsep=0.0pt
-* \columnsep=30.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \columnsep=32.84999pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -2379,56 +2399,68 @@ LaTeX Info: Redefining \% on input line 36.
 \tf@ej=\write10
 
 \openout10 = 0_Main.ej
- [46
+ [52
 
 
 ] (./0_respuestas.tex
+Overfull \hbox (4.67911pt too wide) detected at line 48
+[]
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
 LaTeX Info: Redefining \. on input line 80.
 LaTeX Info: Redefining \% on input line 80.
- [47
+ [53
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [48]
+ [54]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 203.
-LaTeX Info: Redefining \% on input line 203.
- [49]
+LaTeX Info: Redefining \. on input line 157.
+LaTeX Info: Redefining \% on input line 157.
+ [55]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [50]
-LaTeX Info: Redefining \. on input line 289.
-LaTeX Info: Redefining \% on input line 289.
-
-[51]
+ [56]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [52]
+LaTeX Info: Redefining \. on input line 244.
+LaTeX Info: Redefining \% on input line 244.
+ [57]
+Underfull \vbox (badness 1087) has occurred while \output is active []
+
+ [58]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
+LaTeX Info: Redefining \. on input line 357.
+LaTeX Info: Redefining \% on input line 357.
+ [59]
+Underfull \vbox (badness 6268) has occurred while \output is active []
+
+ [60]
 LaTeX Info: Redefining \. on input line 417.
 LaTeX Info: Redefining \% on input line 417.
- [53]
-[54])
-LaTeX Info: Redefining \. on input line 43.
-LaTeX Info: Redefining \% on input line 43.
- [55] (./0_Main.bbl) [56
 
-] (./0_Main.acr) (./0_Main.sls [57]
-Overfull \hbox (74.9715pt too wide) in paragraph at lines 2--99
+[61]) [62] (./0_Main.bbl) [63
+
+] (./0_Main.acr) (./0_Main.sls [64]
+Overfull \hbox (72.95068pt too wide) in paragraph at lines 2--91
 [] 
  []
 
-[58])
-Overfull \hbox (79.12161pt too wide) in paragraph at lines 99--45
+[65])
+Overfull \hbox (76.80067pt too wide) in paragraph at lines 91--45
 [] 
  []
 
+[66] (./0_Main.gls)
 LaTeX Info: Redefining \. on input line 45.
 LaTeX Info: Redefining \% on input line 45.
-[59] (./0_Main.gls) [60
+ [67
 
 ] (./0_Main.aux
 LaTeX Info: Redefining \. on input line 21.
@@ -2443,49 +2475,48 @@ L3 programming layer <2026-01-19>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `0_Main.out' has not changed.
-(rerunfilecheck)             Checksum: 9AC0DCEB771E6B93AAF1048DFFBAF283;7703.
+(rerunfilecheck)             Checksum: E44BB43CD03171AAAC7D039CA61CB537;7703.
 )
 
 Here is how much of LuaTeX's memory you used:
- 71889 strings out of 476076
- 195703,2848258 words of node,token memory allocated
- 35289 words of node memory still in use:
-   337 hlist, 36 vlist, 40 rule, 145 disc, 25 local_par, 43 math, 788 glue, 166 
-kern, 64 penalty, 8 margin_kern, 885 glyph, 4025 attribute, 130 glue_spec, 2013 
-attribute_list, 17 write, 1022 pdf_literal, 4 pdf_dest, 14 pdf_action, 174 pdf_c
-olorstack, 4 pdf_setmatrix, 4 pdf_save, 4 pdf_restore nodes
-   avail lists: 1:2,2:6819,3:3977,4:194,5:1327,6:212,7:10165,8:160,9:2526,10:34,
-11:1276,12:1
- 92330 multiletter control sequences out of 65536+600000
- 122 fonts using 13282015 bytes
- 129i,21n,130p,2613b,2732s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 71936 strings out of 476076
+ 195699,2848258 words of node,token memory allocated
+ 39226 words of node memory still in use:
+   395 hlist, 42 vlist, 47 rule, 153 disc, 29 local_par, 54 math, 905 glue, 176 
+kern, 77 penalty, 6 margin_kern, 951 glyph, 4477 attribute, 130 glue_spec, 2239 
+attribute_list, 19 write, 1135 pdf_literal, 5 pdf_dest, 16 pdf_action, 178 pdf_c
+olorstack, 5 pdf_setmatrix, 5 pdf_save, 5 pdf_restore nodes
+   avail lists: 1:2,2:7823,3:5103,4:194,5:1180,6:236,7:9683,8:160,9:2568,10:29,1
+1:1118,12:1
+ 92363 multiletter control sequences out of 65536+600000
+ 128 fonts using 13655799 bytes
+ 129i,21n,130p,2613b,2734s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSans-Italic.otf></usr/shar
 e/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSerif-Italic.otf></usr/share/texmf-d
 ist/fonts/opentype/ibm/plex/IBMPlexSans-Regular.otf></usr/share/texmf-dist/fonts
 /opentype/ibm/plex/IBMPlexSans-Bold.otf></usr/share/texmf-dist/fonts/opentype/ib
 m/plex/IBMPlexSerif-Bold.otf></usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMP
 lexSerif-Regular.otf></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex1
-0.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex7.pfb></usr
-/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb></usr/share/texm
+0.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb></usr
+/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texm
 f-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmmi5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pf
-b></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/te
-xmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmmi9.pfb></usr/share/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb
-></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texmf-dist/fonts/type
-1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><
-/usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf
--dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type
-1/public/amsfonts/cm/cmsy8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfont
-s/symbols/msam10.pfb>
-Output written on 0_Main.pdf (62 pages, 2544389 bytes).
+onts/cm/cmmi6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pf
+b></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmr5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmr6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><
+/usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts
+/cm/cmsy5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></
+usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texmf-dist/fonts/type1
+/public/amsfonts/symbols/msam10.pfb>
+Output written on 0_Main.pdf (69 pages, 2544359 bytes).
 
-PDF statistics: 1014 PDF objects out of 1200 (max. 8388607)
- 866 compressed objects within 9 object streams
- 325 named destinations out of 1000 (max. 1048576)
- 611 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 1049 PDF objects out of 1200 (max. 8388607)
+ 894 compressed objects within 9 object streams
+ 333 named destinations out of 1000 (max. 1048576)
+ 621 words of extra memory for PDF output out of 10000 (max. 100000000)
 

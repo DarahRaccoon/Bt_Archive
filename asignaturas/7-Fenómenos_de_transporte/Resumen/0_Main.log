@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  6 DEC 2026 13:56
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026/Arch Linux)  (format=lualatex 2026.10.20)  12 DEC 2026 16:03
 **/home/darah/Documentos/Bt_Archive/asignaturas/7-Fenómenos_de_transporte/Resu
 men/0_Main.tex
 
@@ -104,7 +104,20 @@ on input line 2111.
 (/usr/share/texmf-dist/tex/generic/babel/luababel.def
 \bbl@attr@locale=\attribute4
 )
+(/usr/share/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 (/usr/share/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex)
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 4330.
+
+(/usr/share/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language4). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language4). Reported on input line 108.
+)
 Package babel Info: Importing font and identification data for spanish
 (babel)             from babel-es.ini. Reported on input line 4330.
 
@@ -120,9 +133,9 @@ Package babel Info: Making > an active character on input line 722.
 UTF-8 Spanish hyphenation patterns
 (/usr/share/texmf-dist/tex/generic/hyph-utf8/patterns/tex/hyph-es.tex))))
 LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) 
-on input line 7.
+on input line 11.
 LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1)
- on input line 7.
+ on input line 11.
 
 (/usr/share/texmf-dist/tex/latex/microtype/microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
@@ -1230,6 +1243,17 @@ Package caption Info: New subtype `subfigure' on input line 238.
 Package caption Info: New subtype `subtable' on input line 238.
 \c@subtable=\count394
 )
+(/usr/share/texmf-dist/tex/latex/epigraph/epigraph.sty
+Package: epigraph 2020/01/02 v1.5e typesetting epigraphs
+
+(/usr/share/texmf-dist/tex/latex/nextpage/nextpage.sty
+Package: nextpage 2009/09/03 v1.1a additional page commands
+)
+\beforeepigraphskip=\skip100
+\afterepigraphskip=\skip101
+\epigraphwidth=\skip102
+\epigraphrule=\skip103
+)
 (/usr/share/texmf-dist/tex/latex/glossaries-extra/glossaries-extra.sty
 Package: glossaries-extra 2025/11/03 v1.9 (NLCT)
 
@@ -1248,10 +1272,17 @@ Package: xfor 2009/02/05 v1.05 (NLCT)
 Package: tracklang 2025/03/11 v1.6.6 (NLCT) Track Languages
 
 (/usr/share/texmf-dist/tex/generic/tracklang/tracklang.tex)
-Package tracklang Info: Tracking dialect `spanish' (language `spanish') on inpu
+Package tracklang Info: Tracking dialect `english' (language `english') on inpu
 t line 264.
 Package tracklang Info: Tracking dialect `spanish' (language `spanish') on inpu
 t line 264.
+Package tracklang Info: Tracking dialect `spanish' (language `spanish') on inpu
+t line 264.
+Package tracklang Info: Tracking dialect `english' (language `english') on inpu
+t line 264.
+)
+(/usr/share/texmf-dist/tex/latex/glossaries-english/glossaries-english.ldf
+File: glossaries-english.ldf 2014/11/23 v1.0
 )
 (/usr/share/texmf-dist/tex/latex/glossaries-spanish/glossaries-spanish.ldf
 File: glossaries-spanish.ldf 2014/11/23 v1.0
@@ -1273,7 +1304,7 @@ File: datatool-lua.def 2025/12/04 v3.4.3 (NLCT)
 )
 \@dtl@toks=\toks59
 \@dtl@tmpcount=\count401
-\dtl@tmplength=\skip100
+\dtl@tmplength=\skip104
 \l__datatool_measure_box=\box160
 \dtl@sortresult=\count402
 
@@ -1296,6 +1327,12 @@ File: datatool-utf8.ldf 2025/12/04 v3.4.3 (NLCT)
 \l__datatool_suffix_int=\count416
 \@dtl@foreach@level=\count417
 
+(/usr/share/texmf-dist/tex/latex/datatool-english/datatool-english.ldf
+File: datatool-english.ldf 2025/03/12 v1.1 (NLCT)
+
+(/usr/share/texmf-dist/tex/latex/datatool-english/datatool-english-utf8.ldf
+File: datatool-english-utf8.ldf 2025/03/12 v1.1 (NLCT)
+))
 
 Package tracklang Warning: No `datatool' support for dialect `spanish'  on inpu
 t line 9924.
@@ -1308,7 +1345,7 @@ t line 9924.
 \g__glossary_symbols_sortcount_int=\count422
 \gls@level=\count423
 \@gls@tmpb=\toks60
-\gls@tmplen=\skip101
+\gls@tmplen=\skip105
 \l__glossaries_tmpa_dim=\dimen351
 \l__glossaries_tmpb_dim=\dimen352
 \glskeylisttok=\toks61
@@ -1320,17 +1357,17 @@ Package: glossary-hypernav 2025/11/09 v4.9 (NLCT)
 )
 (/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-list.sty
 Package: glossary-list 2025/11/09 v4.9 (NLCT)
-\glslistdottedwidth=\skip102
+\glslistdottedwidth=\skip106
 )
 (/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-long.sty
 Package: glossary-long 2025/11/09 v4.9 (NLCT)
 
 (/usr/share/texmf-dist/tex/latex/tools/longtable.sty
 Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
-\LTleft=\skip103
-\LTright=\skip104
-\LTpre=\skip105
-\LTpost=\skip106
+\LTleft=\skip107
+\LTright=\skip108
+\LTpre=\skip109
+\LTpost=\skip110
 \LTchunksize=\count424
 \LTcapwidth=\dimen353
 \LT@head=\box161
@@ -1344,8 +1381,8 @@ Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
 \c@LT@chunks=\count428
 \LT@p@ftn=\toks65
 )
-\glsdescwidth=\skip107
-\glspagelistwidth=\skip108
+\glsdescwidth=\skip111
+\glspagelistwidth=\skip112
 )
 (/usr/share/texmf-dist/tex/latex/glossaries/styles/glossary-super.sty
 Package: glossary-super 2025/11/09 v4.9 (NLCT)
@@ -1354,9 +1391,9 @@ Package: glossary-super 2025/11/09 v4.9 (NLCT)
 Package: supertabular 2025/06/26 v4.2d the supertabular environment
 \c@tracingst=\count429
 \ST@wd=\dimen354
-\ST@rightskip=\skip109
-\ST@leftskip=\skip110
-\ST@parfillskip=\skip111
+\ST@rightskip=\skip113
+\ST@leftskip=\skip114
+\ST@parfillskip=\skip115
 \ST@pageleft=\dimen355
 \ST@headht=\dimen356
 \ST@tailht=\dimen357
@@ -1381,7 +1418,7 @@ Package: glossary-tree 2025/11/09 v4.9 (NLCT)
 \l__glossaries_tree_namesymbolwidth_dim=\dimen371
 \l__glossaries_tree_namesymbolwidth_padding_dim=\dimen372
 \l__glossaries_tree_level_int=\count431
-\glstreeindent=\skip112
+\glstreeindent=\skip116
 ))
 \@glsxtr@leveloffset=\count432
 \glsxtrresourcecount=\count433
@@ -1424,8 +1461,8 @@ Package: glossary-longragged 2025/11/09 v4.9 (NLCT)
 (/usr/share/texmf-dist/tex/latex/glossaries-extra/glossaries-extra-stylemods.st
 y
 Package: glossaries-extra-stylemods 2025/11/03 v1.9 (NLCT)
-\glsxtrAltTreeIndent=\skip113
-\glsxtrtreetopindent=\skip114
+\glsxtrAltTreeIndent=\skip117
+\glsxtrtreetopindent=\skip118
 )) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
 Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
 
@@ -1564,42 +1601,42 @@ Library (tcolorbox): 'tcbposter.code.tex' version '6.9.0'
 )) (/usr/share/texmf-dist/tex/latex/tocloft/tocloft.sty
 Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
 Package tocloft Info: The document has chapter divisions on input line 51.
-\cftparskip=\skip115
-\cftbeforetoctitleskip=\skip116
-\cftaftertoctitleskip=\skip117
-\cftbeforepartskip=\skip118
-\cftpartnumwidth=\skip119
-\cftpartindent=\skip120
-\cftbeforechapskip=\skip121
-\cftchapindent=\skip122
-\cftchapnumwidth=\skip123
-\cftbeforesecskip=\skip124
-\cftsecindent=\skip125
-\cftsecnumwidth=\skip126
-\cftbeforesubsecskip=\skip127
-\cftsubsecindent=\skip128
-\cftsubsecnumwidth=\skip129
-\cftbeforesubsubsecskip=\skip130
-\cftsubsubsecindent=\skip131
-\cftsubsubsecnumwidth=\skip132
-\cftbeforeparaskip=\skip133
-\cftparaindent=\skip134
-\cftparanumwidth=\skip135
-\cftbeforesubparaskip=\skip136
-\cftsubparaindent=\skip137
-\cftsubparanumwidth=\skip138
-\cftbeforeloftitleskip=\skip139
-\cftafterloftitleskip=\skip140
-\cftbeforefigskip=\skip141
-\cftfigindent=\skip142
-\cftfignumwidth=\skip143
+\cftparskip=\skip119
+\cftbeforetoctitleskip=\skip120
+\cftaftertoctitleskip=\skip121
+\cftbeforepartskip=\skip122
+\cftpartnumwidth=\skip123
+\cftpartindent=\skip124
+\cftbeforechapskip=\skip125
+\cftchapindent=\skip126
+\cftchapnumwidth=\skip127
+\cftbeforesecskip=\skip128
+\cftsecindent=\skip129
+\cftsecnumwidth=\skip130
+\cftbeforesubsecskip=\skip131
+\cftsubsecindent=\skip132
+\cftsubsecnumwidth=\skip133
+\cftbeforesubsubsecskip=\skip134
+\cftsubsubsecindent=\skip135
+\cftsubsubsecnumwidth=\skip136
+\cftbeforeparaskip=\skip137
+\cftparaindent=\skip138
+\cftparanumwidth=\skip139
+\cftbeforesubparaskip=\skip140
+\cftsubparaindent=\skip141
+\cftsubparanumwidth=\skip142
+\cftbeforeloftitleskip=\skip143
+\cftafterloftitleskip=\skip144
+\cftbeforefigskip=\skip145
+\cftfigindent=\skip146
+\cftfignumwidth=\skip147
 \c@lofdepth=\count457
 \c@lotdepth=\count458
-\cftbeforelottitleskip=\skip144
-\cftafterlottitleskip=\skip145
-\cftbeforetabskip=\skip146
-\cfttabindent=\skip147
-\cfttabnumwidth=\skip148
+\cftbeforelottitleskip=\skip148
+\cftafterlottitleskip=\skip149
+\cftbeforetabskip=\skip150
+\cfttabindent=\skip151
+\cfttabnumwidth=\skip152
 
 
 Package tocloft Warning: \@starttoc has already been redefined; tocloft bailing
@@ -1607,37 +1644,37 @@ Package tocloft Warning: \@starttoc has already been redefined; tocloft bailing
 
 )
 \c@definicion=\count459
-\cftbeforedefinicionskip=\skip149
-\cftdefinicionindent=\skip150
-\cftdefinicionnumwidth=\skip151
+\cftbeforedefinicionskip=\skip153
+\cftdefinicionindent=\skip154
+\cftdefinicionnumwidth=\skip155
 \c@defdepth=\count460
-\cftbeforedeftitleskip=\skip152
-\cftafterdeftitleskip=\skip153
+\cftbeforedeftitleskip=\skip156
+\cftafterdeftitleskip=\skip157
 \c@dato=\count461
-\cftbeforedatoskip=\skip154
-\cftdatoindent=\skip155
-\cftdatonumwidth=\skip156
+\cftbeforedatoskip=\skip158
+\cftdatoindent=\skip159
+\cftdatonumwidth=\skip160
 \c@datdepth=\count462
-\cftbeforedattitleskip=\skip157
-\cftafterdattitleskip=\skip158
+\cftbeforedattitleskip=\skip161
+\cftafterdattitleskip=\skip162
 \c@ejercicio=\count463
-\cftbeforeejercicioskip=\skip159
-\cftejercicioindent=\skip160
-\cftejercicionumwidth=\skip161
+\cftbeforeejercicioskip=\skip163
+\cftejercicioindent=\skip164
+\cftejercicionumwidth=\skip165
 \c@ejdepth=\count464
-\cftbeforeejtitleskip=\skip162
-\cftafterejtitleskip=\skip163
+\cftbeforeejtitleskip=\skip166
+\cftafterejtitleskip=\skip167
 \c@respuesta=\count465
-\cftbeforerespuestaskip=\skip164
-\cftrespuestaindent=\skip165
-\cftrespuestanumwidth=\skip166
+\cftbeforerespuestaskip=\skip168
+\cftrespuestaindent=\skip169
+\cftrespuestanumwidth=\skip170
 \c@respdepth=\count466
-\cftbeforeresptitleskip=\skip167
-\cftafterresptitleskip=\skip168
+\cftbeforeresptitleskip=\skip171
+\cftafterresptitleskip=\skip172
  (/usr/share/texmf-dist/tex/latex/natbib/natbib.sty
 Package: natbib 2010/09/13 8.31b (PWD, AO)
-\bibhang=\skip169
-\bibsep=\skip170
+\bibhang=\skip173
+\bibsep=\skip174
 LaTeX Info: Redefining \cite on input line 694.
 \c@NAT@ctr=\count467
 )
@@ -1743,7 +1780,7 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 )
-\Hy@SectionHShift=\skip171
+\Hy@SectionHShift=\skip175
 )
 (../../0-tex_resources/glosario_general.tex
 \glswrite=\write4
@@ -1918,6 +1955,14 @@ nslations-basic-dictionary')
 Package translations Info: loading dictionary `translations-basic-dictionary' f
 or `spanish'. on input line 7.
 
+(/usr/share/texmf-dist/tex/latex/translations/translations-basic-dictionary-eng
+lish.trsl
+File: translations-basic-dictionary-english.trsl (english translation file `tra
+nslations-basic-dictionary')
+)
+Package translations Info: loading dictionary `translations-basic-dictionary' f
+or `english'. on input line 7.
+
 *geometry* driver: auto-detecting
 *geometry* detected driver: luatex
 *geometry* verbose mode - [ preamble ] result:
@@ -2001,12 +2046,12 @@ Package hyperref Info: Link coloring ON on input line 7.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-<../portada.jpg, id=191, 4165.5625pt x 5882.97874pt>
+<../portada.jpg, id=187, 4165.5625pt x 5882.97874pt>
 File: ../portada.jpg Graphic file (type jpg)
 <use ../portada.jpg>
 Package luatex.def Info: ../portada.jpg  used on input line 11.
 (luatex.def)             Requested size: 597.50787pt x 843.80899pt.
-<../../0-tex_resources/logo_upsin.png, id=192, 1927.4409pt x 903.6159pt>
+<../../0-tex_resources/logo_upsin.png, id=188, 1927.4409pt x 903.6159pt>
 File: ../../0-tex_resources/logo_upsin.png Graphic file (type png)
 <use ../../0-tex_resources/logo_upsin.png>
 Package luatex.def Info: ../../0-tex_resources/logo_upsin.png  used on input li
@@ -2146,12 +2191,20 @@ Underfull \hbox (badness 8170) in paragraph at lines 46--46
 ]
 Capítulo 1.
 (./01.tex
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [2
 
 
 ]
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 LaTeX Info: Redefining \. on input line 74.
@@ -2492,7 +2545,32 @@ LaTeX Info: Redefining \% on input line 40.
 
 
 ] (./0_respuestas.tex
-Underfull \vbox (badness 4819) has occurred while \output is active []
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+Missing character: There is no ^^H (U+0008) in font "name:IBM Plex Serif:mode=no
+de;script=latn;language=dflt;+tlig;"!
+
+Underfull \vbox (badness 6047) has occurred while \output is active []
 
  [40
 
@@ -2547,28 +2625,10 @@ Package natbib Warning: Empty `thebibliography' environment on input line 8.
 
 ) [50
 
-] (./0_Main.acr)
-No file 0_Main.sls.
-
-Package glossaries-extra Warning: Glossary `symbols' is missing on input line 4
-8.
-
+] (./0_Main.acr) (./0_Main.sls)
 LaTeX Info: Redefining \. on input line 48.
 LaTeX Info: Redefining \% on input line 48.
-[51]
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `lmtt' (encoding: TU).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
-
-Underfull \hbox (badness 10000) in paragraph at lines 48--48
-[]\TU/lmtt/m/n/10.95 \usepackage[automake]{glossaries-
- []
-
-[52] (./0_Main.gls)
-LaTeX Info: Redefining \. on input line 48.
-LaTeX Info: Redefining \% on input line 48.
- [53
+ [51] (./0_Main.gls) [52
 
 ] (./0_Main.aux
 LaTeX Info: Redefining \. on input line 21.
@@ -2583,51 +2643,50 @@ L3 programming layer <2026-01-19>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `0_Main.out' has not changed.
-(rerunfilecheck)             Checksum: 7DFB140C71F7521019EB762C2D35DD25;7342.
+(rerunfilecheck)             Checksum: 0E98BBB641753229CE62478B6201ECC0;7237.
 )
 
 Here is how much of LuaTeX's memory you used:
- 71554 strings out of 476076
+ 72027 strings out of 476076
  156559,3417909 words of node,token memory allocated
- 37831 words of node memory still in use:
-   421 hlist, 58 vlist, 88 rule, 142 disc, 39 local_par, 64 math, 823 glue, 161 
-kern, 104 penalty, 4 margin_kern, 840 glyph, 4323 attribute, 130 glue_spec, 2162
+ 37852 words of node memory still in use:
+   421 hlist, 58 vlist, 88 rule, 142 disc, 39 local_par, 64 math, 823 glue, 160 
+kern, 104 penalty, 4 margin_kern, 840 glyph, 4325 attribute, 134 glue_spec, 2163
  attribute_list, 16 write, 1146 pdf_literal, 7 pdf_dest, 9 pdf_action, 94 pdf_co
 lorstack, 5 pdf_setmatrix, 5 pdf_save, 5 pdf_restore nodes
-   avail lists: 1:2,2:4205,3:1464,4:258,5:827,6:68,7:6702,8:116,9:2371,10:19,11:
+   avail lists: 1:2,2:4202,3:1463,4:258,5:827,6:68,7:6702,8:116,9:2371,10:19,11:
 787,12:1
- 92056 multiletter control sequences out of 65536+600000
- 134 fonts using 14601607 bytes
+ 92485 multiletter control sequences out of 65536+600000
+ 133 fonts using 14475519 bytes
  129i,25n,130p,2616b,2607s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf-dist/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share
-/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSans-Italic.otf></usr/share/texmf-dis
-t/fonts/opentype/ibm/plex/IBMPlexSerif-Italic.otf></usr/share/texmf-dist/fonts/o
-pentype/ibm/plex/IBMPlexSans-Bold.otf></usr/share/texmf-dist/fonts/opentype/ibm/
-plex/IBMPlexSans-Regular.otf></usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMP
-lexSerif-Bold.otf></usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSerif-Re
-gular.otf></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr
-/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fonts/ty
-pe1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmmi5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pf
-b></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/te
-xmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmmi9.pfb></usr/share/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pf
-b></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/tex
-mf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texmf-dist/fonts/typ
-e1/public/amsfonts/cm/cmr7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfont
-s/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></u
-sr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-
-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/share/texmf-dist/fonts/type1
-/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></
-usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texmf-
-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on 0_Main.pdf (55 pages, 4768217 bytes).
+</usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSans-Italic.otf></usr/shar
+e/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSerif-Italic.otf></usr/share/texmf-d
+ist/fonts/opentype/ibm/plex/IBMPlexSans-Bold.otf></usr/share/texmf-dist/fonts/op
+entype/ibm/plex/IBMPlexSans-Regular.otf></usr/share/texmf-dist/fonts/opentype/ib
+m/plex/IBMPlexSerif-Bold.otf></usr/share/texmf-dist/fonts/opentype/ibm/plex/IBMP
+lexSerif-Regular.otf></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex1
+0.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr
+/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmmi5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmmi6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></u
+sr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></us
+r/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/c
+mr9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/s
+hare/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/share/texmf-dist/
+fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/c
+msy8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/s
+hare/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
+Output written on 0_Main.pdf (54 pages, 4761303 bytes).
 
-PDF statistics: 903 PDF objects out of 1000 (max. 8388607)
- 767 compressed objects within 8 object streams
- 286 named destinations out of 1000 (max. 1048576)
- 552 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 886 PDF objects out of 1000 (max. 8388607)
+ 754 compressed objects within 8 object streams
+ 283 named destinations out of 1000 (max. 1048576)
+ 544 words of extra memory for PDF output out of 10000 (max. 100000000)
 
