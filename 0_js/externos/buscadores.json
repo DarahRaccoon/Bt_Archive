@@ -11,9 +11,16 @@
       "etiquetas": ["general"]
     },
     {
+      "nombre": "Sci-Hub",
+      "url": "https://sci-hub.ru/index",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/7/73/Logo_sci-hub.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20210905233732",
+      "descripcion": "La \"biblioteca fantasma\" de artículos científicos más grande y utilizada del mundo. Obra de Alexandra Elbakyan",
+      "etiquetas": []
+    },
+    {
       "nombre": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "imagen": "https://cdn.semanticscholar.org/f9b8e7341641493f/img/homepage-background.svg",
+      "imagen": "https://cdn.prod.website-files.com/605236bb767e9a5bb229c63c/605274dd4af9b0ca8ac84182_s2-logo.svg",
       "descripcion": "Buscador general impulsado por IA.",
       "etiquetas": ["general"]
     },
@@ -34,30 +41,16 @@
     {
       "nombre": "Research Rabbit",
       "url": "https://app.researchrabbit.ai/",
-      "imagen": "https://cdn.brandfetch.io/idjk92T_BK/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1767762961239",
+      "imagen": "https://cdn.prod.website-files.com/68367775ca3b1655a71e1698/6882ee33a89d674e2219ed92_RR_logo_primary-p-500.png",
       "descripcion": "Mezcla entre buscador y gestor de referencias con una visualización gráfica de estudios que están relacionados entre sí.",
       "etiquetas": ["IA", "referencias relacionadas"]
     },
     {
       "nombre": "OpenEvidence",
       "url": "https://www.openevidence.com/",
-      "imagen": "https://cdn.brandfetch.io/idCUEIwImk/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1771745759586",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/OpenEvidence_logo.svg/960px-OpenEvidence_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260426134036",
       "descripcion": "Buscador impulsado por IA que recoge artículos de revistas médicas.",
       "etiquetas": ["IA", "medicina"]
-    },
-    {
-      "nombre": "Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AnnasArchive_Logo.svg/250px-AnnasArchive_Logo.svg.png",
-      "descripcion": "La biblioteca fantasma más grande del mundo. Libros y artículos científicos mediante DOI.",
-      "etiquetas": ["acceso libre", "artículos", "libros"]
-    },
-    {
-      "nombre": "Sci-Hub",
-      "url": "https://sci-hub.ru/index",
-      "imagen": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f7/Scihub_raven.png/60px-Scihub_raven.png",
-      "descripcion": "La biblioteca fantasma de artículos científicos más grande y utilizada.",
-      "etiquetas": ["acceso libre", "artículos"]
     }
   ]
 }

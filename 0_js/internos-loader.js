@@ -1,37 +1,25 @@
-// 0_js/extras-loader.js
+// 0_js/recursos-loader.js
 
 // Mapeo de categorías a archivos JSON
 const CATEGORIAS = {
-    'buscadores': 'buscadores.json',
-    'bases-datos': 'bases_datos.json',
-    'imagenes': 'imagenes.json',
-    'software': 'software.json',
-    'simuladores': 'simuladores.json',
-    'creadores': 'creadores.json',
-    'videos': 'videos.json'
+    'manuales': 'manuales.json',
+    'proyectos': 'proyectos.json'
 };
 
-// Nombres amigables para las categorías (para la URL)
+// Nombres amigables para las categorías
 const CATEGORIA_NOMBRES = {
-    'buscadores': 'Buscadores',
-    'bases-datos': 'Bases de datos',
-    'imagenes': 'Bancos de imágenes',
-    'software': 'Software',
-    'simuladores': 'Simuladores',
-    'creadores': 'Creadores de contenido',
-    'videos': 'Videos selectos'
+    'manuales': 'Manuales',
+    'proyectos': 'Proyectos'
 };
 
 // Íconos por categoría
 const CATEGORIA_ICONOS = {
-    'buscadores': 'fa-magnifying-glass',
-    'bases-datos': 'fa-database',
-    'imagenes': 'fa-images',
-    'software': 'fa-laptop-code',
-    'simuladores': 'fa-gears',
-    'creadores': 'fa-person-chalkboard',
-    'videos': 'fa-youtube'
+    'manuales': 'fa-book',
+    'proyectos': 'fa-flask'
 };
+
+// Categorías que usan layout horizontal (una por renglón)
+const CATEGORIAS_HORIZONTALES = ['manuales', 'proyectos'];
 
 let datosCargados = {};
 let categoriaActual = null;
@@ -45,7 +33,7 @@ async function cargarCategoria(categoriaKey) {
     }
     
     try {
-        const response = await fetch(`../0_js/extras/${CATEGORIAS[categoriaKey]}`);
+        const response = await fetch(`../0_js/internos/${CATEGORIAS[categoriaKey]}`);
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         datosCargados[categoriaKey] = data;
@@ -60,7 +48,7 @@ async function cargarCategoria(categoriaKey) {
  * Renderiza los items de una categoría en el contenido
  */
 function renderizarCategoria(data, categoriaKey) {
-    const container = document.getElementById('extras-content');
+    const container = document.getElementById('recursos-content');
     if (!data) {
         container.innerHTML = `
             <div class="main-content__header">
@@ -74,22 +62,21 @@ function renderizarCategoria(data, categoriaKey) {
         return;
     }
     
-    // Si la categoría es "videos", usar un renderizado especial con iframes
-    const esVideos = categoriaKey === 'videos';
+    // Determinar si es horizontal (manuales)
+    const esHorizontal = CATEGORIAS_HORIZONTALES.includes(categoriaKey);
+    
+    // Clases según el tipo
+    const cardClass = esHorizontal ? 'category-card--horizontal' : 'category-card';
+    const gridClass = esHorizontal ? 'category-grid--horizontal' : 'category-grid';
     
     let itemsHTML = data.items.map(item => {
-        if (esVideos) {
-            return `
-                <div class="category-card">
-                    <div class="category-card__video">
-                        <iframe src="https://www.youtube.com/embed/${item.videoId}" 
-                                title="${escapeHtml(item.nombre)}"
-                                frameborder="0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                                referrerpolicy="strict-origin-when-cross-origin" 
-                                allowfullscreen>
-                        </iframe>
-                    </div>
+        // Para horizontales, usamos grid-template-columns con imagen a la izquierda
+        return `
+            <div class="${cardClass}">
+                <div class="category-card__image">
+                    <img src="${item.imagen}" alt="${escapeHtml(item.nombre)}" loading="lazy" onerror="this.src='https://img.icons8.com/color/96/000000/document.png'">
+                </div>
+                <div class="category-card__body">
                     <h3 class="category-card__nombre">
                         <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" style="font-size:0.7rem;"></i></a>
                     </h3>
@@ -97,22 +84,20 @@ function renderizarCategoria(data, categoriaKey) {
                     <div class="category-card__etiquetas">
                         ${item.etiquetas.map(et => `<span class="category-card__etiqueta">${escapeHtml(et)}</span>`).join('')}
                     </div>
-                </div>
-            `;
-        }
-        
-        // Renderizado normal con imagen
-        return `
-            <div class="category-card">
-                <div class="category-card__image">
-                    <img src="${item.imagen}" alt="${escapeHtml(item.nombre)}" loading="lazy">
-                </div>
-                <h3 class="category-card__nombre">
-                    <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" style="font-size:0.7rem;"></i></a>
-                </h3>
-                <p class="category-card__descripcion">${escapeHtml(item.descripcion)}</p>
-                <div class="category-card__etiquetas">
-                    ${item.etiquetas.map(et => `<span class="category-card__etiqueta">${escapeHtml(et)}</span>`).join('')}
+                    ${item.url && item.url !== '#' ? `
+                        <div class="category-card__footer">
+                            <a href="${item.url}" class="btn btn--primary btn--smaller" target="_blank">
+                                <i class="fas fa-door-open"></i> Abrir
+                            </a>
+                            <a href="${item.url}" class="btn btn--secondary btn--smaller" download>
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                    ` : `
+                        <div class="category-card__footer">
+                            <span class="category-card__badge">Próximamente</span>
+                        </div>
+                    `}
                 </div>
             </div>
         `;
@@ -126,7 +111,7 @@ function renderizarCategoria(data, categoriaKey) {
             </h2>
             <p class="main-content__descripcion">${escapeHtml(data.descripcion)}</p>
         </div>
-        <div class="category-grid">
+        <div class="${gridClass}">
             ${itemsHTML}
         </div>
     `;
@@ -137,7 +122,7 @@ function renderizarCategoria(data, categoriaKey) {
  */
 async function seleccionarCategoria(categoriaKey, updateUrl = true) {
     // Actualizar estado visual del sidebar
-    document.querySelectorAll('#extras-sidebar-list .sidebar__item').forEach(el => {
+    document.querySelectorAll('#recursos-sidebar-list .sidebar__item').forEach(el => {
         el.classList.toggle('sidebar__item--active', el.dataset.categoria === categoriaKey);
     });
     
@@ -159,7 +144,7 @@ async function seleccionarCategoria(categoriaKey, updateUrl = true) {
  * Inicializa el sidebar con las categorías
  */
 function inicializarSidebar() {
-    const sidebar = document.getElementById('extras-sidebar-list');
+    const sidebar = document.getElementById('recursos-sidebar-list');
     if (!sidebar) return;
     
     // Limpiar sidebar
@@ -193,23 +178,22 @@ document.addEventListener('DOMContentLoaded', async function() {
     const urlParams = new URLSearchParams(window.location.search);
     const categoriaParam = urlParams.get('categoria');
     
-    let categoriaInicial = categoriaParam || 'buscadores';
+    let categoriaInicial = categoriaParam || 'manuales';
     
     // Validar que la categoría exista
     if (!CATEGORIA_NOMBRES[categoriaInicial]) {
-        categoriaInicial = 'buscadores';
+        categoriaInicial = 'manuales';
     }
     
     // Cargar la categoría inicial
     await seleccionarCategoria(categoriaInicial, false);
     
-    // Manejar navegación con el historial (botones atrás/adelante)
+    // Manejar navegación con el historial
     window.addEventListener('popstate', async function(event) {
         const state = event.state;
         if (state && state.categoria && CATEGORIA_NOMBRES[state.categoria]) {
             await seleccionarCategoria(state.categoria, false);
         } else {
-            // Si no hay estado, intentar leer de la URL
             const params = new URLSearchParams(window.location.search);
             const cat = params.get('categoria');
             if (cat && CATEGORIA_NOMBRES[cat]) {

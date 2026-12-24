@@ -29,12 +29,13 @@
                         <nav class="nav">
                             <ul class="nav__list">
                                 <li><a href="${BASE}/0_html/asignaturas.html" class="nav__link">Asignaturas</a></li>
-                                <li><a href="${BASE}/0_html/recursos.html" class="nav__link">Recursos</a></li>
-                                <li><a href="${BASE}/0_html/extras.html" class="nav__link">Extras</a></li>
-                                <li><a href="${BASE}/0_html/colaborar.html" class="nav__link">Colaborar</a></li>
+                                <li><a href="${BASE}/0_html/internos.html" class="nav__link">Internos</a></li>
+                                <li><a href="${BASE}/0_html/externos.html" class="nav__link">Externos</a></li>
                                 <li><a href="https://drive.google.com/drive/folders/1ylnkT1cZclkQx6U-h9yV3klgNi5hbAGD?usp=sharing" target="_blank" rel="noopener" class="nav__link" aria-label="Google Drive"><i class="fa-brands fa-google-drive"></i></a></li>
+                                    <li><span aria-hidden="true">|</span></li>
+                                <li><a href="${BASE}/0_html/colaborar.html" class="nav__link"><i class="fas fa-handshake"></i></a></li>
                                 <li><a href="${BASE}/0_html/licencia.html" class="nav__link" aria-label="Licencia"><i class="fa-brands fa-creative-commons"></i></a></li>
-                                <li><span aria-hidden="true">|</span></li>
+                                    <li><span aria-hidden="true">|</span></li>
                                 <li>
                                     <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
                                         <i class="fas ${isDark ? 'fa-sun' : 'fa-moon'}"></i>

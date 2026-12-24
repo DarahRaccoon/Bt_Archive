@@ -1315,24 +1315,31 @@ a {
    18. MODO OSCURO
    ============================================================ */
 
-/* --- Variables modo oscuro --- */
+/* --- Variables modo oscuro (Carbón orgánico con sutil matiz verde) --- */
 [data-theme="dark"] {
-    --color-background: #1a1e2a;
-    --color-text: #e8edf5;
-    --color-text-light: #cbd4e3;
-    --color-white: #2a3040;
-    --color-gray: #222736;
-    --color-gray-dark: #4a5268;
-    --color-primary: #6bbd6c;
-    --color-primary-light: #6bbd6c;
-    --color-secondary: #5c8cc7;
-    
-    --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.3);
-    --shadow-md: 0 6px 12px rgba(0, 0, 0, 0.4);
-    --shadow-lg: 0 15px 25px rgba(0, 0, 0, 0.5);
+    /* Superficies y fondos */
+    --color-background: #0f1411;   /* Fondo general */
+    --color-white:      #171e1a;   /* Tarjetas, header, sidebar (mantiene tu variable actual) */
+    --color-gray:       #202923;   /* Hovers, badges, bordes sutiles */
+    --color-gray-dark:  #38453d;   /* Bordes de inputs, placeholders */
+
+    /* Textos */
+    --color-text:       #e4ece7;   /* Blanco roto suave */
+    --color-text-light: #a3b3a9;   /* Gris verdoso legible */
+
+    /* Acentos equilibrados */
+    --color-primary:       #5ca861; /* Verde botánico */
+    --color-primary-light: #76c07b; /* Verde hover */
+    --color-secondary:     #7ea8d9; /* Azul sereno */
+    --color-accent:        #e5be5c; /* Dorado suave */
+
+    /* Sombras ajustadas para fondo oscuro */
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 6px 14px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 14px 28px rgba(0, 0, 0, 0.55);
 }
 
-/* --- Hero en modo oscuro (SIEMPRE claro) --- */
+/* --- Hero en modo oscuro (SIEMPRE texto claro sobre imagen) --- */
 [data-theme="dark"] .hero {
     color: #ffffff !important;
 }
@@ -1342,22 +1349,21 @@ a {
 }
 
 [data-theme="dark"] .hero__subtitle {
-    color: #f0f0f0 !important;
+    color: #e4ece7 !important;
 }
 
-/* --- Componentes en modo oscuro --- */
-[data-theme="dark"] .card {
+/* --- Suavizado sutil de fotografías en modo oscuro --- */
+[data-theme="dark"] .section-image img,
+[data-theme="dark"] .mag-item__media img,
+[data-theme="dark"] .category-card--horizontal .category-card__image img {
+    filter: brightness(0.88) contrast(1.05);
+}
+
+/* --- Header y secciones --- */
+[data-theme="dark"] .header {
     background-color: var(--color-white);
-    border-color: var(--color-gray);
-}
-
-[data-theme="dark"] .card:hover {
-    border-color: var(--color-primary);
-}
-
-[data-theme="dark"] .card--placeholder {
-    background-color: var(--color-gray);
-    border-color: var(--color-gray-dark);
+    border-bottom: 1px solid var(--color-gray);
+    box-shadow: var(--shadow-sm);
 }
 
 [data-theme="dark"] .section-light {
@@ -1365,18 +1371,74 @@ a {
 }
 
 [data-theme="dark"] .section-gray {
-    background-color: var(--color-gray);
+    background-color: #131915;
 }
 
-[data-theme="dark"] .header {
+[data-theme="dark"] .section-dark {
+    background-color: #162438;
+    color: #e4ece7;
+}
+
+[data-theme="dark"] .section-primary {
+    background-color: #214623;
+    color: #e4ece7;
+}
+
+[data-theme="dark"] .section-dark .section-header__title,
+[data-theme="dark"] .section-primary .section-header__title {
+    color: #e4ece7;
+}
+
+[data-theme="dark"] .section-dark .section-header__subtitle,
+[data-theme="dark"] .section-primary .section-header__subtitle {
+    color: #cbd6cf;
+}
+
+/* --- Tarjetas (con bordes finos para mejor elevación) --- */
+[data-theme="dark"] .card,
+[data-theme="dark"] .category-card,
+[data-theme="dark"] .category-card--horizontal,
+[data-theme="dark"] .license-content {
     background-color: var(--color-white);
-    box-shadow: var(--shadow-sm);
+    border: 1px solid #26312a;
 }
 
+[data-theme="dark"] .card:hover,
+[data-theme="dark"] .category-card:hover,
+[data-theme="dark"] .category-card--horizontal:hover {
+    border-color: var(--color-primary);
+    background-color: #1b241f;
+}
+
+[data-theme="dark"] .card--dark {
+    background-color: #162438;
+    border-color: #253b59;
+    color: #e4ece7;
+}
+
+[data-theme="dark"] .card--dark .card__title {
+    color: #e4ece7;
+}
+
+[data-theme="dark"] .card--dark .card__text {
+    color: #cbd6cf;
+}
+
+[data-theme="dark"] .card--placeholder {
+    background-color: #141a16;
+    border-color: var(--color-gray-dark);
+}
+
+/* --- Sidebar y Playlist de videos --- */
 [data-theme="dark"] .sidebar,
 [data-theme="dark"] .video-playlist__sidebar,
 [data-theme="dark"] .video-playlist__player {
     background-color: var(--color-white);
+    border: 1px solid #26312a;
+}
+
+[data-theme="dark"] .sidebar__title {
+    border-bottom-color: var(--color-gray);
 }
 
 [data-theme="dark"] .sidebar__item:hover,
@@ -1390,60 +1452,79 @@ a {
     border-bottom-color: var(--color-gray);
 }
 
-[data-theme="dark"] .category-card {
-    background-color: var(--color-white);
-}
-
-[data-theme="dark"] .category-card--horizontal {
-    background-color: var(--color-white);
-    border-color: var(--color-gray);
-}
-
-[data-theme="dark"] .license-content {
-    background-color: var(--color-white);
-}
-
+/* --- Otros componentes --- */
 [data-theme="dark"] .contact-list__item {
-    background-color: var(--color-gray);
+    background-color: var(--color-white);
+    border-color: var(--color-primary);
+    color: var(--color-primary-light);
+}
+
+[data-theme="dark"] .contact-list__item:hover {
+    background-color: var(--color-primary);
+    color: #0d140f;
 }
 
 [data-theme="dark"] .featured-box {
-    background-color: #1e3c72;
+    background-color: #162438;
+    color: #dddddd;
+    border: 1px solid #253b59;
 }
 
-[data-theme="dark"] .btn--outline {
-    border-color: var(--color-primary);
-    color: var(--color-primary);
+[data-theme="dark"] .featured-box--primary {
+    background-color: #1d3b1f;
+    border: 1px solid #2e5930;
 }
 
-[data-theme="dark"] .btn--outline:hover {
+/* --- Botones en modo oscuro --- */
+[data-theme="dark"] .btn--primary,
+[data-theme="dark"] .btn--card {
     background-color: var(--color-primary);
-    color: #1a1e2a;
+    color: #0d140f;
 }
 
-[data-theme="dark"] .btn--secondary {
+[data-theme="dark"] .btn--primary:hover,
+[data-theme="dark"] .btn--card:hover {
+    background-color: transparent;
     color: var(--color-primary-light);
     border-color: var(--color-primary-light);
 }
 
+[data-theme="dark"] .btn--secondary {
+    color: var(--color-primary-light);
+    border-color: var(--color-primary);
+}
+
 [data-theme="dark"] .btn--secondary:hover {
     background-color: var(--color-primary);
-    color: #1a1e2a;
+    color: #0d140f;
     border-color: var(--color-primary);
 }
 
-[data-theme="dark"] .btn--primary {
-    color: #1a1e2a;
-}
-
-[data-theme="dark"] .btn--primary:hover {
-    background-color: transparent;
-    color: var(--color-primary);
+[data-theme="dark"] .btn--outline {
     border-color: var(--color-primary);
+    color: var(--color-primary-light);
 }
 
+[data-theme="dark"] .btn--outline:hover {
+    background-color: var(--color-primary);
+    color: #0d140f;
+}
+
+[data-theme="dark"] .btn--accent {
+    background-color: var(--color-accent);
+    color: #17140b;
+}
+
+[data-theme="dark"] .btn--accent:hover {
+    background-color: var(--color-primary);
+    color: #0d140f;
+}
+
+/* --- Footer y Logo --- */
 [data-theme="dark"] .footer {
-    background-color: #0d1117;
+    background-color: #0a0e0c;
+    border-top: 1px solid var(--color-gray);
+    color: #cbd6cf;
 }
 
 [data-theme="dark"] .footer__link {
@@ -1451,31 +1532,43 @@ a {
 }
 
 [data-theme="dark"] .logo__text {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    background: linear-gradient(135deg, var(--color-primary-light), var(--color-secondary));
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
 }
 
-/* --- Buscador en modo oscuro --- */
-[data-theme="dark"] #searchInput {
+/* --- Buscadores (general e inicio) en modo oscuro --- */
+[data-theme="dark"] #searchInput,
+[data-theme="dark"] .home-search input {
     background-color: var(--color-white);
     color: var(--color-text);
-    border-color: var(--color-gray);
+    border-color: var(--color-gray-dark);
 }
 
-[data-theme="dark"] #searchInput:focus {
+[data-theme="dark"] #searchInput:focus,
+[data-theme="dark"] .home-search input:focus {
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(107, 189, 108, 0.3);
+    box-shadow: 0 0 0 3px rgba(92, 168, 97, 0.25);
 }
 
-[data-theme="dark"] #searchResults {
+[data-theme="dark"] #searchResults,
+[data-theme="dark"] .home-search__results {
     background-color: var(--color-white);
-    border-color: var(--color-gray);
+    border-color: #26312a;
 }
 
-[data-theme="dark"] #searchResults div {
+[data-theme="dark"] #searchResults div,
+[data-theme="dark"] .home-search__results a {
     border-bottom-color: var(--color-gray);
+}
+
+/* --- Líneas divisorias del Magazine Layout (inicio) --- */
+[data-theme="dark"] .home-intro,
+[data-theme="dark"] .mag-item--featured,
+[data-theme="dark"] .mag-grid,
+[data-theme="dark"] .mag-grid .mag-item + .mag-item {
+    border-color: var(--color-gray);
 }
 
 /* --- Botón de cambio de tema --- */
@@ -1494,7 +1587,7 @@ a {
     transform: rotate(30deg);
 }
 
-/* --- Transición selectiva solo en contenedores base al cambiar tema --- */
+/* --- Transición selectiva al cambiar tema --- */
 body,
 .header,
 .footer,

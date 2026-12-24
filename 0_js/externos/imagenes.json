@@ -6,7 +6,7 @@
     {
       "nombre": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/Main_Page",
-      "imagen": "https://commons.wikimedia.org/static/images/icons/commonswiki.svg",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Commons_logo_Spanish_horizontal_in_colour.svg/960px-Wikimedia_Commons_logo_Spanish_horizontal_in_colour.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250506222621",
       "descripcion": "Recoge todas las imágenes de la Wikipedia.",
       "etiquetas": ["fotografías", "íconos", "general"]
     },
@@ -41,7 +41,7 @@
     {
       "nombre": "SciDraw",
       "url": "https://scidraw.io/",
-      "imagen": "https://scidraw.io/static/images/logo_V1.svg",
+      "imagen": "https://scidraw.io/logo.svg",
       "descripcion": "Repositorio abierto con imágenes de animales, equipos de laboratorio y más.",
       "etiquetas": ["laboratorio", "biología", "íconos"]
     },
@@ -49,7 +49,7 @@
       "nombre": "Chemix",
       "url": "https://chemix.org/",
       "imagen": "https://chemix.org/images/192.png",
-      "descripcion": "Crea representaciones de experimentos de química.",
+      "descripcion": "Editor online que permite crear representaciones de experimentos de laboratorio.",
       "etiquetas": ["química"]
     }
   ]
