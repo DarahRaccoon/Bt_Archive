@@ -35,33 +35,17 @@
         <section id="resumenes" class="section section-light">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-header__title"><i class="fa-solid fa-book-open"></i> Asignaturas disponibles</h2>
-                    <p class="section-header__subtitle">Puedes acceder a los recursos de cada asignatura en las siguientes tarjetas o revisar todos los archivos recopilados en una sola carpeta de Drive por medio del enlace a continuación.</p>
-                </div>
+	                <h2 class="section-header__title">
+		                <i class="fa-solid fa-book-open"></i> Asignaturas disponibles</h2>
+		                <p class="section-header__subtitle">Puedes acceder a los recursos de cada asignatura en las siguientes tarjetas o revisar todos los archivos recopilado en un sola carpeta e Drive por medio del enlace a continuación.</p>
+		            </div>
 
-                <!-- Enlace directo a la carpeta principal de Drive -->
-                <div style="text-align: center; margin-bottom: 2rem;">
-                    <a href="https://drive.google.com/drive/folders/1ylnkT1cZclkQx6U-h9yV3klgNi5hbAGD?usp=sharing" class="btn btn--outline" target="_blank">
-                        <i class="fab fa-google-drive"></i> Acceder a Google Drive
-                    </a>
-                </div>
-                
-                <!-- Buscador de asignaturas -->
-                <div style="margin-bottom: 2rem;">
-                    <div style="max-width: 500px; margin: 0 auto; position: relative;">
-                        <input type="text" id="searchInput" placeholder="🔍 Buscar asignatura..." 
-                            style="width: 100%; padding: 0.75rem 1rem; border: 2px solid var(--color-gray); 
-                                    border-radius: 50px; font-size: 1rem; background: var(--color-white); 
-                                    color: var(--color-text); transition: all 0.3s ease;">
-                    </div>
-                    <div style="text-align: center; margin-top: 0.5rem; color: var(--color-text-light); font-size: 0.9rem;">
-                        <span id="filterCount">Mostrando todas las asignaturas</span>
-                        <span style="margin: 0 0.5rem;">·</span>
-                        <button id="clearSearch" style="background: none; border: none; color: var(--color-primary); cursor: pointer; font-weight: 600;">
-                            <i class="fas fa-times"></i> Limpiar
-                        </button>
-                    </div>
-                </div>
+		            <!-- Enlace directo a la carpeta principal de Drive -->
+		            <div style="text-align: center; margin-bottom: 2rem;">
+		                <a href="https://drive.google.com/drive/folders/1ylnkT1cZclkQx6U-h9yV3klgNi5hbAGD?usp=sharing" class="btn btn--outline" target="_blank">
+		                    <i class="fab fa-google-drive"></i> Acceder a Google Drive
+		                </a>
+		            </div>
 
                 <!-- Contenedor donde se generarán dinámicamente las tarjetas -->
                 <div id="cards-container" class="grid grid--auto-fit">
