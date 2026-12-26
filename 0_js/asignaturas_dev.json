@@ -156,21 +156,21 @@
           "autor": "Kurzgesagt",
           "descripcion": "Conoce al Lyssavirus, el virus más mortal de la Tierra",
           "url": "https://youtu.be/IJzIo_tEL14",
-          "embedUrl": "https://youtu.be/IJzIo_tEL14" 
+          "embedUrl": "https://youtu.be/IJzIo_tEL14"
         },
         {
           "titulo": "Este virus no debería existir (pero existe)",
           "autor": "Kurzgesagt",
           "descripcion": "Conoce estos virus extraños que desafían todo lo conocido por la ciencia",
           "url": "https://youtu.be/dqKlS4p-7sw",
-          "embedUrl": "https://youtu.be/dqKlS4p-7sw" 
+          "embedUrl": "https://youtu.be/dqKlS4p-7sw"
         },
         {
           "titulo": "El ser más mortífero de nuestro planeta - Bacteriófagos",
           "autor": "Kurzgesagt",
           "descripcion": "Conoce a estos interesantes seres que dominan el mundo microbiano, así como sus aplicaciones",
           "url": "https://youtu.be/wNjrJW6-t1o",
-          "embedUrl": "https://youtu.be/wNjrJW6-t1o" 
+          "embedUrl": "https://youtu.be/wNjrJW6-t1o"
         }
       ],
       "recursosExtra": {
@@ -193,14 +193,14 @@
           "autor": "Quantum Fracture",
           "descripcion": "Aprende las leyes básicas de la termodinámica a través de este corto video",
           "url": "https://youtu.be/Bvfn6eUhUAc",
-          "embedUrl": "https://www.youtube.com/embed/Bvfn6eUhUAc?si=iApbT4iB9NLGs9p1" 
+          "embedUrl": "https://www.youtube.com/embed/Bvfn6eUhUAc?si=iApbT4iB9NLGs9p1"
         },
-{
+        {
           "titulo": "Pocos entienden esto de la física moderna",
           "autor": "Veritasium",
           "descripcion": "El concepto de la entropía visto desde otro ángulo",
           "url": "https://youtu.be/hRLMIFZWqnw",
-          "embedUrl": "https://www.youtube.com/embed/hRLMIFZWqnw?si=0jPrrJMGaaMqdD1U" 
+          "embedUrl": "https://www.youtube.com/embed/hRLMIFZWqnw?si=0jPrrJMGaaMqdD1U"
         }
       ],
       "recursosExtra": {
@@ -223,28 +223,51 @@
           "autor": "Kurzgesagt",
           "descripcion": "Descripción general y rápida del funcionamiento del sistema inmune",
           "url": "https://youtu.be/8t84ETH_tk8",
-          "embedUrl": "https://youtu.be/8t84ETH_tk8" 
+          "embedUrl": "https://youtu.be/8t84ETH_tk8"
         },
         {
           "titulo": "Microbombas en la sangre: El sistema del complemento",
           "autor": "Kurzgesagt",
           "descripcion": "Conoce una de los principales herramientas del sistema inmune para proteger al cuerpo humano",
           "url": "https://youtu.be/_fc66imLhUU",
-          "embedUrl": "https://youtu.be/_fc66imLhUU" 
+          "embedUrl": "https://youtu.be/_fc66imLhUU"
         },
         {
           "titulo": "Cómo los caballos salvan a los humanos de las serpientes",
           "autor": "Veritasium",
           "descripcion": "Explora a las serpientes, sus venenos y el cómo se realizan los antídotos a estos",
           "url": "https://youtu.be/BKiRZjO1sL4",
-          "embedUrl": "https://youtu.be/BKiRZjO1sL4" 
+          "embedUrl": "https://youtu.be/BKiRZjO1sL4"
         },
         {
           "titulo": "Los efectos secundarios de las vacunas: ¿tienen mucho riesgo?",
           "autor": "Kurzgesagt",
           "descripcion": "Conoce cómo, a pesar de los efectos secundarios de estas, las vacunas son grandes herramientas para la salud humana",
           "url": "https://youtu.be/tWrk30zMRoo",
-          "embedUrl": "https://youtu.be/tWrk30zMRoo" 
+          "embedUrl": "https://youtu.be/tWrk30zMRoo"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "5-Tópicos de biotecnología",
+      "nombre": "Tópicos de biotecnología",
+      "cuatrimestre": 5,
+      "icono": "fa-seedling",
+      "descripcion": "Panorama general de las principales áreas de aplicación de la biotecnología",
+      "rutaResumen": "asignaturas/5-Tópicos de biotecnología/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/5-Tópicos de biotecnología/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/5 - Tópicos de biotecnología.pdf",
+      "portada": "asignaturas/5-Tópicos de biotecnología/portada.jpg",
+      "videos": [
+        {
+          "titulo": " ¿De qué está hecha tu SANGRE? ",
+          "autor": "La Hiperactina",
+          "descripcion": "Explora la composición de la sangre y su importancia en el cuerpo humano",
+          "url": "https://www.youtube.com/watch?v=KwH-BSsVI4A",
+          "embedUrl": "https://www.youtube.com/embed/KwH-BSsVI4A?si=SDdtH1B7PNbVSyNr"
         }
       ],
       "recursosExtra": {
@@ -267,14 +290,14 @@
           "autor": "Kurzgesagt",
           "descripcion": "Conoce el problema que está generando el abuso de antibióticos en el mundo",
           "url": "https://youtu.be/NmT-KCK4iw8",
-          "embedUrl": "https://youtu.be/NmT-KCK4iw8" 
+          "embedUrl": "https://youtu.be/NmT-KCK4iw8"
         },
         {
           "titulo": "¿Los transgénicos son buenos o malos? La ingeniería genética y la comida",
           "autor": "Kurzgesagt",
           "descripcion": "Conoce los diferentes puntos de vista acerca de los Organismos Genéticamente Modificados (OGM)",
           "url": "https://youtu.be/fi1h2E835ig",
-          "embedUrl": "https://youtu.be/fi1h2E835ig" 
+          "embedUrl": "https://youtu.be/fi1h2E835ig"
         }
       ],
       "recursosExtra": {

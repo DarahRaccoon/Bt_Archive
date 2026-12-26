@@ -4,10 +4,10 @@
     \GlosarioInp
     \begin{document}
     \chapter{Técnicas de amplificación de ácidos nucléicos}
-\fi
+\fi\mTOC
 
     
-    \input{images/0_tikzset_PCRs}
+    \input{../images/0_tikzset_PCRs}
 
 
 \section{Ensayos de amplificación: RAPD}
@@ -31,7 +31,7 @@ El objetivo principal de la técnica \acrshort{rapd} es la detección de polimor
 
 \begin{figure}
     \centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_de_rapd}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_de_rapd}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica \acrshort{rapd}}
     \label{fig:esquema_de_rapd}
@@ -46,7 +46,7 @@ El procedimiento general consta de los siguientes pasos \citep{kumariRandomlyAmp
     \item \emph{Análisis de datos}: El patrón de bandas obtenido en el gel se documenta y compara entre muestras. La presencia o ausencia de bandas se utiliza para comparar la similitud genética entre muestras y encontrar aquellas que tengan polimorfismos.
 \end{enumerate}
 
-    \input{tables/tab:ventajas_desventajas_rapd}
+    \input{../tables/tab:ventajas_desventajas_rapd}
 
     
     
@@ -74,7 +74,7 @@ El objetivo del \acrshort{rflp} es detectar variaciones en la secuencia de ADN e
 
 \begin{figure}
     \centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_de_rflp}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_de_rflp}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica \acrshort{rflp}}
     \label{fig:esquema_de_rflp}
@@ -90,7 +90,7 @@ El procedimiento general consta de los siguientes pasos \citep{tarachApplication
     \item \emph{Visualización}: Los fragmentos se visualizan mediante tinción con bromuro de etidio para comparar los patrones de bandas entre muestras e identificar diferencias que indiquen polimorfismos, tales como bandas de diferentes tamaños o diferencias de presencia/ausencia de bandas entre muestras.
 \end{enumerate}
 
-    \input{tables/tab:ventajas_desventajas_rflp}
+    \input{../tables/tab:ventajas_desventajas_rflp}
 
     
 
@@ -148,7 +148,7 @@ El procedimiento general consta de los siguientes pasos \citep{maoPrinciplesDigi
 
 \begin{figure}
     \centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_de_dpcr}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_de_dpcr}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica \acrshort{dpcr}}
     \label{fig}:
@@ -164,7 +164,7 @@ El procedimiento general consta de los siguientes pasos \citep{maoPrinciplesDigi
 
 % Redacción de ventajas y desventajas
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_dpcr}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_dpcr}
 
 \resumebox{dato}{\acrshort{dpcr} en el análisis de bioindicadores en acuacultura\citep{oladiDigitalPCRAssays2026}}{
     El análisis de la salud de algún ecosistema impactado por actividades acuícolas es usualmente llevado a cabo mediante indicadores ambientales como el \acrfull{iqi}, sin embargo, estos suelen conllevar métodologías tardadas y costosas. Gracias a la cuantificación tan precisa de la \acrshort{dpcr}, algunose estudios han podido avanzar en la validación del uso de \acrfull{asv} como biondicadores, ofreciendo un método más rápido para evaluar la salud de una zona dada.
@@ -192,7 +192,7 @@ La primera generación de secuenciación comprende dos métodos desarrollados a 
 \subsubsection{Maxam-Gilbert}
 
 \begin{figure}\centering
-    \includegraphics[width=\linewidth]{images/fig:ilustracion_secuenciacion_g1_maxam}
+    \includegraphics[width=\linewidth]{../images/fig:ilustracion_secuenciacion_g1_maxam}
     \rule{\linewidth}{0.5pt}
     \caption{Representación gráfica de la metodología seguida en la técnica de secuenciación Maxam-Gilbert. La amplificación marcada es situacional\citep{erenDNASequencingMethods2022}.}
     \label{fig:ilustracion_secuenciacion_g1_maxam}
@@ -216,7 +216,7 @@ El fundamento de esta técnica radica en que los agentes de marcado y la piperid
 Un detalle a tener en cuenta es que estos compuestos no están diseñados para detenerse una vez rompen la molécula de ADN de la forma en que nos interesa, por lo que para evitar que sigan actuando sobre los fragmentos marcados es importante hacer que la reacción dure poco y que los reactivos estén en concentraciones bajas, de no ser así, los reactivos degradarían las moléculas de ADN de interés a fragmentos que ya no son representativos de la secuencia original, imposibilitando la secuenciación.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g1_maxam}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g1_maxam}}
     \rule{\linewidth}{0.5pt}
     \caption{Metodología general de la técnica de secuenciación de Maxam-Gilbert}
     \label{fig:esquema_secuenciacion_g1_maxam}
@@ -235,7 +235,7 @@ Una metodología más general y resumida de esta técnica consistiría pues en l
 
 La técnica, como cualquier otra, presenta sus ventajas y desventajas (\autoref{tab:ventajas_desventajas_secuenciacion_maxam}). Por varias de sus desventajas no suele ser tan utilizada hoy día.
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_maxam}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_maxam}
 
 
 
@@ -244,14 +244,14 @@ La técnica, como cualquier otra, presenta sus ventajas y desventajas (\autoref{
 
 \begin{figure}
     \begin{subfigure}[t]{0.485\linewidth}
-        \includegraphics[width=\linewidth]{images/fig:ilustracion_secuenciacion_g1_sanger1}
+        \includegraphics[width=\linewidth]{../images/fig:ilustracion_secuenciacion_g1_sanger1}
         \rule{\linewidth}{0.5pt}
         \caption{Técnica Sanger clásica}
         \label{fig:ilustracion_secuenciacion_g1_sanger1}
     \end{subfigure}
     \hfill
     \begin{subfigure}[t]{0.485\linewidth}
-        \includegraphics[width=\linewidth]{images/fig:ilustracion_secuenciacion_g1_sanger2}
+        \includegraphics[width=\linewidth]{../images/fig:ilustracion_secuenciacion_g1_sanger2}
         \rule{\linewidth}{0.5pt}
         \caption{Técnica Sanger con fluorescencia}
         \label{fig:ilustracion_secuenciacion_g1_sanger2}
@@ -271,7 +271,7 @@ El procedimiento de la técnica Sanger es similar a la de Maxam, pues ambos busc
 Con el tiempo, los \acrshort{ddntps} se marcaron con fluoróforos de distintos colores, permitiendo la reacción en un solo tubo y la automatización (\autoref{fig:secuenciacion_1g_sanger2}). De entre las dos formas de la técnica Sanger, esta que usa fluoróforos es el estándar \citep{erenDNASequencingMethods2022}.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g1_sanger}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g1_sanger}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de secuenciación de Sanger}
     \label{fig:esquema_secuenciacion_g1_sanger}
@@ -288,7 +288,7 @@ La metodología general de esta técnica es:
     \item \emph{Lectura de la secuencia}: El orden de los picos de fluorescencia revela la secuencia.
 \end{itemize}
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_sanger}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_sanger}
 
 
 
@@ -303,7 +303,7 @@ La segunda generación, también llamada \acrfull{ngs}, permite secuenciar millo
 La secuenciación por síntesis (SBS) con terminadores reversibles utiliza \acrshort{dntps} marcados con fluoróforos y un grupo bloqueante en el extremo $3^{\prime}$. En cada ciclo se incorpora un solo nucleótido, se lava, se detecta la fluorescencia y se desbloquea el grupo $3^{\prime}$ para permitir el siguiente ciclo. Es la plataforma más utilizada por su alta precisión y rendimiento \citep{erenDNASequencingMethods2022}.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g2_illumina}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g2_illumina}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de secuenciación Illumina}
     \label{fig:esquema_secuenciacion_g2_illumina}
@@ -320,7 +320,7 @@ La metodología general de esta técnica es:
     \item \emph{Lectura de la secuencia}: Las imágenes de fluorescencia de cada ciclo se procesan para identificar la base incorporada en cada grupo
 \end{itemize}
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_illumina}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_illumina}
 
 
 
@@ -330,7 +330,7 @@ La metodología general de esta técnica es:
 La secuenciación por semiconductor detecta la liberación de protones (\ce{H+}) cuando se incorpora un nucleótido. El cambio de pH se mide con un sensor semiconductor, que lo convierte en una señal eléctrica. No requiere óptica, lo que reduce costos y tiempo \citep{erenDNASequencingMethods2022}.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g2_ion}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g2_ion}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de secuenciación Ion Torrent}
     \label{fig:esquema_secuenciacion_g2_ion}
@@ -347,7 +347,7 @@ La metodología general de esta técnica es:
     \item \emph{Lectura de la secuencia}: La señal eléctrica de cada pocillo en cada ciclo revela la base incorporada
 \end{itemize}
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_ion}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_ion}
     
     
 
@@ -357,7 +357,7 @@ La metodología general de esta técnica es:
 La plataforma Roche 454 utiliza como base la pirosecuenciación, la cual es una técnica que se basa en sintetizar nucleótidos que, junto con otros reactivos y enzimas incluidos en el proceso, hacen que se libere luz cuando se une un nucleótido, lo cual se puede detectar con una cámara. Cada tipo de nucleótido se va añadiendo secuencialmente, o sea, uno por ciclo, lo que permite saber la secuencia del ADN. La altura del pico de medición es proporcional al número de nucleótidos incorporados \citep{erenDNASequencingMethods2022}.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g2_roche}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g2_roche}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de secuenciación Roche 454}
     \label{fig:esquema_secuenciacion_g2_roche}
@@ -373,7 +373,7 @@ La metodología general de esta técnica es:
     \item \emph{Lectura de secuencia}: El patrón de picos y la altura de cada pico en cada ciclo revela la secuencia del fragmento
 \end{itemize}
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_roche}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_roche}
 
 
 
@@ -383,7 +383,7 @@ La metodología general de esta técnica es:
 La secuenciación por ligación utiliza una ADN ligasa y sondas marcadas con fluoróforos. La lectura se basa en la ligación secuencial de sondas, no en la polimerización. Cada ciclo de ligación revela información sobre dos bases a la vez mediante un código de colores \citep{erenDNASequencingMethods2022}.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g2_solid}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g2_solid}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de secuenciación SOLiD}
     \label{fig:esquema_secuenciacion_g2_solid}
@@ -400,7 +400,7 @@ La metodología general de esta técnica es:
     \item \emph{Lectura de la secuencia}: La combinación de colores de cada ciclo permite reconstruir la secuencia.
 \end{itemize}
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_solid}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_solid}
 
 
 
@@ -416,7 +416,7 @@ La tercera generación, también llamada \textit{long-read sequencing}, permite 
 La tecnología \acrfull{smrt}\footnote{En inglés ``Single Molecule Real-Time''} utiliza una polimerasa inmovilizada en el fondo de un pocillo nanométrico, y a medida que la polimerasa incorpora nucleótidos marcados con fluoróforos, se emite una señal luminosa que se detecta en tiempo real. El ADN de interés se puede  convertir en la molécula circular para que la polimerasa lo lea en repetidas ocasiones, generando algo llamado \acrfull{ccs}\footnote{En ingles ``Circular Consensus Sequencing''}, lo que que aumenta la precisión de la secuenciación \citep{erenDNASequencingMethods2022}.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g3_pacific}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g3_pacific}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de secuenciación PacBio}
     \label{fig:esquema_secuenciacion_g3_pacific}
@@ -432,7 +432,7 @@ La metodología general de esta técnica es:
     \item \emph{Lectura de la secuencia}: La secuencia se deduce a partir de las señales luminosas de cada incorporación.
 \end{itemize}
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_pacific}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_pacific}
 
 
 
@@ -442,7 +442,7 @@ La metodología general de esta técnica es:
 Utiliza un nanoporo proteico insertado en una membrana que es a su vez atravesado por una corriente iónica. Cuando una hebra de ADN atraviesa el poro, cada base produce una interrupción característica de la corriente la cual puede ser interpretada por un algoritmo para determinar la secuencia. Esta técnica no requiere amplificación ni enzimas, y los equipos son incluso portátiles \citep{erenDNASequencingMethods2022}.
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_secuenciacion_g3_oxford}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_secuenciacion_g3_oxford}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de secuenciación ONT}
     \label{fig:esquema_secuenciacion_g3_oxford}
@@ -457,7 +457,7 @@ La metodología general de esta técnica es:
     \item \emph{Detección e interpretación de cambios en la corriente}: Cada base produce una interrupción característica en la corriente del poro que un algoritmo interpreta para determinar la secuencia
 \end{itemize}
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_oxford}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_oxford}
 
 
 
@@ -479,7 +479,7 @@ Los microarreglos utilizan secuencias de ADN o ARN que son complementarias a la 
 Los microarreglos están construidos como portaobjetos de vidrio con compartimentos construidos en su superficie. Dentro de estos compartimentos las sondas se depositan, lo cual puede hacerse al construirlas ahí mismo (método \textit{in situ}) o depositadas. Un punto clave para el funcionamiento de la técnica es que se conoce la posición de cada sonda \citep{govindarajanMicroarrayItsApplications2012,jaksikMicroarrayExperimentsFactors2015}.
 
 \marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
-    \includegraphics[width=\linewidth]{images/fig:creacion_de_microarreglos_in_situ}
+    \includegraphics[width=\linewidth]{../images/fig:creacion_de_microarreglos_in_situ}
     \rule{\linewidth}{0.5pt}
     \caption{Generalización del proceso de construcción de sondas mediante fotolitografía (metodo \textit{in situ})\citep{fodorLightDirectedSpatiallyAddressable1991}}
 \end{figure}\end{minipage}}
@@ -503,7 +503,7 @@ El objetivo principal de los microarreglos es el poder analizar miles de molécu
 El procedimiento general consta de los siguientes pasos \citep{jaksikMicroarrayExperimentsFactors2015}:
 
 \begin{figure}\centering
-    \resizebox{\linewidth}{!}{\input{images/fig:esquema_de_microarreglos}}
+    \resizebox{\linewidth}{!}{\input{../images/fig:esquema_de_microarreglos}}
     \rule{\linewidth}{0.5pt}
     \caption{Esquema metodológico de la técnica de microarreglos}
     \label{fig:esquema_de_microarreglos}
@@ -524,7 +524,7 @@ El procedimiento general consta de los siguientes pasos \citep{jaksikMicroarrayE
 
 % Redacción de ventajas y desventajas
 
-    \input{tables/tab:ventajas_desventajas_secuenciacion_microarreglos}
+    \input{../tables/tab:ventajas_desventajas_secuenciacion_microarreglos}
 
     
 
