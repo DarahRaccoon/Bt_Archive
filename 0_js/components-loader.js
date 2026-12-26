@@ -22,20 +22,19 @@
                 <header class="header">
                     <div class="container header__container">
                         <div class="logo">
-                            <a href="${BASE}/index.html" class="nav__link">
-                                <h1>🧬 <span class="logo__text">BT_Archive</span></h1>
+                            <a href="${BASE}/index.html" class="logo__link" aria-label="BT_Archive — Inicio">
+                                <span class="logo__emoji" aria-hidden="true">🧬</span>
+                                <span class="logo__text">BT_Archive</span>
                             </a>
                         </div>
                         <nav class="nav">
                             <ul class="nav__list">
                                 <li><a href="${BASE}/0_html/asignaturas.html" class="nav__link">Asignaturas</a></li>
-                                <li><a href="${BASE}/0_html/internos.html" class="nav__link">Internos</a></li>
-                                <li><a href="${BASE}/0_html/externos.html" class="nav__link">Externos</a></li>
-                                <li><a href="https://drive.google.com/drive/folders/1ylnkT1cZclkQx6U-h9yV3klgNi5hbAGD?usp=sharing" target="_blank" rel="noopener" class="nav__link" aria-label="Google Drive"><i class="fa-brands fa-google-drive"></i></a></li>
-                                    <li><span aria-hidden="true">|</span></li>
-                                <li><a href="${BASE}/0_html/colaborar.html" class="nav__link"><i class="fas fa-handshake"></i></a></li>
+                                <li><a href="${BASE}/0_html/internos.html" class="nav__link">Rec. Internos</a></li>
+                                <li><a href="${BASE}/0_html/externos.html" class="nav__link">Rec. Externos</a></li>
+                                <li><a href="${BASE}/0_html/colaborar.html" class="nav__link">Colaborar</a></li>
                                 <li><a href="${BASE}/0_html/licencia.html" class="nav__link" aria-label="Licencia"><i class="fa-brands fa-creative-commons"></i></a></li>
-                                    <li><span aria-hidden="true">|</span></li>
+                                    <li class="nav__divider" aria-hidden="true">|</li>
                                 <li>
                                     <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
                                         <i class="fas ${isDark ? 'fa-sun' : 'fa-moon'}"></i>
@@ -82,7 +81,7 @@
                         </div>
                         <div class="footer__license">
                             <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">
-                                <img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" />
+                                <img alt="Licencia Creative Commons" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" />
                             </a>
                         </div>
                     </div>

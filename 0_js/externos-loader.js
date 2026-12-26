@@ -94,7 +94,7 @@ function renderizarCategoria(data, categoriaKey) {
                         </iframe>
                     </div>
                     <h3 class="category-card__nombre">
-                        <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" style="font-size:0.7rem;"></i></a>
+                        <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                     </h3>
                     <p class="category-card__descripcion">${escapeHtml(item.descripcion)}</p>
                     <div class="category-card__etiquetas">
@@ -111,7 +111,7 @@ function renderizarCategoria(data, categoriaKey) {
                     <img src="${item.imagen}" alt="${escapeHtml(item.nombre)}" loading="lazy">
                 </div>
                 <h3 class="category-card__nombre">
-                    <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" style="font-size:0.7rem;"></i></a>
+                    <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                 </h3>
                 <p class="category-card__descripcion">${escapeHtml(item.descripcion)}</p>
                 <div class="category-card__etiquetas">

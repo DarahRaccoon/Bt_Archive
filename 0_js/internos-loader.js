@@ -66,7 +66,7 @@ function renderizarCategoria(data, categoriaKey) {
     const esHorizontal = CATEGORIAS_HORIZONTALES.includes(categoriaKey);
     
     // Clases según el tipo
-    const cardClass = esHorizontal ? 'category-card--horizontal' : 'category-card';
+    const cardClass = esHorizontal ? 'category-card category-card--horizontal' : 'category-card';
     const gridClass = esHorizontal ? 'category-grid--horizontal' : 'category-grid';
     
     let itemsHTML = data.items.map(item => {
@@ -78,7 +78,7 @@ function renderizarCategoria(data, categoriaKey) {
                 </div>
                 <div class="category-card__body">
                     <h3 class="category-card__nombre">
-                        <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" style="font-size:0.7rem;"></i></a>
+                        <a href="${item.url}" target="_blank">${escapeHtml(item.nombre)} <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                     </h3>
                     <p class="category-card__descripcion">${escapeHtml(item.descripcion)}</p>
                     <div class="category-card__etiquetas">
@@ -86,10 +86,10 @@ function renderizarCategoria(data, categoriaKey) {
                     </div>
                     ${item.url && item.url !== '#' ? `
                         <div class="category-card__footer">
-                            <a href="${item.url}" class="btn btn--primary btn--smaller" target="_blank">
+                            <a href="${item.url}" class="btn btn--primary btn--small" target="_blank">
                                 <i class="fas fa-door-open"></i> Abrir
                             </a>
-                            <a href="${item.url}" class="btn btn--secondary btn--smaller" download>
+                            <a href="${item.url}" class="btn btn--secondary btn--small" download>
                                 <i class="fas fa-download"></i> Descargar
                             </a>
                         </div>

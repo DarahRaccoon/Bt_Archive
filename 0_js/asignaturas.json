@@ -170,11 +170,15 @@
         "ejercicios": [
           {
             "nombre": "Simulador: Electroforesis en gel",
-            "url": "https://www.labxchange.org/library/items/lb:LabXchange:5d12867d:lx_simulation:1",
-            "icono": "fa-solid fa-microscope"
+            "url": "https://www.labxchange.org/library/items/lb:LabXchange:5d12867d:lx_simulation:1"
           }
         ],
-        "articulos": []
+        "articulos": [
+          {
+            "nombre": "Simulador: Electroforesis en gel",
+            "url": "https://www.labxchange.org/library/items/lb:LabXchange:5d12867d:lx_simulation:1"
+          }
+        ]
       }
     },
     {"id": "4-Tecnología_enzimática",
