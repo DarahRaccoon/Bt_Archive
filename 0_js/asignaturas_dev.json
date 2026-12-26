@@ -1,0 +1,504 @@
+{
+  "asignaturas": [
+    {"id": "1-Química_orgánica",
+      "nombre": "Química orgánica",
+      "cuatrimestre": 1,
+      "icono": "fa-bezier-curve",
+      "descripcion": "Estudio de los compuestos del carbono, grupos funcionales, estereoquímica y mecanismos de reacción orgánicos.",
+      "rutaResumen": "asignaturas/1-Química_orgánica/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/1-Química_orgánica/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/1 - Química_orgánica.pdf",
+      "portada": "asignaturas/1-Química_orgánica/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+     {"id": "2-Física",
+      "nombre": "Física",
+      "cuatrimestre": 2,
+      "icono": "fa-magnet",
+      "descripcion": "Principios de mecánica clásica, cinemática, dinámica, trabajo, energía y propiedades de la materia.",
+      "rutaResumen": "asignaturas/2-Física/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/2-Física/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/2 - Física.pdf",
+      "portada": "asignaturas/2-Física/portada.jpg",
+      "videos": [
+        {
+          "titulo": "¿Por qué te Caes cuando Frena el Autobús?",
+          "autor": "Quantum Fracture",
+          "descripcion": "Aprende el concepto de inercia a través es este corto video.",
+          "url": "https://youtu.be/u3Rdm75l4AU",
+          "embedUrl": "https://www.youtube.com/embed/u3Rdm75l4AU"
+        },
+        {
+          "titulo": " ¿Cómo Sabemos que un Segundo vale un Segundo? ",
+          "autor": "Quantum Fracture",
+          "descripcion": "Conoce como el sistema métrico corrobora sus valores",
+          "url": "https://youtu.be/rv2gRtVcHG4?si=zhm9i653DNyrkNZl",
+          "embedUrl": "https://www.youtube.com/embed/rv2gRtVcHG4?si=zhm9i653DNyrkNZl"
+        },
+        {
+          "titulo": " ¿Y si Enseñamos las Leyes de Newton AL REVÉS? ",
+          "autor": "Quantum Fracture",
+          "descripcion": "Explora un nuevo método de enseñanza de las leyes de Newton",
+          "url": "https://youtu.be/q8YEVdbKBlo?si=T3k-puk50kAHcudq",
+          "embedUrl": "https://www.youtube.com/embed/q8YEVdbKBlo?si=T3k-puk50kAHcudq"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "2-Biología_y_fisiología_celular",
+      "nombre": "Biología y fisiología celular",
+      "cuatrimestre": 2,
+      "icono": "fa-solid fa-bacterium",
+      "descripcion": "Estructura y función de los organelos celulares, transporte de membrana, señalización y ciclo celular.",
+      "rutaResumen": "asignaturas/2-Biología_y_fisiología_celular/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/2-Biología_y_fisiología_celular/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/2 - Biología y fisiología celular.pdf",
+      "portada": "asignaturas/2-Biología_y_fisiología_celular/portada.jpg",
+      "videos": [
+        {
+          "titulo": "Por qué estamos vivos: vida, energía y ATP",
+          "autor": "Kurzgesagt",
+          "descripcion": "Explora el origen de los procesos bioenergéticos",
+          "url": "https://youtu.be/6FWmdzmcYMg",
+          "embedUrl": "https://www.youtube.com/embed/6FWmdzmcYMg"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "2-Química_analítica",
+      "nombre": "Química analítica",
+      "cuatrimestre": 2,
+      "icono": "fa-vial",
+      "descripcion": "Métodos clásicos e instrumentales de análisis cualitativo y cuantitativo, equilibrios iónicos y volumetrías.",
+      "rutaResumen": "asignaturas/2-Química_analítica/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/2-Química_analítica/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/2 - Química analítica.pdf",
+      "portada": "asignaturas/2-Química_analítica/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "3-Bioquímica",
+      "nombre": "Bioquímica",
+      "cuatrimestre": 3,
+      "icono": "fa-solid fa-flask-vial",
+      "descripcion": "Estructura y función de biomoléculas (aminoácidos, proteínas, carbohidratos, lípidos) y rutas metabólicas.",
+      "rutaResumen": "asignaturas/3-Bioquímica/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/3-Bioquímica/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/3 - Bioquímica.pdf",
+      "portada": "asignaturas/3-Bioquímica/portada.jpg",
+      "videos": [
+        {
+          "titulo": "La cosa más util que la IA ha hecho nunca",
+          "autor": "Veritasium",
+          "descripcion": "El gran avance que la IA trajo a la biología y al mundo",
+          "url": "https://youtu.be/XhExzm_rWxk",
+          "embedUrl": "https://www.youtube.com/embed/XhExzm_rWxk"
+        },
+        {
+          "titulo": "¿Porqué el bacalao salvó a los vikingos?",
+          "autor": "Veritasium",
+          "descripcion": "Conoce este caso de la importancia de las vitaminas y de los lípidos",
+          "url": "https://youtu.be/UZc2vLNjpvM",
+          "embedUrl": "https://www.youtube.com/embed/UZc2vLNjpvM"
+        },
+        {
+          "titulo": "Por qué estamos vivos: vida, energía y ATP",
+          "autor": "Kurzgesagt",
+          "descripcion": "Explora el origen de los procesos bioenergéticos",
+          "url": "https://youtu.be/6FWmdzmcYMg",
+          "embedUrl": "https://www.youtube.com/embed/6FWmdzmcYMg"
+        },
+        {
+          "titulo": "Leche: ¿veneno blanco o bebida saludable?",
+          "autor": "Kurzgesagt",
+          "descripcion": "Explora la discusión acerca del consumo de leche.",
+          "url": "https://youtu.be/nJkJT1uiFB8",
+          "embedUrl": "https://www.youtube.com/embed/nJkJT1uiFB8"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "3-Microbiología",
+      "nombre": "Microbiología",
+      "cuatrimestre": 3,
+      "icono": "fa-solid fa-bacteria",
+      "descripcion": "Morfología, fisiología, taxonomía y control del crecimiento de bacterias, hongos, virus y microorganismos de interés biotecnológico.",
+      "rutaResumen": "asignaturas/3-Microbiología/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/3-Microbiología/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/3 - Microbiología.pdf",
+      "portada": "asignaturas/3-Microbiología/portada.jpg",
+      "videos": [
+        {
+          "titulo": "El experimento evolutivo más largo del mundo",
+          "autor": "Veritasium",
+          "descripcion": "Este experimento de cultivo de microorganismos busca estudiar la evolución de una bacteria a través de cientos de generaciones.",
+          "url": "https://youtu.be/_RAg5--kIm0",
+          "embedUrl": "https://youtu.be/_RAg5--kIm0"
+        },
+        {
+          "titulo": "El virus más mortal de la Tierra",
+          "autor": "Kurzgesagt",
+          "descripcion": "Conoce al Lyssavirus, el virus más mortal de la Tierra",
+          "url": "https://youtu.be/IJzIo_tEL14",
+          "embedUrl": "https://youtu.be/IJzIo_tEL14"
+        },
+        {
+          "titulo": "Este virus no debería existir (pero existe)",
+          "autor": "Kurzgesagt",
+          "descripcion": "Conoce estos virus extraños que desafían todo lo conocido por la ciencia",
+          "url": "https://youtu.be/dqKlS4p-7sw",
+          "embedUrl": "https://youtu.be/dqKlS4p-7sw"
+        },
+        {
+          "titulo": "El ser más mortífero de nuestro planeta - Bacteriófagos",
+          "autor": "Kurzgesagt",
+          "descripcion": "Conoce a estos interesantes seres que dominan el mundo microbiano, así como sus aplicaciones",
+          "url": "https://youtu.be/wNjrJW6-t1o",
+          "embedUrl": "https://youtu.be/wNjrJW6-t1o"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "3-Termodinámica_y_fisicoquímica",
+      "nombre": "Termodinámica y fisicoquímica",
+      "cuatrimestre": 3,
+      "icono": "fa-temperature-high",
+      "descripcion": "Leyes de la termodinámica, equilibrio químico y de fases, cinética química y propiedades de disoluciones.",
+      "rutaResumen": "asignaturas/3-Termodinámica_y_fisicoquímica/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/3-Termodinámica_y_fisicoquímica/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/3 - Termodinámica y fisicoquímica.pdf",
+      "portada": "asignaturas/3-Termodinámica_y_fisicoquímica/portada.jpg",
+      "videos": [
+        {
+          "titulo": "Las Leyes de la Termodinámica en 5 Minutos",
+          "autor": "Quantum Fracture",
+          "descripcion": "Aprende las leyes básicas de la termodinámica a través de este corto video",
+          "url": "https://youtu.be/Bvfn6eUhUAc",
+          "embedUrl": "https://www.youtube.com/embed/Bvfn6eUhUAc?si=iApbT4iB9NLGs9p1"
+        },
+        {
+          "titulo": "Pocos entienden esto de la física moderna",
+          "autor": "Veritasium",
+          "descripcion": "El concepto de la entropía visto desde otro ángulo",
+          "url": "https://youtu.be/hRLMIFZWqnw",
+          "embedUrl": "https://www.youtube.com/embed/hRLMIFZWqnw?si=0jPrrJMGaaMqdD1U"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "4-Inmunología",
+      "nombre": "Inmunología",
+      "cuatrimestre": 4,
+      "icono": "fa-shield-virus",
+      "descripcion": "Respuesta inmune innata y adaptativa, anticuerpos, sistema del complemento y técnicas inmunológicas.",
+      "rutaResumen": "asignaturas/4-Inmunología/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/4-Inmunología/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/4 - Inmunología.pdf",
+      "portada": "asignaturas/4-Inmunología/portada.jpg",
+      "videos": [
+        {
+          "titulo": "Cómo funciona de verdad el sistema inmunitario",
+          "autor": "Kurzgesagt",
+          "descripcion": "Descripción general y rápida del funcionamiento del sistema inmune",
+          "url": "https://youtu.be/8t84ETH_tk8",
+          "embedUrl": "https://youtu.be/8t84ETH_tk8"
+        },
+        {
+          "titulo": "Microbombas en la sangre: El sistema del complemento",
+          "autor": "Kurzgesagt",
+          "descripcion": "Conoce una de los principales herramientas del sistema inmune para proteger al cuerpo humano",
+          "url": "https://youtu.be/_fc66imLhUU",
+          "embedUrl": "https://youtu.be/_fc66imLhUU"
+        },
+        {
+          "titulo": "Cómo los caballos salvan a los humanos de las serpientes",
+          "autor": "Veritasium",
+          "descripcion": "Explora a las serpientes, sus venenos y el cómo se realizan los antídotos a estos",
+          "url": "https://youtu.be/BKiRZjO1sL4",
+          "embedUrl": "https://youtu.be/BKiRZjO1sL4"
+        },
+        {
+          "titulo": "Los efectos secundarios de las vacunas: ¿tienen mucho riesgo?",
+          "autor": "Kurzgesagt",
+          "descripcion": "Conoce cómo, a pesar de los efectos secundarios de estas, las vacunas son grandes herramientas para la salud humana",
+          "url": "https://youtu.be/tWrk30zMRoo",
+          "embedUrl": "https://youtu.be/tWrk30zMRoo"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "5-Tópicos de biotecnología",
+      "nombre": "Tópicos de biotecnología",
+      "cuatrimestre": 5,
+      "icono": "fa-seedling",
+      "descripcion": "Panorama general de las principales áreas de aplicación de la biotecnología",
+      "rutaResumen": "asignaturas/5-Tópicos de biotecnología/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/5-Tópicos de biotecnología/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/5 - Tópicos de biotecnología.pdf",
+      "portada": "asignaturas/5-Tópicos de biotecnología/portada.jpg",
+      "videos": [
+        {
+          "titulo": " ¿De qué está hecha tu SANGRE? ",
+          "autor": "La Hiperactina",
+          "descripcion": "Explora la composición de la sangre y su importancia en el cuerpo humano",
+          "url": "https://www.youtube.com/watch?v=KwH-BSsVI4A",
+          "embedUrl": "https://www.youtube.com/embed/KwH-BSsVI4A?si=SDdtH1B7PNbVSyNr"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "5-Bioseguridad_e_higiene",
+      "nombre": "Bioseguridad e higiene",
+      "cuatrimestre": 5,
+      "icono": "fa-biohazard",
+      "descripcion": "Niveles de bioseguridad en laboratorio, manejo de residuos peligrosos biológico-infecciosos (RPBI) y normatividad.",
+      "rutaResumen": "asignaturas/5-Bioseguridad_e_higiene/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/5-Bioseguridad_e_higiene/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/5 - Bioseguridad e higiene.pdf",
+      "portada": "asignaturas/5-Bioseguridad_e_higiene/portada.jpg",
+      "videos": [
+        {
+          "titulo": "El apocalipsis del los antibióticos explicado",
+          "autor": "Kurzgesagt",
+          "descripcion": "Conoce el problema que está generando el abuso de antibióticos en el mundo",
+          "url": "https://youtu.be/NmT-KCK4iw8",
+          "embedUrl": "https://youtu.be/NmT-KCK4iw8"
+        },
+        {
+          "titulo": "¿Los transgénicos son buenos o malos? La ingeniería genética y la comida",
+          "autor": "Kurzgesagt",
+          "descripcion": "Conoce los diferentes puntos de vista acerca de los Organismos Genéticamente Modificados (OGM)",
+          "url": "https://youtu.be/fi1h2E835ig",
+          "embedUrl": "https://youtu.be/fi1h2E835ig"
+        }
+      ],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "7-Control_de_calidad",
+      "nombre": "Control de calidad",
+      "cuatrimestre": 7,
+      "icono": "fa-solid fa-list-check",
+      "descripcion": "Herramientas estadísticas de calidad, diagramas de Pareto, dispersión, gráficas de control y aseguramiento de calidad.",
+      "rutaResumen": "asignaturas/7-Control_de_calidad/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/7-Control_de_calidad/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/7 - Control de calidad.pdf",
+      "portada": "asignaturas/7-Control_de_calidad/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "7-Diseño_de_experimentos",
+      "nombre": "Diseño de experimentos",
+      "cuatrimestre": 7,
+      "icono": "fa-solid fa-swatchbook",
+      "descripcion": "Planeación estadística de experimentos, ANOVA, diseños factoriales y optimización de procesos biotecnológicos.",
+      "rutaResumen": "asignaturas/7-Diseño_de_experimentos/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/7-Diseño_de_experimentos/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/7 - Diseño de experimentos y control estadístico.pdf",
+      "portada": "asignaturas/7-Diseño_de_experimentos/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "8-Bioinformática",
+      "nombre": "Bioinformática",
+      "cuatrimestre": 8,
+      "icono": "fa-laptop-code",
+      "descripcion": "Análisis computacional de secuencias de ADN y proteínas, alineamientos, filogenia molecular y modelado estructural.",
+      "rutaResumen": "asignaturas/8-Bioinformática/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/8-Bioinformática/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/8 - Bioinformática.pdf",
+      "portada": "asignaturas/8-Bioinformática/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "8-Biotecnología ambiental",
+      "nombre": "Biotecnología ambiental",
+      "cuatrimestre": 8,
+      "icono": "fa-leaf",
+      "descripcion": "Biorremediación, tratamiento biológico de aguas residuales, manejo de residuos sólidos y tecnologías limpias.",
+      "rutaResumen": "asignaturas/8-Biotecnología ambiental/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/8-Biotecnología ambiental/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/8 - Biotecnología ambiental.pdf",
+      "portada": "asignaturas/8-Biotecnología ambiental/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "8-Biotecnología_agropecuaria",
+      "nombre": "Biotecnología agropecuaria",
+      "cuatrimestre": 8,
+      "icono": "fa-wheat-awn",
+      "descripcion": "Cultivo de tejidos vegetales, mejoramiento genético agrícola y pecuario, biofertilizantes y control biológico.",
+      "rutaResumen": "asignaturas/8-Biotecnología_agropecuaria/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/8-Biotecnología_agropecuaria/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/8 - Biotecnología agropecuaria.pdf",
+      "portada": "asignaturas/8-Biotecnología_agropecuaria/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "8-Ingeniería_de_bioprocesos",
+      "nombre": "Ingeniería de bioprocesos",
+      "cuatrimestre": 8,
+      "icono": "fa-industry",
+      "descripcion": "Diseño integral de procesos biotecnológicos, balances de materia y energía en fermentaciones y escalamiento.",
+      "rutaResumen": "asignaturas/8-Ingeniería_de_bioprocesos/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/8-Ingeniería_de_bioprocesos/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/8 - Ingeniería de bioprocesos.pdf",
+      "portada": "asignaturas/8-Ingeniería_de_bioprocesos/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "8-Ingeniería_de_biorreactores",
+      "nombre": "Ingeniería de biorreactores",
+      "cuatrimestre": 8,
+      "icono": "fa-prescription-bottle",
+      "descripcion": "Tipos de biorreactores, modos de operación (lote, lote alimentado, continuo), agitación, aireación y diseño.",
+      "rutaResumen": "asignaturas/8-Ingeniería_de_biorreactores/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/8-Ingeniería_de_biorreactores/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/8 - Ingeniería de biorreactores.pdf",
+      "portada": "asignaturas/8-Ingeniería_de_biorreactores/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "8-Ingeniería_de_proyectos",
+      "nombre": "Ingeniería de proyectos",
+      "cuatrimestre": 8,
+      "icono": "fa-diagram-project",
+      "descripcion": "Formulación, evaluación técnica, económica y financiera de proyectos biotecnológicos e industriales.",
+      "rutaResumen": "asignaturas/8-Ingeniería_de_proyectos/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/8-Ingeniería_de_proyectos/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/8 - Ingeniería de proyectos.pdf",
+      "portada": "asignaturas/8-Ingeniería_de_proyectos/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "9-Biotecnología médico-farmacéutica",
+      "nombre": "Biotecnología médico-farmacéutica",
+      "cuatrimestre": 9,
+      "icono": "fa-pills",
+      "descripcion": "Desarrollo de biofármacos, vacunas recombinantes, anticuerpos monoclonales, terapia génica y diagnóstico molecular.",
+      "rutaResumen": "asignaturas/9-Biotecnología médico-farmacéutica/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/9-Biotecnología médico-farmacéutica/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/9 - Biotecnología médico-farmacéutica.pdf",
+      "portada": "asignaturas/9-Biotecnología médico-farmacéutica/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "9-Biotecnología_en_alimentos",
+      "nombre": "Biotecnología en alimentos",
+      "cuatrimestre": 9,
+      "icono": "fa-cheese",
+      "descripcion": "Fermentaciones alimentarias, uso de enzimas en la industria alimentaria, probióticos, inocuidad y conservación.",
+      "rutaResumen": "asignaturas/9-Biotecnología_en_alimentos/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/9-Biotecnología_en_alimentos/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/9 - Biotecnología en alimentos.pdf",
+      "portada": "asignaturas/9-Biotecnología_en_alimentos/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "9-Control_de_bioprocesos",
+      "nombre": "Control de bioprocesos",
+      "cuatrimestre": 9,
+      "icono": "fa-sliders",
+      "descripcion": "Instrumentación, sensores en línea, lazos de control y automatización de variables críticas en biorreactores.",
+      "rutaResumen": "asignaturas/9-Control_de_bioprocesos/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/9-Control_de_bioprocesos/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/9 - Control de bioprocesos.pdf",
+      "portada": "asignaturas/9-Control_de_bioprocesos/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "9-Mejora_de_bioprocesos",
+      "nombre": "Mejora de bioprocesos",
+      "cuatrimestre": 9,
+      "icono": "fa-solid fa-chart-line",
+      "descripcion": "Optimización de rendimientos y productividad mediante mejora de cepas, estrategias de alimentación y escalado.",
+      "rutaResumen": "asignaturas/9-Mejora_de_bioprocesos/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/9-Mejora_de_bioprocesos/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/9 - Mejora de bioprocesos.pdf",
+      "portada": "asignaturas/9-Mejora_de_bioprocesos/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    },
+    {"id": "9-Metabolismo_secundario",
+      "nombre": "Metabolismo secundario",
+      "cuatrimestre": 9,
+      "icono": "fa-spa",
+      "descripcion": "Rutas biosintéticas de metabolitos secundarios (terpenos, alcaloides, compuestos fenólicos) y su producción biotecnológica.",
+      "rutaResumen": "asignaturas/9-Metabolismo_secundario/Resumen/0_Main.pdf",
+      "rutaDiapositivas": "asignaturas/9-Metabolismo_secundario/Diapositivas/0_Main.pdf",
+      "rutaManual": "manuales/9 - Metabolismo secundario.pdf",
+      "portada": "asignaturas/9-Metabolismo_secundario/portada.jpg",
+      "videos": [],
+      "recursosExtra": {
+        "ejercicios": [],
+        "articulos": []
+      }
+    }
+  ]
+}

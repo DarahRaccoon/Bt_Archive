@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asignaturas - BT_Archive</title>
+
+    <!-- Metaetiquetas para SEO y presentación en redes -->
+    <meta name="description" content="Resúmenes completos y actualizados de asignaturas de Ingeniería en biotecnología.">
+    <meta property="og:title" content="Repositorio de recursos para Ingeniería en Biotecnología">
+    <meta property="og:description" content="Material de estudio colaborativo y de acceso abierto">
+
+    <link rel="stylesheet" href="/Bt_Archive/0_css/styles.css">
+    <link rel="icon" type="image/x-icon" href="/Bt_Archive/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="/Bt_Archive/0_js/components-loader.js"></script>
+</head>
+<body>
+
+    <!-- Encabezado con navegación -->
+    <main-header></main-header>
+
+    <main>
+        <!-- Sección de inicio con presentación -->
+        <section id="inicio" class="hero" style="--hero-image: url(/Bt_Archive/website_resources/images/asignaturas_back.jpg);">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Recursos por asignatura</h1>
+                    <p class="hero__subtitle">Aquí puedes encontrar material de apoyo recopilado para cada asignatura del plan de estudios.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de resúmenes disponibles -->
+        <section id="resumenes" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-header__title">
+                        <i class="fa-solid fa-book-open" aria-hidden="true"></i> Asignaturas disponibles
+                    </h2>
+                    <p class="section-header__subtitle">Puedes acceder a los recursos de cada asignatura en las siguientes tarjetas o revisar todos los archivos recopilados en una sola carpeta de Drive por medio del enlace a continuación.</p>
+                </div>
+
+                <!-- Enlace directo a la carpeta principal de Drive -->
+                <div class="section-actions">
+                    <a href="https://drive.google.com/drive/folders/1ylnkT1cZclkQx6U-h9yV3klgNi5hbAGD?usp=sharing" class="btn btn--outline" target="_blank" rel="noopener">
+                        <i class="fab fa-google-drive" aria-hidden="true"></i> Acceder a Google Drive
+                    </a>
+                </div>
+
+                <!-- Contenedor donde se generarán dinámicamente las tarjetas -->
+                <div id="cards-container" class="grid grid--auto-fit">
+                    <div class="empty-state">
+                        <i class="fas fa-spinner fa-spin empty-state__icon" aria-hidden="true"></i>
+                        <p>Cargando asignaturas...</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <main-footer></main-footer>
+
+    <script>
+        const BASE_PATH = window.location.pathname.startsWith('/Bt_Archive') ? '/Bt_Archive' : '';
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function renderizarTarjetas(asignaturas) {
+            const container = document.getElementById('cards-container');
+
+            if (asignaturas.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-info-circle empty-state__icon" aria-hidden="true"></i>
+                        <h3>Aún no hay asignaturas disponibles</h3>
+                        <p>Vuelve pronto para consultar nuevos materiales.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            let cardsHTML = asignaturas.map(asig => `
+                <article class="card card--link">
+                    <div class="card__icon">
+                        <i class="fas ${asig.icono}" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card__title">
+                        <a href="${BASE_PATH}/0_html/asignature_page.html?id=${asig.id}">${escapeHtml(asig.nombre)}</a>
+                    </h3>
+                    <div class="card__subtitle">Cuatrimestre: ${asig.cuatrimestre}</div>
+                    <p class="card__text">${escapeHtml(asig.descripcion)}</p>
+                </article>
+            `).join('');
+
+            cardsHTML += `
+                <article class="card card--placeholder">
+                    <div class="card__icon">
+                        <i class="fas fa-hourglass-half" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card__title">Más próximamente</h3>
+                    <p class="card__text">Nuevas asignaturas se irán agregando con el tiempo.</p>
+                </article>
+            `;
+
+            container.innerHTML = cardsHTML;
+        }
+
+        async function cargarAsignaturas() {
+            const container = document.getElementById('cards-container');
+
+            try {
+                const response = await fetch(`${BASE_PATH}/0_js/asignaturas.json`);
+                if (!response.ok) throw new Error(`HTTP ${response.status}: No se pudo cargar asignaturas.json`);
+
+                const data = await response.json();
+                const asignaturas = data.asignaturas;
+
+                asignaturas.sort((a, b) => {
+                    if (a.cuatrimestre !== b.cuatrimestre) {
+                        return a.cuatrimestre - b.cuatrimestre;
+                    }
+                    return a.nombre.localeCompare(b.nombre);
+                });
+
+                renderizarTarjetas(asignaturas);
+
+            } catch (error) {
+                console.error('Error cargando asignaturas:', error);
+                container.innerHTML = `
+                    <div class="empty-state empty-state--error">
+                        <i class="fas fa-exclamation-triangle empty-state__icon" aria-hidden="true"></i>
+                        <p>Error al cargar las asignaturas. <br>Por favor, recarga la página o <strong><a href="./colaborar.html">contacta al administrador</a></strong>.</p>
+                    </div>
+                `;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', cargarAsignaturas);
+    </script>
+
+</body>
+</html>

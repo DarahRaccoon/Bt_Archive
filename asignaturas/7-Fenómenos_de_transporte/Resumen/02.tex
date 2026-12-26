@@ -1,0 +1,117 @@
+\ifx\ISMAIN\undefined
+    \documentclass{AsignaturaResumen}
+    \SetTitulo{Fenómenos de transporte}
+    \input{../../0-tex_resources/glosario_general}
+    \begin{document}
+    \chapter{Presión en fluidos}
+\fi\mTOC
+
+%\section{Ecuaciones para el balance de movimiento}
+
+
+
+\section{Presión}\label{sec:presion}
+
+Si se requiere calcular la cantidad de kg totales de un fluido se utiliza:
+
+\begin{equation*}
+    kg_{\text{Total}} = h_{2}(m) \cdot A(m^{2}) \cdot \rho(kg/m^{2}) = h_{2} \cdot A \cdot \rho_{g} 
+\end{equation*}
+
+Para calcular la fuerza total ($F$) del fluido sobre el área 1 debido unicamente al fluido es:
+
+\begin{equation}
+    F = (h_{2} \cdot A \cdot P)(g)
+\end{equation}
+
+\begin{equation}
+    P = \frac{F}{A} \quad\therefore\quad P = h_{2} \cdot \rho_{g}
+\end{equation}
+
+Esta es la presión sobre A\sub{2} debido a la masa del fluido que está encima. Sin embargo, para obtener la presión total (P\sub{2}) sobre A\sub{2}debe añadirse P\sub{0}, que soporta todo el líquido, de tal manera que:
+
+\begin{equation}
+    F = h_{2} \cdot \rho_{g} + P_{0}
+\end{equation}
+
+Esta ecuación es la expresión fundamental para calcular la presión de un fluido a cualquier profundidad.
+
+Para P\sub{1}:
+
+\begin{equation}
+    P_{1} = h_{1} \cdot \rho_{g} + P_{0}
+\end{equation}
+
+La diferencia entre los dos puntos es:
+
+\begin{equation}
+    P_{2} - P_{1} = (h_{2} \cdot \rho_{g} + P_{0}) - (h_{1} \cdot \rho_{g} + P_{0})
+\end{equation}
+
+\resumebox{ejercicio}{Calculo de presión}[ej:calculo_de_presion]{
+    Un gran tanque de almacenamiento contiene petroleo de una densidad igual a \qty{917}{\kg\per\m\cubed}. El tanque tiene una altura de \qty{3.66}{\m} y está abierto a la atmósfera con una presión de 1atm absoluta en la superficie. El tanque está lleno con petroleo a una profundidad de \qty{3.05}{\m} y contiene tambien \qty{0.61}{\m} de agua en la parte inferior. calcule la presión en pascales a \qty{3.05}{\m} de la superficie y en el fondo del tanque. También calcule la presión manométrica del fondo del tanque.
+    \begin{figure}[H]
+        \centering
+        \resizebox{0.45\linewidth}{!}{\input{../images/fig:ejercicio_1_cubo}}
+        \rule{\linewidth}{0.5pt}
+        \caption{Diagrama del tanque}
+    \end{figure}
+}
+
+
+\section{Viscosidad} % Ley de Newton y viscosidad
+
+Cuando un fluido se transporta a través de un canal cerrado se presentan dos tipos de flujo dependiendo de dicho fluido:
+
+\begin{enumerate}
+    \item A \emph{velocidades bajas} el fluido tiende a transportarse sin mezclado lateral, y las capas adyacentes se resbalan unas sobre las otras. En este caso no hay corrientes cruzadas perpendiculares a la dirección del flujo, ni tampoco remolinos de fluidos. A este tipo de flujo se le llama \emph{flujo laminar}.
+    \item A \emph{velocidades altas} se forman remolinos, lo que conduce a un mezclado lateral. A este tipo de flujo se le llama \emph{flujo turbulento}.
+\end{enumerate}
+
+La viscosidad es una propiedad de un fluido que da lugar a fuerzas que se oponen al movimiento relativo de capas adyacentes en el fluido. Para muchos fluidos se ha determinado de forma experimental que la fuerza (F) en Newtons es directamente proporcional a la velocidad $\Delta V_{z}$ en metros sobre segundo (\unit{\m\per\s}). El área en metros cuadrados (\unit{\m\squared}) de la placa usada es inversamente proporcional a la distancia $\Delta y$ en metros (\unit{\m}). Expresada con la ley de viscosidad de Newton, cuando el flujo es laminar:
+
+\begin{equation}
+    \frac{F}{A} = -\mu \frac{\Delta V_{z}}{\Delta y}
+\end{equation}
+
+Donde $\mu$ es la constante de proporcionalidad llamada viscosidad del fluido en pascales por segundo (\unit{\pascal\s}) o \unit{\kg\per\m\s}. Cuando $\Delta y$ tiende a 0:
+
+\begin{equation}
+    \tau_{yz} = -\mu \cdot \frac{dV_{z}}{dy}
+\end{equation}
+
+\begin{equation}\footnote{lbf/ft\super{2}}
+    \tau_{yz} \ gc = -\mu \cdot \frac{dV_{z}}{dy}
+\end{equation}
+
+Las unidades en el \emph{sistema cgs} son \unit{\g\m\per\s}, llamados Poise (P) o Centipoise (cp). 
+
+\resumebox{ejercicio}{Cálculo de esfuerzo cortante}[ej:esfuerzo_cortante]{
+    La distancia entre las dos placas es de \qty{0.5}{\cm}. La velocidad de flujo que pasa a través es de \qty{10}{\cm\s}, y el fluido que atraviesa se trata de alcohol etílico a \qty{273}{\K}, cuya viscosidad es de \qty{1.77}{cp}.
+    \begin{enumerate}
+        \item Calcule el esfuerzo cortante $\tau_{yz}$ y el gradiente de velocidad
+        \item Repita en SI
+    \end{enumerate}
+}
+
+\section{Fluidos newtonianos y no newtonianos}
+
+\marginpar{\begin{minipage}{\marginparwidth}
+\begin{figure}[H]
+    \centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:grafica_de_tipos_de_fluidos}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Diferencia entre fluidos newtonianos y no newtonianos}
+    \label{fig:grafica_de_tipos_de_fluidos}
+\end{figure}
+\end{minipage}}
+
+Los fluidos que obedecen la ley de viscosidad e Newton se les llama fluidos newtonianos. En dichos fluidos existe una relación lineal entre el esfuerzo cortante ($\tau_{yz}$) y el gradiente de velocidad ($\frac{\Delta V_{z}}{\Delta y}$), lo cual significa que la velocidad $\mu$ es constante e independiente de la velocidad cortante. En fluidos no newtonianos, la relación entre $\tau_{yz}$ y $\frac{\Delta V_{z}}{\Delta y}$ no es lineal, es decir, $\mu$ no permanece constante, sino que está en función de $\tau_{yz}$.
+
+La viscosidad de los gases, que son fluidos newtonianos, aumenta con la temperatura e independiente de la presión.
+
+
+
+\ifx\ISMAIN\undefined
+    \end{document}
+\fi

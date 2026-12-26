@@ -1,0 +1,43 @@
+\def\partxi{1.35}
+\def\partyi{0.25}
+\def\partxf{3.35}
+\def\partyf{2,3,4}
+
+\definecolor{rotor}{RGB}{245,245,245}
+\definecolor{solidos}{RGB}{180,60,20}
+\definecolor{liq1}{RGB}{240,120,0}
+\definecolor{liq2}{RGB}{240,220,20}
+\definecolor{liq3}{RGB}{80,180,240}
+
+\begin{tikzpicture}[
+lprin/.style={ultra thick},
+lsec/.style={thick},
+    etiqueta/.style={black,text width=4.5em, align=center,font=\sffamily},
+    marca/.style={lsec,Circle-Stealth},
+    flecha/.style={arrows={-Stealth}},
+    doble flecha/.style={arrows={Stealth-Stealth}}
+]
+
+\draw[top color=liq3, bottom color=liq2] (-1,10.5) -- (-1.5,10) -- (-4,10) -- (-4,0) -- (-1.5,0) -- (-1.05,-0.5) -- cycle (1,10.5) -- (1.5,10) -- (4,10) -- (4,0) -- (1.5,0) -- (1.05,-0.5) -- cycle;
+\draw[marca] (-2,6) -- (-5,6) node[etiqueta,left] {Interfase líquida};
+
+\draw[draw=none, fill=solidos] (-4,0) -- (-4,10) -- (-3.85,10) -- (-3.25,0) -- cycle (4,0) -- (4,10)  -- (3.85,10) -- (3.25,0) -- cycle;
+\draw[marca] (-3.75,7.5) -- (-5,7.5) node[etiqueta,left] {Torta};
+
+\draw[lprin] (-0.5,11) -- (-1.5,10) -- (-4,10) -- (-4,0) -- (-1.5,0) -- (-0.5,-1) (0.5,-1) -- (1.5,0) -- (4,0) -- (4,10) -- (1.5,10) -- (0.5,11);
+\draw[fill=rotor] (-0.25,1) rectangle (0.25,9);
+\draw[flecha] (-0.5,3) to[out=250,in=280] (0.5,3);
+\node at (0,3) {$\omega$};
+
+\foreach \y in {2,3,4} \draw[marca] (-\partxi,\partyi) to[out=90,in=0]   (-\partxf,\y);
+\foreach \y in {2,3,4} \draw[marca] ( \partxi,\partyi) to[out=90,in=180] ( \partxf,\y);
+
+\draw[lsec,flecha] (0,-2) node[etiqueta, below, text width=6em] {Alimentación} -- (0,-0.5);
+\draw[lsec,flecha] (0,10.5) -- (0,12) node[etiqueta,above] {Salida};
+
+\draw[lprin,arrows={Bar-Bar}] (5,0) -- (5,10) node[etiqueta,midway,fill=white] {$L$};
+\draw[thick, doble flecha] (0.25,7) -- (4,7)  node[etiqueta,pos=0.5,above] {$R_{0}$};
+\draw[thick, doble flecha] (0.25,6) -- (1,6)  node[etiqueta,pos=0.5,above] {$R_{1}$};
+
+
+\end{tikzpicture}

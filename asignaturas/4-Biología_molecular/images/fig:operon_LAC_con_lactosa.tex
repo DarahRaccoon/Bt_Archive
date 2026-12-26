@@ -1,0 +1,29 @@
+\begin{tikzpicture}[
+    gen/.style={draw, anchor=south west, minimum height=3cm, minimum width=6cm, align=center, text width=5cm, font=\sffamily},
+    molecula/.style={draw, align=center, font=\sffamily\scriptsize},
+    linea/.style={-Stealth, verde_oscuro, dashed, line width=1pt},
+    texto linea/.style={midway, draw, dashed, rounded corners=4pt, fill=white, align=center, font=\sffamily\scriptsize}
+]
+
+\node[gen] (gen represor) at (0,0) {Gen represor:\\Produce la proteína represora};
+\node[gen, fill=otros_genes] (otros genes) at (gen represor.south east) {(Otros genes)};
+\node[gen] (promotor) at (otros genes.south east) {Promotor:\\Sitio de unión de la ARNpol};
+\node[gen] (operador) at (promotor.south east) {Operador:\\Sitio de unión de la proteína represora};
+\node[gen] (genes estructurales) at (operador.south east) {Genes estructurales\\(lacZ, lacY, lacA)};
+
+% Proteína represora
+\node[molecula, diamond, anchor=north, fill=proteina_represora] (proteina represora) at ([yshift=-0.5cm]gen represor.south east) {Proteína represora};
+\draw[linea] (gen represor.south) to[out=-20, in=160] (proteina represora.north west);
+
+% Lactosa
+\node[molecula, circle] (lactosa) at ([xshift=-3cm]proteina represora.west) {Lactosa};
+\draw[linea, Stealth-Stealth, rojo] (lactosa.east) -- (proteina represora) node[texto linea] {Unión};
+
+% ARNpol
+\node[molecula, diamond, anchor=north, fill=arnpol] (arnpol) at (promotor.south) {ARN Polimerasa};
+\draw[linea] (arnpol.north east) --++ (8,0) node[texto linea, text width=4cm] {ARNpol trabaja correctamente};
+
+% Transcripción
+\node[molecula, ellipse, text width=3cm, font=\sffamily\bfseries\color{verde_oscuro}] (transcripcion) at (genes estructurales.south) [below=0.5cm] {Se transcriben proteínas correctamente};
+
+\end{tikzpicture}

@@ -1,0 +1,56 @@
+{
+  "categoria": "Buscadores",
+  "icono": "fa-magnifying-glass",
+  "descripcion": "Herramientas para búsqueda de bibliografía científica y académica.",
+  "items": [
+    {
+      "nombre": "Google Académico",
+      "url": "https://scholar.google.com/",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Google_Scholar_logo.svg/960px-Google_Scholar_logo.svg.png?_=20200110094142",
+      "descripcion": "El buscador por defecto para la investigación científica. Ayuda a buscar información acerca de básicamente cualquier tema.",
+      "etiquetas": ["general"]
+    },
+    {
+      "nombre": "Sci-Hub",
+      "url": "https://sci-hub.ru/index",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/7/73/Logo_sci-hub.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20210905233732",
+      "descripcion": "La \"biblioteca fantasma\" de artículos científicos más grande y utilizada del mundo. Obra de Alexandra Elbakyan",
+      "etiquetas": []
+    },
+    {
+      "nombre": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "imagen": "https://cdn.prod.website-files.com/605236bb767e9a5bb229c63c/605274dd4af9b0ca8ac84182_s2-logo.svg",
+      "descripcion": "Buscador general impulsado por IA.",
+      "etiquetas": ["general"]
+    },
+    {
+      "nombre": "Scielo",
+      "url": "https://www.scielo.org/es/",
+      "imagen": "https://www.scielo.org/static/scieloorg/images/logo-scielo-portal-no-label.svg",
+      "descripcion": "Buscador enfocado en el mundo de las investigaciones latinoamericanas.",
+      "etiquetas": ["latinoamérica"]
+    },
+    {
+      "nombre": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/PubMed_logo_blue.svg/1920px-PubMed_logo_blue.svg.png",
+      "descripcion": "Excelente para búsquedas relacionadas al área de la salud humana, como ensayos clínicos.",
+      "etiquetas": ["medicina"]
+    },
+    {
+      "nombre": "Research Rabbit",
+      "url": "https://app.researchrabbit.ai/",
+      "imagen": "https://cdn.prod.website-files.com/68367775ca3b1655a71e1698/6882ee33a89d674e2219ed92_RR_logo_primary-p-500.png",
+      "descripcion": "Mezcla entre buscador y gestor de referencias con una visualización gráfica de estudios que están relacionados entre sí.",
+      "etiquetas": ["IA", "referencias relacionadas"]
+    },
+    {
+      "nombre": "OpenEvidence",
+      "url": "https://www.openevidence.com/",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/OpenEvidence_logo.svg/960px-OpenEvidence_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260426134036",
+      "descripcion": "Buscador impulsado por IA que recoge artículos de revistas médicas.",
+      "etiquetas": ["IA", "medicina"]
+    }
+  ]
+}

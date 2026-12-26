@@ -1,0 +1,31 @@
+\def\tanqx{4}
+\def\tanqy{6}
+\def\llenado{0.55*\tanqy}
+\def\liquidoy{0.775*\llenado}
+\def\calentadorx{1.1*\tanqx}
+\def\calentadory{0.3*\llenado}
+\def\calentadorh{0.6}
+
+\definecolor{Vapor}{RGB}{240,240,240}
+\definecolor{Liquido}{RGB}{140,220,220}
+
+\begin{tikzpicture}[
+  vapor/.style={thick, black, arrows={-Stealth}},
+  liquido/.style={thick, DarkBlue, arrows={-Stealth}},
+  calentador/.style={thick, DarkRed, arrows={-Stealth}},
+  texto/.style={black, font=\sffamily\footnotesize}
+]
+
+\draw[fill=Liquido] (0,0) -- (0,\llenado) -- (\tanqx,\llenado) -- (\tanqx,0) -- cycle;
+\draw[fill=Vapor] (0,\llenado) -- (0,\tanqy) -- (\tanqx,\tanqy) -- (\tanqx,\llenado) -- cycle;
+\draw (0,0) -- (0,\tanqy) -- (\tanqx,\tanqy) -- (\tanqx,0) -- cycle;
+
+\draw[vapor] (0.5*\tanqx,1.6*\llenado) -- (0.5*\tanqx,1.1*\tanqy) --++ (1.5,0) node[texto,right] {$V$};
+
+\draw[liquido] (0-0.1*\tanqx,\liquidoy) node[texto,left] {$F$} -- (0+0.1*\tanqx,\liquidoy);
+\draw[liquido] (\tanqx-0.1*\tanqx,\liquidoy) -- (\tanqx+0.1*\tanqx,\liquidoy) node[texto,right] {$L$};
+
+
+\draw[calentador] (0-0.1*\tanqx,\calentadory) node[texto,left] {$S$} -- (0.3*\tanqx,\calentadory) -- (0.35*\tanqx,\calentadory+\calentadorh) -- (0.4*\tanqx,\calentadory-\calentadorh) -- (0.45*\tanqx,\calentadory+\calentadorh) -- (0.5*\tanqx,\calentadory-\calentadorh) -- (0.55*\tanqx,\calentadory+\calentadorh) -- (0.6*\tanqx,\calentadory-\calentadorh) -- (0.65*\tanqx,\calentadory+\calentadorh) -- (0.7*\tanqx,\calentadory) -- (\tanqx+0.1*\tanqx,\calentadory) node[texto,right] {$C$};
+
+\end{tikzpicture}

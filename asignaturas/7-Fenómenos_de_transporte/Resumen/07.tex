@@ -1,0 +1,478 @@
+\ifx\ISMAIN\undefined
+    \documentclass{AsignaturaResumen}
+    \SetTitulo{Fenómenos de transporte}
+    \input{../../0-tex_resources/glosario_general}
+    \begin{document}
+    \chapter{Transporte de calor}
+\fi\mTOC
+
+
+\section{Difusión molecular}
+
+Los mecanismos de transmisión de materia transportan materia de las regiones de alta concentración a aquellas de menor concentración. A medida que aumenta la distancia entre los reactantes, la velocidad de transferencia de materia ejerce un mayor control sobre la velocidad de reacción. Tomando como ejemplo el oxígeno en un cultivo aerobio, si la transferencia de oxígeno desde las burbujas es lenta, la velocidad de metabolismo celular dependerá de la velocidad con que se suministra la fase gaseosa. Como el oxígeno es un componente crítico en las fermentaciones aerobias y es tan soluble en las soluciones acuosas, gran parte del interés de la transferencia de materia recae en la transferencia de oxígeno a través de la interfase gas-líquido.
+
+En un sólido o fluido estancado la transferencia se debe a la difusión molecular, sin embargo, en la mayoría de los sistemas de transferencia de materia existe movimiento de fluidos. En un flujo turbulento, la transferencia de materia por movimiento molecular se complementa con la transferencia por convección.
+
+
+    \marginpar{\begin{minipage}{\marginparwidth}\input{../tables/tab:fuerzas_por_tipo_de_fluido}\end{minipage}}     
+
+
+La difusión molecular es el movimiento de las moléculas de los componentes de la mezcla debido a la diferencia de concentración existente en el sistema. La difusión de las moléculas se produce en la dirección necesaria para eliminar el gradiente de concentración y alcanzar el equilibrio en las concentraciones.
+
+En sistemas de una fase, la velocidad de transferencia de materia debida a la difusión molecular viene expresada por la ley de difusión de Fick, la cual establece que el flujo másico es proporcional al gradiente de concentración.
+
+\begin{equation}
+    J_{AZ} = \frac{N_{A}}{a} = -D_{AB} \cdot \diff{C_{A}}{y}
+\end{equation}
+
+Donde:
+
+\begin{itemize}
+    \item $J_{AZ}$ es el flujo másico del componente $A$ en cierta distancia (\unit{\mole\per\m\squared\per\s} o  \unit{\g\per\m\squared\per\s})
+    \item $N_{A}$ es la velocidad de transferencia de materia del componente $A$ (\unit{\mole\per\m\cubed\per\s} o \unit{\g\per\m\cubed\per\s})
+    \item $a$ es el área a través de la cual se produce la transferencia de materia (\unit{\m\squared})
+    \item $D_{AB}$ es el coeficiente de difusión binaria o difusividad del componente $A$ de una mezcla $AB$ (\unit{\m\squared\per\s})
+    \item $C_{A}$ es la concentración del componente A (\unit{\mole\per\m\cubed} o \unit{\g\per\m\cubed})
+    \item $y$ es la distancia (\unit{})
+    \item $\diff{C_{A}}{y}$ es el gradiente de concentración o variación de $A$ con la distancia
+\end{itemize}
+
+\marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:representacion_transporte_de_materia}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Representación del transporte de materia}
+    \label{fig:representacion_transporte_de_materia}
+\end{figure}\end{minipage}}
+
+Las áreas del bioprocesado donde la difusión desempeña un papel importante son:
+
+\begin{itemize}
+    \item \emph{Escala del mezclado}: La turbulencia en los fluidos produce la mezcla en el seno del fluido a una escala igual a la de los remolinos más pequeños.
+    \item \emph{Reacción en fase sólida}: Cuando se juntan las moléculas de las células o enzimas en la partícula sólida, los sustratos deben ser transportados dentro del sólido   para que se produzca la reacción. A medida que sucede la reacción, la difusión es la responsable de la salida de las moléculas de producto hacia el exterior del lugar de la reacción.
+    \item \emph{Transferencia de materia a través de la interfase}: Cuando entran en contacto diferentes fases, la velocidad del fluido cerca de la interfase disminuye considerablemente, y la difusión llega a ser un proceso crucial para la transferencia de materia.
+\end{itemize}
+
+\subsection{Teoría de la película}
+
+Esta teoría es un modelo útil para definir la transferencia de materia entre fases, donde la transferencia de materia de un determinado soluto de una fase a otra incluye el transporte desde el seno de una fase a la superficie límite o interfase, y entonces desde la interfase al seno del segundo fluido. La teoría de la película se basa en la idea de que en la zona de contacto entre dos fases se forma una película de fluido o capa límite de transferencia de materia.
+
+\begin{figure}\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:teoria_de_la_pelicula}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Representación de la teoría de la película. Las flechas rojas representan los cambios en $C_{AL}$ conforme los líquidos se mezclan en la interfase.}
+    \label{fig:teoria_de_la_pelicula}
+\end{figure}
+
+\subsection{Transferencia de materia por convección}
+
+El término de transferencia de masa por convección se refiere a la transferencia de materia que se produce en presencia 
+de cierto movimiento en el seno del fluido. La velocidad de transferencia de materia es directamente proporcional a la fuerza impulsora y al área disponible para el proceso de transferencia. Esto se puede expresar como:
+
+\begin{equation}
+    \text{Velocidad de transferencia} = \text{Área de transferencia} \cdot \text{Fuerza impulsora}
+\end{equation}
+
+Por tanto, la velocidad de transferencia de materia en una interfase viene dada por:
+
+\begin{equation}
+    N_{A} = k \cdot a \cdot \Delta C_{A} = k \cdot a \cdot (C_{A0} - C_{Ai}) 
+\end{equation}
+
+Donde:
+
+\begin{itemize}
+    \item $N_{A}$ es la velocidad de transferencia de materia del componente $A$
+    \item $k$ es el coeficiente de transferencia de materia
+    \item $C_{A0}$ es la concentración de $A$ en el seno del fluido lejos de la interfase
+    \item $C_{Ai}$ es la concentración de $A$ en la interfase
+\end{itemize}
+
+Esta ecuación generalmente se utiliza para representar la velocidad de transferencia volumétrica (\unit{\mole\per\m\cubed\per\s}). Las 3 situaciones que pueden ocurrir en el bioprocesado son la transferencia de materia líquido-sólido (L-S), líquido-líquido entre inmiscibles (L-L), y líquido-gas (L-G).
+
+\subsubsection{Transferencia de materia líquido-sólido}
+
+\marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:interfase_liquido_solido}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Representación de la interfase líquido-sólido. Aquí $C_{AL}$ se reduce conforme $A$ sea cerca al sólido.}
+    \label{fig:interfase_liquido_solido}
+\end{figure}\end{minipage}}
+
+Algunas de las aplicaciones de este tipo de transferencia son:
+
+\begin{itemize}
+    \item Transferencia de los sustratos a los catalizadores sólidos de células o enzimas
+    \item La adsorción de las moléculas en la superficie, como ocurre en la cromatografía
+    \item La formación de cristales que se da en el movimiento de las moléculas del líquido hasta la superficie del cristal que está formándose.
+\end{itemize}
+
+La velocidad volumétrica de transferencia viene dada por la siguiente ecuación:
+
+\begin{equation}
+    N_{A} = k_{L} \cdot a \cdot \Delta C_{A} = k_{L} \cdot a \cdot (C_{A0} - C_{Ai})
+\end{equation}
+
+Donde $k_{L}$ el coeficiente de transferencia de materia de la fase líquida.
+
+\subsubsection{Transferencia de materia líquido-líquido}
+
+La transferencia de materia líquido-líquido (L-L) entre disolventes inmiscibles es un proceso muy común en el bioprocesado, especialmente en aquellas etapas de recuperación de producto. Los disolventes orgánicos se utilizan para aislar antibióticos, esteroides, alcaloides de los caldos de fermentación, mientras que los sistemas de dos fases se utilizan en la purificación de proteínas. La velocidad de transferencia de materia ($N_{A}$) en cada líquido puede expresarse como:
+
+\begin{gather}
+    N_{A1} = k_{L1} \cdot a \cdot (C_{A1}  - C_{A1i})
+    \\
+    N_{A2} = k_{L2} \cdot a \cdot (C_{A2i} - C_{A2})
+\end{gather}
+
+Donde los subíndices 1 y 2 se refieren a cada una de las fases líquidas. Con esto en mente, $C_{A1}$ y $C_{A2}$ son la concentración del componente $A$ ($[A]$) en las fases de los líquidos 1 y 2, respectivamente. Asimismo, $C_{A1i}$ representa $[A]$ en la interfase del líquido 1, mientras que $C_{A2i}$ es $[A]$ en el seno del líquido 2.
+
+La distribución  de equilibrio de un soluto entre dos fases se describe perfectamente en términos de la ley de distribución \textcolor{red}{Nernst}. En equilibrio, la relación entre la concentración de soluto entre dos fases viene dada por el coeficiente de distribución, o coeficiente de reparto ($m$). Cuando $[A]$ es bajo, la curva de equilibrio es aproximadamente una línea recta, por lo que $m$ es constante. La ley de distribución se cumple siempre que los disolventes sean inmiscibles y no exista reacción química.
+
+\marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:equilibrio_de_solutos}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Equilibrio de solutos}
+    \label{fig:equilibrio_de_solutos}
+\end{figure}\end{minipage}}
+
+
+Entonces, si $C_{A1i}$ y $C_{A2i}$ son concentraciones de equilibrio, pueden relacionarse utilizando el coeficiente de distribución:
+
+\begin{equation}
+    m = \frac{C_{A2i}}{C_{A1i}}
+\end{equation}
+
+Para obtener la $N_{A}$ en los sistemas L-L empleando las resistencias naturales a dichas transferencias se tienen las siguientes ecuaciones:
+
+\begin{gather}
+    N_{A} = k_{L1} \cdot a \cdot (C_{A1} - m \cdot C_{A2})
+    \\
+    N_{A} = k_{L1} \cdot a \cdot \left(\frac{C_{A1}}{m} - C_{A2}\right)
+\end{gather}
+
+Donde $k_{L1}$ y $k_{L2}$ son los coeficientes globales de transferencia de materia basándose en la concentración de los líquidos 1 y 2, respectivamente.
+
+\subsubsection{Transferencia de materia gas-líquido}
+
+La transferencia de materia gas-líquido (G-L) es un proceso muy importante debido a la necesidad de suministrar oxígeno a los fermentadores con cultivos aerobios.
+
+La velocidad de transferencia de materia a través de la capa límite de gas es\footnotemark:
+
+\footnotetext{En sistemas G-L, el subíndice $i$ utilizado para especificar que se habla de la interfase se cambia por el superíndice $\ast$ para diferenciarlo del sistema L-L.}
+
+\begin{gather}
+    N_{AG} = k_{G} \cdot a \cdot (C_{AG} - C_{AG}^{\ast})
+    \\
+    N_{AL} = k_{L} \cdot a \cdot (C_{AL}^{\ast} - C_{AL})
+\end{gather}
+
+Donde $k_{G}$ y $k_{L}$ son los coeficientes de transferencia de materia en las fases gaseosa y líquida, respectivamente, mientras que $C_{AG}^{\ast}$ y $C_{AL}^{\ast}$ son $[A]$ en las interfases gaseosa y líquida.
+
+Empleando coeficientes globales de transferencia de masa y los factores de distribución, se tiene que:
+
+\begin{gather}
+    N_{A} = k_{G} \cdot a \cdot (C_{AG} - m \cdot C_{AL})
+    \\
+    N_{A} = k_{L} \cdot a \cdot \left(\frac{C_{AG}}{m} - C_{AL}\right)
+\end{gather}
+
+Como detalle tenemos que recordar que todas estas ecuaciones son aplicables a cultivos aerobios
+
+\section{Consumo de oxígeno}
+
+La siguiente ecuación expresa la velocidad de transferencia de oxígeno del gas al líquido
+
+\begin{equation}
+    N_{A} = k_{L} \cdot a \cdot (C_{AL}^{\ast} - C_{AL})
+\end{equation}
+
+Donde $C_{AL}$ es la concentración de oxígeno en el cultivo y $C_{AL}^{\ast}$ es la concentración de oxígeno en el cultivo de equilibrio en la fase gas, ambas con unidades de \unit{\mole\per\m\cubed}. 
+
+    \Nota{$C_{AL}^{\ast}$ también se conoce como la solubilidad del oxígeno en el caldo de cultivo.}
+
+La diferencia entre las concentraciones de oxígeno máxima posible ($C_{AL}^{\ast} - C_{AL}$) y la existente en el medio representa la fuerza impulsora para la transferencia de materia. La solubilidad del \ce{O2} en soluciones acuosas a temperatura y presión ambiente es de \qty{10}{\ppm}. Los factores que influyen en la demanda de oxígeno son la especie celular utilizada, la fase de crecimiento del cultivo y la naturaleza de la fuente de carbono en el medio. 
+
+En los cultivos discontinuos la velocidad de consumo de oxígeno varía con el tiempo debido a dos razones:
+
+\begin{enumerate}
+    \item La concentración de células aumenta durante el transcurso del cultivo discontinuo y la velocidad total de consumo de oxígeno es proporcional al número de células presentes.
+    \item Esta también varía con la velocidad de consumo de oxígeno por célula, conocida como la velocidad específica de consumo de oxígeno.
+\end{enumerate}
+
+Si $Q_{0}$ es la velocidad de consumo de oxígeno por unidad de volumen de caldo, y $q_{0}$ es la velocidad específica de consumo de oxígeno, entonces:
+
+\begin{equation}
+    Q_{0} = q_{0} \cdot X
+\end{equation}
+
+Donde $X$ es la concentración de células.
+
+\marginpar{\begin{minipage}{\marginparwidth}\begin{figure}[H]\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:relacion_concentracion_de_o2_y_q0}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Relación entre la concentración de \ce{O2} y la velocidad específica de consumo de \ce{O2} ($q_{0}$)}
+    \label{fig:relacion_concentracion_de_o2_y_q0}
+\end{figure}\end{minipage}}
+
+Cuando el nivel de \ce{O2} disuelto en el medio se sitúa por debajo del nivel crítico, la velocidad de consumo de oxígeno depende también de la concentración de \ce{O2} en el líquido. Si $C_{AL}$ es superior a la concentración de \ce{O2} crítica ($C_{Crit}$), $q_{0}$ es una constante máxima e independiente de $C_{AL}$. Si $C_{AL}$ es menor que $C_{Crit}$, $q_{0}$ muestra una dependencia aproximadamente lineal a la concentración de oxígeno.
+
+El valor exacto de $C_{Crit}$ depende del microorganismo utilizado, pero en condiciones de operación normales varía generalmente entre el \qtyrange{5}{10}{\percent} de la concentración de saturación del aire.
+
+Las velocidades de demanda de oxígeno son mayores cuando se utiliza glucosa, ya que esta se consume más rápidamente que otros azúcares o sustratos que contienen carbono.
+
+\begin{figure}\centering
+    \resizebox{\linewidth}{!}{\input{../images/fig:resistencias_en_el_transporte_de_oxigeno}}
+    \rule{\linewidth}{0.5pt}
+    \caption{Esquema de las resistencias involucradas en el transporte de \ce{O2}}
+    \label{fig:resistencias_en_el_transporte_de_oxigeno}
+\end{figure}
+
+En la \autoref{fig:resistencias_en_el_transporte_de_oxigeno} se muestran de forma esquemática las 8 resistencias involucradas en el transporte de oxígeno desde el interior de las burbujas de gas hasta el lugar de reacción dentro de la célula las cuales son:
+
+\begin{enumerate}
+    \item Transferencia desde el interior de la burbuja hasta la interfase G-L
+    \item Movimiento a través de la interfase G-L
+    \item Difusión a través de la película líquida relativamente inmóvil que rodea a la burbuja
+    \item Transporte a través del seno del fluido
+    \item Difusión a través de la película líquida relativamente inmóvil que rodea a las células
+    \item Movimiento a través de la interfase Líquido-Célula
+    \item Si las células están en un flóculo, agregado o partícula sólida, difusión a través del sólido hasta cada célula individual
+    \item Difusión a través del citoplasma hasta el lugar de reacción
+\end{enumerate}
+
+En estado estacionario no puede existir acumulación en ningún lugar del fermentador, por lo que la velocidad de transferencia del oxígeno desde las burbujas se expresa con la siguiente ecuación:
+
+\begin{equation}
+    k_{L} \cdot a \cdot (C_{AL}^{\ast} - C_{AL}) = q_{0} \cdot X
+\end{equation}
+
+La ecuación para máxima concentración de células que puede soportar el sistema de transferencia es:
+
+\begin{equation}
+    X_{Max} = \frac{k_{L}\cdot a \cdot C_{AL}^{\ast}}{q_{0}}
+\end{equation}
+
+\resumebox{ejercicio}{Cálculo de velocidad específica de consumo de oxígeno}[ej:velocidad_especifica_de_consumo_de_oxigeno]{
+    Una cepa de \sci{Azotobacter vinelandii} está cultivada en un fermentador agitado de \qty{15}{\m\cubed} para la producción de alginato. Bajo las condiciones normales de operación, $k_{L} \cdot a$ es \qty{0.17}{\per\s}. La solubilidad del oxígeno en el caldo es aproximadamente \qty{8d-3}{\kg\per\m\cubed}
+    \begin{enumerate}
+        \item La velocidad específica de consumo de oxígeno es \qty{12.5}{\milli\mole\per\g\per\hour}, ¿cuál es la máxima concentración de células posibles?
+        \item La bacteria sufre de inhibición de crecimiento después de verter accidentalmente \ce{CuSO4} al caldo de fermentación, lo que produce una disminución en la velocidad de consumo de oxígeno hasta \qty{3}{\milli\mole\per\g\per\hour}, ¿qué concentración máxima de células puede soportar ahora el fermentador?
+    \end{enumerate}
+}
+
+\section{Transferencia de oxígeno en los fermentadores}
+
+La eficacia de la transferencia de materia G-L depende en gran parte de las características de las burbujas en el medio líquido. En los fermentadores agitados, el \ce{O2} se suministra al medio mediante la creación de enjambres de burbujas de aire bajo los rodetes. La propiedad más importante de las burbujas de aire en los fermentadores es su tamaño, siendo el principal objetivo en el diseño de un biorreactor el crear un alto nivel de dispersión del gas. Las burbujas pequeñas poseen velocidades de ascensión bajas, por lo que el tiempo de residencia en el líquido es mayor, y disponen de más tiempo para que se disuelva el oxígeno. Las burbujas pequeñas crean elevados contenidos de gas, definidos como la fracción de volumen de fluido en el reactor ocupado por gas.
+
+\begin{equation}
+    \epsilon = \frac{V_{G}}{V_{L} + V_{G}} % REVISAR
+\end{equation}
+
+Donde $\epsilon$ es el contenido de gas, $V_{G}$ es el volumen de las burbujas y $V_{L}$ el volumen del líquido.
+
+Si la velocidad del agitador ($N_{i}$) es baja y el caudal ($F_{g}$) es alto, el gas envuelve al rodete sin dispersarse y la corriente del flujo se encuentra dominada por el aire ascendente alrededor del eje del agitador. En estos casos se dice que existe ``inundación del rodete'', lo que significa que la capacidad de utilización de gas por el agitador es menor a la introducida. La inundación es un proceso que debe evitarse porque la zona que rodea al rodete no entra en contacto con el líquido correctamente, disminuyendo la calidad de la mezcla y la dispersión del gas. 
+
+La velocidad de la punta del rodete se puede calcular de la siguiente manera:
+
+\begin{equation}
+    v_\text{punta} = \pi \cdot N_{r} \cdot D_{r}
+\end{equation}
+
+Donde $N_{r}$ es la velocidad del rodete y $D_{r}$ es el diámetro del rodete.
+
+En condiciones de operación típicas de los fermentadores, un aumento en la velocidad del agitador mejora el valor de $k_{L}\cdot a$, e inversamente proporcional a la velocidad baja de inyección de aire. 
+
+La formación de espuma en los fermentadores es muy común, sobre todo en sistemas aerobios. Una cantidad excesiva de espuma sobre el fermentador proporciona una vía de acceso a los microorganismos contaminantes, y produce bloqueos de salida de gases. Los líquidos y células atrapadas en la espuma representan una pérdida del volumen del biorreactor. La mayoría de agentes antiespumantes son sustancias fuertemente reductoras de la tensión superficial. Una disminución en la tensión superficial disminuye el diámetro medio de las burbujas y produce mayores valores de $a$. Es preferible utilizar métodos mecánicos antes que químicos, ya que de esta manera no se alteran las propiedades del líquido, pero en muchos casos es inevitable.
+
+Un aumento en la temperatura produce una disminución drástica de $C_{AL}^{\ast}$ y, por tanto, una disminución de la fuerza impulsora de transferencia de materia ($C_{AL}^{\ast} - C_{AL}$) y al mismo tiempo aumenta la difusividad del \ce{O2} en la película líquida que rodea a las burbujas, lo que produce una disminución de $k_{L}$. Por encima de los \qty{40}{\degreeCelsius} la solubilidad del \ce{O2} disminuye de forma apreciable, lo que influye negativamente sobre la fuerza impulsora y la velocidad de transferencia de materia.
+
+La relación de equilibrio para la presión total y la presión parcial del \ce{O2} viene dada por la Ley de Henry
+
+\begin{equation}
+    P_{AG} = P_{T} \cdot y_{AG} = H \cdot C_{AL}^{\ast}
+\end{equation}
+
+Donde $P_{AG}$ es la presión parcial del componente $A$ en el gas, $P_{T}$ es la presión total, $y_{AG}$ es la fracción molar de $A$ en el gas, $H$ es la constante de Henry en función de la temperatura, y $C_{AL}^{\ast}$ es la solubilidad de $A$ en el líquido.
+
+La transferencia de \ce{O2} se ve afectada por la presencia de células en los caldos de fermentación, ya que las células, proteínas y otras moléculas que se adsorben en la interfase G-L forman una capa o manto interfacial que disminuye el área de contacto entre el gas y el líquido.
+
+\section{Cálculo de $C_{AL}^{\ast}$}
+
+\subsection{Efecto de la presión parcial del \ce{O2}}
+
+De acuerdo a la International Critical Tables, la fracción molar de \ce{O2} en el aire es de 0.2099, por lo que la presión parcial del \ce{O2} a \qty{1}{\atm} es de \qty{0.2099}{\atm}.
+
+\subsection{Efecto de la temperatura}
+
+La solubilidad disminuye al aumentar la temperatura. La solubilidad del \ce{O2} en agua pura de entre \qtyrange{0}{36}{\degreeCelsius} ha sido correlacionada mediante la siguiente ecuación.
+
+\begin{equation}
+    C_{AL}^{\ast} = 14.161 - 0.3943T + \num{7.714d-3}T^{2} - \num{6.46d-5}T^{3}
+\end{equation}
+
+\subsection{Efecto de los solutos}
+
+Se desarrolló una correlación empírica para corregir los valores de solubilidad del \ce{O2} debido a los efectos de los cationes, aniones y azúcares.
+
+\begin{equation}
+    \log_{10}\left(\frac{C_{ALO}^{\ast}}{C_{AL}^{\ast}}\right) = 0.5\sum(H_{i} \cdot Z_{ij} \cdot C_{iL}) + \sum(K_{j} \cdot C_{jL})
+\end{equation}
+
+Donde:
+
+\begin{itemize}
+    \item $C_{AL}^{\ast}$ es la solubilidad del oxígeno
+    \item $C_{ALO}^{\ast}$ es la solubilidad del oxígeno a la concentración $O$ del soluto
+    \item $H_{i}$ es la constante para el componente iónico $i$
+    \item $K_{j}$ es la constante para el componente no iónico $j$
+    \item $C_{iL}$ es la concentración del componente no iónico $i$ en el líquido $L$
+    \item $C_{jL}$ es la concentración del componente iónico $j$ en el líquido $L$
+    \item $Z_{ij}$ es la valencia del componente iónico
+\end{itemize}
+
+
+
+\section{Medición del \ce{O2} automático}
+
+La concentración de \ce{O2} disuelto en fermentadores se mide generalmente con un electrodo de \ce{O2} disuelto. Existen dos tipos, que son los electrodos galvánicos y los electrodos polarigráficos. En ambos casos existe una membrana permeable al \ce{O2} que separa al fluido de la fermentación del electrodo. Tanto los electrodos galvánicos como los polarigráficos miden la presión parcial (o tensión) del \ce{O2} disuelto en el caldo de fermentación, y no la concentración de \ce{O2} disuelto.
+
+
+
+\section{Medición de $k_{L} \cdot a$}
+
+\subsection{Métodos de balance de \ce{O2}}
+
+En este método se mide el contenido de \ce{O2} en las corrientes gaseosas hacia y desde el fermentador. De un balance de materia en estado estacionario, la diferencia entre el flujo de \ce{O2} a la entrada y la salida debe ser igual a la velocidad de transferencia de \ce{O2} desde el gas hacia el líquido.
+
+\begin{equation}
+    N_{A} = \frac{1}{V_{L}} \cdot \left[(F_{g} \cdot C_{AG})_{i} - (F_{g} \cdot C_{AG})_{o}\right]
+\end{equation}
+
+Donde:
+
+\begin{itemize}
+    \item $V_{L}$ es el volumen del líquido en el fermentador
+    \item $F_{G}$ es el caudal volumétrico del gas
+    \item $C_{AG}$ es la concentración de \ce{O2} en la fase gaseosa
+\end{itemize}
+
+Dado que la concentración de gas se mide generalmente como presión parcial, por lo que puede incorporarse la Ley de los Gases Ideales.
+
+\begin{equation}
+    N_{A} = \frac{1}{V_{L}} \cdot \left[\left(\frac{F_{g} \cdot P_{AG}}{T}\right)_{i} - \left(\frac{F_{g} \cdot C_{AG}}{T}\right)_{o}\right]
+\end{equation}
+
+\subsection{Método dinámico}
+
+Este método se basa en un balance de materia en estado no estacionario para el \ce{O2}. La principal ventaja de este método es el menor costo del equipo utilizado.
+
+\begin{figure}
+    \begin{subfigure}[t]{0.5\linewidth}
+        \resizebox{\linewidth}{!}{\input{../images/fig:medicion_de_kla_metodo_dimanico}}
+        \rule{\linewidth}{0.5pt}
+        \caption{Etapas del método dinámico de medición de $k_{L} \cdot a$}
+        \label{fig:medicion_de_kla_metodo_dimanico}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.475\linewidth}
+        \resizebox{\linewidth}{!}{\input{../images/fig:pendiente_de_kla}}
+        \rule{\linewidth}{0.5pt}
+        \caption{Representación gráfica de los parámetros obtenidos de la \autoref{eq:medicion_de_kla_pendiente}. A partir de estos se puede obtener $k_{L} \cdot a$, que es la pendiente.}
+        \label{fig:pendiente_de_kla}
+    \end{subfigure}
+\end{figure}
+
+Como se muestra en la \autoref{fig:medicion_de_kla_metodo_dimanico}, en un determinado instante ($t_{0}$) el caldo es desoxigenado, bien por la introducción de nitrógeno (\ce{N2}) en el recipiente o parando el flujo de aire si el cultivo consume oxígeno. La concentración de \ce{O2} disuelto ($C_{AL}^{\ast}$) disminuye drásticamente durante este periodo. Posteriormente, se bombea aire en el cultivo con su caudal constante, y se observa el aumento de $C_{AL}$ en función del tiempo. Es importante que la concentración de \ce{O2} esté por encima de $C_{Crit}$ para asegurar que el consumo de oxígeno por las células sea independiente del nivel de oxígeno presente. Suponiendo que la reoxigenación del caldo es suficientemente rápida para permitir el crecimiento de las células, el nivel de \ce{O2} disuelto alcanzará pronto un valor estacionario ($\bar{C}_{AL}$) que refleja un balance entre el suministro de \ce{O2} y el consumo existente en el sistema.
+
+La velocidad con la que varía la concentración de \ce{O2} disuelto durante el periodo de reoxigenación es igual a la velocidad de transferencia de \ce{O2} desde el gas hasta el líquido menos la velocidad de consumo de \ce{O2} por las células.
+
+\begin{equation}
+    \diff{C_{AL}}{t} = k_{L} \cdot a (C_{AL}^{\ast} - C_{AL}) - q_{0} \cdot X
+\end{equation}
+
+Cuando $C_{AL}$ es igual a $\bar{C}_{AL}$ no existe variación de $C_{AL}$ con respecto al tiempo, por lo tanto la ecuación se reescribe como:
+
+\begin{equation}
+    q_{0} \cdot X = k_{L} \cdot a (C_{AL}^{\ast} - C_{AL})
+\end{equation}
+
+La ecuación para estimar $k_{L} \cdot a$ es:
+
+\begin{equation}\label{eq:medicion_de_kla_pendiente}
+    k_{L} \cdot a = \frac{\ln\left(\dfrac{\bar{C}_{AL} - C_{AL1}}{\bar{C}_{AL} - C_{AL2}}\right)}{t_{2} - t_{1}}
+\end{equation}
+
+\resumebox{ejercicio}{Cálculo de $k_{L} \cdot a$}[ej:kla]{
+    Un fermentador agitado de \qty{20}{\L} que contiene un cultivo de \sci{Bacillus thuringiensis} a \qty{30}{\degreeCelsius} se utiliza para la producción de un insecticida microbiano. El valor de $k_{L} \cdot a$ se determina mediante el método dinámico. Se corta el aire durante unos minutos disminuyendo el nivel de \ce{O2} disuelto y posteriormente se vuelve a establecer. Cuando se alcanza el estado estacionario, la tensión del \ce{O2} disuelto es el 78\% de saturación del aire. Se obtuvieron los siguientes resultados:
+    \begin{table}[H]{\tabstyle[nc]
+        \begin{tabular}{w{c}{0.45\linewidth}w{c}{0.45\linewidth}}\hline
+            \textbf{Tiempo ($t$)} & \textbf{Tensión ($P_{\ce{O2}}$, \%)} \\ \hline
+                                5 &                                   50 \\
+                               15 &                                   66 \\
+        \hline\end{tabular}}
+    \end{table}
+    \begin{enumerate}
+        \item Calcular $k_{L} \cdot a$
+        \item Se comete un error en la determinación del nivel de \ce{O2} disuelto en estado estacionario, de manera que en lugar del 78\% se ha tomado un valor del 70\%, ¿cuál es el margen de error en $k_{L} \cdot a$ como resultado de este porcentaje de error en la medición de $\bar{C}_{AL}$?
+    \end{enumerate}
+}
+
+
+\resumebox{ejercicio}{Cálculo de $k_{L}\cdot a$ mínimo}[ej:kla_minimo]{
+    Una cepa de levadura manipulada genéticamente es cultivada en un biorreactor a \qty{30}{\degreeCelsius} para la producción de proteína. La demanda de oxígeno es \qty{80}{\milli\mole\per\L\per\hour} y la concentración crítica de oxígeno \qty{0.004}{\milli\mole}. La solubilidad del oxígeno en el caldo de fermentación se calcula que es un 10\% inferior a la solubilidad en agua debido a los efectos del soluto.
+    \begin{itemize}
+        \item ¿Cuál es el mínimo coeficiente de transferencia de materia necesario para mantener este cultivo si el reactor es inyectado con aire a aproximadamente \qty{1}{\atm} de presión?
+        \item ¿Cuál es el coeficiente de transferencia de materia necesario si se utiliza oxígeno puro en vez de aire?
+    \end{itemize}
+}
+
+\resumebox{ejercicio}{Efecto de solutos}[ej:efecto_de_solutos]{
+    La bacteria \sci{Escherichia coli} se cultiva a \qty{35}{\degreeCelsius} en el siguiente medio:
+    \begin{table}[H]\centering{\tabstyle[nc]
+        \begin{tabular}{w{c}{0.45\linewidth}w{c}{0.45\linewidth}}\hline
+            \textbf{Componente} & \textbf{\unit{\g\per\L}} \\ \hline
+                        Glucosa &                    20    \\
+                       Sacarosa &                     8.5  \\
+                     \ce{CaCO3} &                     1.3  \\
+                 \ce{(NH4)2SO4} &                     1.3  \\
+                   \ce{Na2HPO4} &                     0.09 \\
+                    \ce{KH2PO4} &                     0.12 \\
+        \hline\end{tabular}}
+    \end{table}
+    El fermentador agitado utilizado para este cultivo tiene un volumen de \qty{20}{\m\cubed} y una altura de líquido de \qty{3.5}{\m}. Se inyecta aire a \qty{25}{\degreeCelsius} en el fondo del recipiente a una velocidad de \qty{25}{\m\cubed\per\min}. La tensión de oxígeno en el fermentador se ha medido utilizando electrodos polarigráficos situados en la parte superior y en el fondo del recipiente. En la parte superior la lectura es del 50\% de saturación de aire, mientras que en el fondo es del 65\%. El caudal que abandona el fermentador, medido con un gasómetro rotatorio, es \qty{407}{\L\per\s}. El contenido de oxígeno del gas de salida es 20.15\%.
+    \begin{enumerate}
+        \item Calcular la presión en el difusor. (La presión estática $P_{s}$ debida a la altura del líquido viene dada por la ecuación: $P_{s}=\rho\cdot g \cdot h$, donde $\rho$ es la densidad del líquido, $g$ la aceleración de la gravedad y $h$ la altura del líquido.)
+        \item Calcular la solubilidad del oxígeno en el caldo de fermentación a \qty{35}{\degreeCelsius} y \qty{1}{\atm} de presión de aire.
+%        \item Calcular la solubilidad del oxígeno en el fondo del tanque
+%        \item Calcular la concentración media logarítmica $\left(C_{AL}^{\ast} - C_{AL}\right)_{L}$ que actúa como fuerza impulsora.
+%        \item ¿Cuál es la velocidad de transferencia de oxígeno?
+%        \item Calcular el valor de $k_{L}\cdot a$
+%        \item ¿Cuál es la máxima concentración de células que puede soportar el fermentador si la demanda del organismo es \qty{7.4}{\milli\mole\per\g\per\hour}?
+    \end{enumerate}
+}
+
+\resumebox{ejercicio}{Medición de $k_{L}\cdot a$}[ej:medicion_de_kla]{
+    Se utiliza el método dinámico para medir $k_{L}\cdot a$ en un fermentador que opera a \qty{30}{\degreeCelsius}. Los datos de concentración de oxígeno disuelto en función del tiempo durante la etapa de reoxigenación son los siguientes:
+    \begin{table}[H]\centering{\tabstyle[nc]
+        \begin{tabular}{w{c}{0.45\linewidth}w{c}{0.45\linewidth}}\hline
+            \textbf{Tiempo (\unit{\s})} & $\mathbf{C_{AL}}$ \\ \hline
+                                     10 &              43.5 \\
+                                     15 &              53.5 \\
+                                     20 &              60   \\
+                                     30 &              67.5 \\
+                                     40 &              70.5 \\
+                                     50 &              72   \\
+                                     70 &              73   \\
+                                    100 &              73.5 \\ 
+                                    130 &              73.5 \\
+        \hline\end{tabular}}
+    \end{table}
+    La concentración de equilibrio del oxígeno en el caldo es de \qty{7.9d-3}{\kg\per\m\cubed}
+    \begin{enumerate}\item Calcular $k_{L}\cdot a$ \end{enumerate}
+}
+
+
+
+\ifx\ISMAIN\undefined
+    \end{document}
+\fi

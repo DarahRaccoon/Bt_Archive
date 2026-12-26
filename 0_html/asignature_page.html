@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cargando... - BT_Archive</title>
+    
+    <!-- Metaetiquetas para SEO -->
+    <meta name="description" content="Resúmenes completos y actualizados de asignaturas de Ingeniería en biotecnología.">
+    <meta property="og:title" content="Repositorio de recursos para Ingeniería en Biotecnología">
+    <meta property="og:description" content="Material de estudio colaborativo y de acceso abierto">
+    
+    <link rel="stylesheet" href="/Bt_Archive/0_css/styles.css">
+    <link rel="icon" type="image/x-icon" href="/Bt_Archive/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="/Bt_Archive/0_js/components-loader.js"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <main-header></main-header>
+
+    <main>
+        <!-- Contenedor donde se renderizará todo el contenido -->
+        <div id="asignatura-container">
+            <!-- Loader inicial -->
+            <div class="empty-state">
+                <i class="fas fa-spinner fa-spin empty-state__icon" aria-hidden="true"></i>
+                <p>Cargando asignatura...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <main-footer></main-footer>
+
+    <!-- Cargar el loader de asignatura -->
+    <script src="/Bt_Archive/0_js/asignatura-loader.js"></script>
+
+</body>
+</html>

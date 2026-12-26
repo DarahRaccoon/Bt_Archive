@@ -1,0 +1,49 @@
+{
+  "categoria": "Bibliotecas",
+  "icono": "fa-book-open",
+  "descripcion": "Bibliotecas digitales y repositorios de acceso abierto para consulta de materiales.",
+  "items": [
+    {
+      "nombre": "Repositorio en Google Drive",
+      "url": "https://drive.google.com/drive/folders/1ylnkT1cZclkQx6U-h9yV3klgNi5hbAGD?usp=sharing",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google_Drive_-_New_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20201009090630",
+      "descripcion": "Carpeta de Google Drive donde se recopila el contenido de esta web.",
+      "etiquetas": []
+    },
+    {
+      "nombre": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "imagen": "https://gutenberg.org/gutenberg/pg-logo-new.jpg",
+      "descripcion": "Biblioteca digital enfocada en libros de mayormente en inglés pero con algunos titulos en español.",
+      "etiquetas": []
+    },
+    {
+      "nombre": "WeLib",
+      "url": "https://es.welib.gl/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFw5t9tK3vyulc-XPEgizXfRJJcNuBU431fdqfLw9Mdmit5F_DPxTDpaI&s=10",
+      "descripcion": "Meta-buscador que permite explorar libros de múltiples bibliotecas fantasma (Z-libray y LibGen) y repositorios de acceso abierto.",
+      "etiquetas": []
+    },
+    {
+      "nombre": "Zlibrary",
+      "url": "https://es.z-lib.sk/",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Z-Library_logo.svg/1920px-Z-Library_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "descripcion": "Biblioteca fantasma que ofrece acceso gratuito a millones de libros y artículos académicos",
+      "etiquetas": []
+    },
+    {
+      "nombre": "LIbrary Genesis (LibGen)",
+      "url": "https://libgen.gl/",
+      "imagen": "https://libgen.gl/img/logo.png",
+      "descripcion": "Biblioteca fantasma que ofrece acceso gratuito a millones de libros y artículos académicos",
+      "etiquetas": []
+    },
+    {
+      "nombre": "Biblioteca personal",
+      "url": "https://rachie.tail0e928a.ts.net",
+      "imagen": "https://img.icons8.com/color/96/000000/books.png",
+      "descripcion": "Biblioteca personal del autor de la página con libros variados: libros académicos, humanidades, ficción, etcétera.",
+      "etiquetas": []
+    }
+  ]
+}
